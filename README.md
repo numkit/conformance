@@ -14,6 +14,9 @@ conformance/
 ├── README.md               # Test contract & runner CLI guide
 ├── MATRIX.md               # Core coverage roadmap & design pillars
 ├── run.py                  # Batch conformance recorder, verifier & micro-benchmark runner
+├── bench.py                # Multi-size (S / M / L) core performance benchmark & A/B comparator
+├── bench/                  # Single-process multi-size benchmark superscript (`core_perf.m`)
+├── benchmarks/             # Reference MATLAB R2025b multi-size timing & checksum baseline
 ├── harness/                # Engine-neutral .m serialization helpers
 ├── snapshots/              # Committed MATLAB R2025b ground-truth JSON snapshots (per suite)
 └── suite/                  # Clean-room .m conformance cases
@@ -62,6 +65,26 @@ python run.py --verify --exe ../bundle/build/bin/Release/numkit.exe
 ### Verify snapshots against MATLAB itself (self-check)
 ```bash
 python run.py --verify --engine matlab
+```
+
+### Multi-Size (`S` / `M` / `L`) Core Performance Superscript (`bench.py`)
+Evaluates **42 isolated atomic operations** across **7 subsystems** (`vm_loops`, `oop_containers`, `indexing_mem`, `ewise_math`, `data_text`, `linalg_dense`, `sparse_fft_ode_str`) at **Small**, **Medium**, and **Large** matrix/problem sizes (**126 points total**, auto-calibrated iteration windows, 5-trial median, trial spread `%` noise flags, and anti-DCE checksums) inside a single warmed-up process:
+
+```bash
+# Record / refresh MATLAB R2025b baseline
+python bench.py --record-baseline
+
+# Benchmark numkit against MATLAB R2025b baseline across S, M, L (and export Markdown)
+python bench.py --markdown PERF_REPORT.md
+
+# Filter by subsystem/operation or size tiers
+python bench.py --filter linalg_dense
+python bench.py --filter svd_values --tiers S,L
+
+# Save A/B snapshots and compare before vs after refactoring offline
+python bench.py --save before.json
+python bench.py --save after.json
+python bench.py --compare before.json after.json --markdown AB_DIFF.md
 ```
 
 ## Environment Variables
