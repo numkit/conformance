@@ -1,0 +1,6950 @@
+{
+  "schema_version": 1,
+  "reference_engine": "MATLAB R2025b",
+  "domain": "core",
+  "module": "m15_datatypes_cell_struct_dict",
+  "probes": {
+    "cell|E|zero_args_err": {
+      "fn": "cell",
+      "axis": "E",
+      "probe_id": "zero_args_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cell|A|scalar_zero_0x0": {
+      "fn": "cell",
+      "axis": "A",
+      "probe_id": "scalar_zero_0x0",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "cell"
+        }
+      }
+    },
+    "cell|A|scalar_n_square": {
+      "fn": "cell",
+      "axis": "A",
+      "probe_id": "scalar_n_square",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            3,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{5}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{6}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{7}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{8}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{9}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        }
+      }
+    },
+    "cell|A|rect_2x3": {
+      "fn": "cell",
+      "axis": "A",
+      "probe_id": "rect_2x3",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{5}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{6}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        }
+      }
+    },
+    "cell|A|size_vec_3d": {
+      "fn": "cell",
+      "axis": "A",
+      "probe_id": "size_vec_3d",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            2,
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{5}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{6}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{7}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{8}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{9}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{10}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{11}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{12}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        }
+      }
+    },
+    "cell|D|nontrivial_empties": {
+      "fn": "cell",
+      "axis": "D",
+      "probe_id": "nontrivial_empties",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "cell",
+          "size": [
+            0,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{2}": {
+          "class": "cell",
+          "size": [
+            3,
+            0
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{3}": {
+          "class": "cell",
+          "size": [
+            2,
+            0,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        }
+      }
+    },
+    "cell|E|non_integer_size": {
+      "fn": "cell",
+      "axis": "E",
+      "probe_id": "non_integer_size",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cell|E|nan_size": {
+      "fn": "cell",
+      "axis": "E",
+      "probe_id": "nan_size",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cell2mat|A|numeric_block_tiles": {
+      "fn": "cell2mat",
+      "axis": "A",
+      "probe_id": "numeric_block_tiles",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0,
+            7.0,
+            2.0,
+            4.0,
+            8.0,
+            5.0,
+            6.0,
+            9.0
+          ]
+        }
+      }
+    },
+    "cell2mat|D|with_empty_tiles": {
+      "fn": "cell2mat",
+      "axis": "D",
+      "probe_id": "with_empty_tiles",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0,
+            2.0,
+            4.0
+          ]
+        }
+      }
+    },
+    "cell2mat|D|empty_cell_0x0": {
+      "fn": "cell2mat",
+      "axis": "D",
+      "probe_id": "empty_cell_0x0",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        }
+      }
+    },
+    "cell2mat|D|char_tiles": {
+      "fn": "cell2mat",
+      "axis": "D",
+      "probe_id": "char_tiles",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "char",
+          "size": [
+            2,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "afbgchdiej"
+        }
+      }
+    },
+    "cell2mat|D|logical_and_single": {
+      "fn": "cell2mat",
+      "axis": "D",
+      "probe_id": "logical_and_single",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            true
+          ]
+        },
+        "y1{2}": {
+          "class": "single",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5,
+            2.5
+          ]
+        }
+      }
+    },
+    "cell2mat|D|blocks_3d": {
+      "fn": "cell2mat",
+      "axis": "D",
+      "probe_id": "blocks_3d",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0
+          ]
+        }
+      }
+    },
+    "cell2mat|E|nested_cell_unsupported": {
+      "fn": "cell2mat",
+      "axis": "E",
+      "probe_id": "nested_cell_unsupported",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cell2mat|E|inconsistent_tile_dims": {
+      "fn": "cell2mat",
+      "axis": "E",
+      "probe_id": "inconsistent_tile_dims",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "num2cell|A|one_arg_2d": {
+      "fn": "num2cell",
+      "axis": "A",
+      "probe_id": "one_arg_2d",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -2.0
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5
+          ]
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -1.0
+          ]
+        },
+        "y1{5}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0
+          ]
+        },
+        "y1{6}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5
+          ]
+        },
+        "y1{7}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.5
+          ]
+        },
+        "y1{8}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "y1{9}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0
+          ]
+        },
+        "y1{10}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5
+          ]
+        },
+        "y1{11}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        },
+        "y1{12}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -1.5
+          ]
+        }
+      }
+    },
+    "num2cell|A|dim1_columns": {
+      "fn": "num2cell",
+      "axis": "A",
+      "probe_id": "dim1_columns",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            -2.0,
+            1.5
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -1.0,
+            5.0,
+            0.5
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.5,
+            1.0,
+            6.0
+          ]
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5,
+            3.0,
+            -1.5
+          ]
+        }
+      }
+    },
+    "num2cell|A|dim2_rows": {
+      "fn": "num2cell",
+      "axis": "A",
+      "probe_id": "dim2_rows",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            -1.0,
+            2.5,
+            0.5
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -2.0,
+            5.0,
+            1.0,
+            3.0
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5,
+            0.5,
+            6.0,
+            -1.5
+          ]
+        }
+      }
+    },
+    "num2cell|A|dim_gt_ndims": {
+      "fn": "num2cell",
+      "axis": "A",
+      "probe_id": "dim_gt_ndims",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -2.0
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5
+          ]
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -1.0
+          ]
+        },
+        "y1{5}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0
+          ]
+        },
+        "y1{6}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5
+          ]
+        },
+        "y1{7}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.5
+          ]
+        },
+        "y1{8}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "y1{9}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0
+          ]
+        },
+        "y1{10}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5
+          ]
+        },
+        "y1{11}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        },
+        "y1{12}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -1.5
+          ]
+        }
+      }
+    },
+    "num2cell|A|vecdim_1_2_on_3d": {
+      "fn": "num2cell",
+      "axis": "A",
+      "probe_id": "vecdim_1_2_on_3d",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5,
+            -2.0,
+            3.0,
+            0.5,
+            4.0,
+            -1.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.5,
+            1.0,
+            -3.5,
+            2.0,
+            0.25,
+            5.0
+          ]
+        }
+      }
+    },
+    "num2cell|A|vecdim_1_3_on_3d": {
+      "fn": "num2cell",
+      "axis": "A",
+      "probe_id": "vecdim_1_3_on_3d",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            2,
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5,
+            -2.0,
+            2.5,
+            1.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            2,
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            0.5,
+            -3.5,
+            2.0
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            2,
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            -1.0,
+            0.25,
+            5.0
+          ]
+        }
+      }
+    },
+    "num2cell|D|char_and_empty_0x3": {
+      "fn": "num2cell",
+      "axis": "D",
+      "probe_id": "char_and_empty_0x3",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}{1}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "a"
+        },
+        "y1{1}{2}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "b"
+        },
+        "y1{1}{3}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "c"
+        },
+        "y1{2}": {
+          "class": "cell",
+          "size": [
+            0,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        }
+      }
+    },
+    "num2cell|E|bad_dim_zero": {
+      "fn": "num2cell",
+      "axis": "E",
+      "probe_id": "bad_dim_zero",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "mat2cell|A|split_2d_4x4": {
+      "fn": "mat2cell",
+      "axis": "A",
+      "probe_id": "split_2d_4x4",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0,
+            1.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.8,
+            -0.3,
+            0.4,
+            4.5,
+            0.9,
+            -0.6
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.5,
+            0.2
+          ]
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.2,
+            6.0,
+            0.5,
+            -0.4,
+            0.7,
+            3.8
+          ]
+        }
+      }
+    },
+    "mat2cell|A|split_2d_with_zero_blocks": {
+      "fn": "mat2cell",
+      "axis": "A",
+      "probe_id": "split_2d_with_zero_blocks",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            3,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            0,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            -2.0
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5
+          ]
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            0,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{5}": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -1.0,
+            5.0,
+            2.5,
+            1.0,
+            0.5,
+            3.0
+          ]
+        },
+        "y1{6}": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5,
+            6.0,
+            -1.5
+          ]
+        },
+        "y1{7}": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{8}": {
+          "class": "double",
+          "size": [
+            2,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{9}": {
+          "class": "double",
+          "size": [
+            1,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        }
+      }
+    },
+    "mat2cell|A|split_col_vec": {
+      "fn": "mat2cell",
+      "axis": "A",
+      "probe_id": "split_col_vec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            -2.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.5,
+            1.25,
+            -0.5
+          ]
+        }
+      }
+    },
+    "mat2cell|A|split_3d_array": {
+      "fn": "mat2cell",
+      "axis": "A",
+      "probe_id": "split_3d_array",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            2,
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -2.0
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            4.0
+          ]
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5,
+            -1.0
+          ]
+        },
+        "y1{5}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.5
+          ]
+        },
+        "y1{6}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "y1{7}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -3.5,
+            0.25
+          ]
+        },
+        "y1{8}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            5.0
+          ]
+        }
+      }
+    },
+    "mat2cell|D|char_and_logical_2d": {
+      "fn": "mat2cell",
+      "axis": "D",
+      "probe_id": "char_and_logical_2d",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "cell",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}{1}": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "al"
+        },
+        "y1{1}{2}": {
+          "class": "char",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "bdre"
+        },
+        "y1{1}{3}": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "pha"
+        },
+        "y1{1}{4}": {
+          "class": "char",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "alvtoa"
+        },
+        "y1{2}": {
+          "class": "cell",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{2}{1}": {
+          "class": "logical",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false
+          ]
+        },
+        "y1{2}{2}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "y1{2}{3}": {
+          "class": "logical",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            false,
+            true,
+            true
+          ]
+        },
+        "y1{2}{4}": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "mat2cell|E|sum_mismatch_err": {
+      "fn": "mat2cell",
+      "axis": "E",
+      "probe_id": "sum_mismatch_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "mat2cell|E|negative_block_err": {
+      "fn": "mat2cell",
+      "axis": "E",
+      "probe_id": "negative_block_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cell2struct|A|dim1_columns_as_records": {
+      "fn": "cell2struct",
+      "axis": "A",
+      "probe_id": "dim1_columns_as_records",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "name",
+            "age"
+          ]
+        },
+        "y1(1).name": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "Alice"
+        },
+        "y1(1).age": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        },
+        "y1(2).name": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "Bob"
+        },
+        "y1(2).age": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            25.0
+          ]
+        }
+      }
+    },
+    "cell2struct|A|dim2_rows_as_records": {
+      "fn": "cell2struct",
+      "axis": "A",
+      "probe_id": "dim2_rows_as_records",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "name",
+            "age"
+          ]
+        },
+        "y1(1).name": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "Alice"
+        },
+        "y1(1).age": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        },
+        "y1(2).name": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "Bob"
+        },
+        "y1(2).age": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            25.0
+          ]
+        }
+      }
+    },
+    "cell2struct|A|dim3_on_3d_cell": {
+      "fn": "cell2struct",
+      "axis": "A",
+      "probe_id": "dim3_on_3d_cell",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "lo",
+            "hi"
+          ]
+        },
+        "y1(1).lo": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "y1(1).hi": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y1(2).lo": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        },
+        "y1(2).hi": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y1(3).lo": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        },
+        "y1(3).hi": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        },
+        "y1(4).lo": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        },
+        "y1(4).hi": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            40.0
+          ]
+        }
+      }
+    },
+    "cell2struct|B|string_fieldnames": {
+      "fn": "cell2struct",
+      "axis": "B",
+      "probe_id": "string_fieldnames",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "x",
+            "y",
+            "z"
+          ]
+        },
+        "y1(1).x": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y1(1).y": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y1(1).z": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        }
+      }
+    },
+    "cell2struct|D|empty_2x0_cell_dim1": {
+      "fn": "cell2struct",
+      "axis": "D",
+      "probe_id": "empty_2x0_cell_dim1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            0,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "a",
+            "b"
+          ]
+        }
+      }
+    },
+    "cell2struct|E|field_count_mismatch": {
+      "fn": "cell2struct",
+      "axis": "E",
+      "probe_id": "field_count_mismatch",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cell2struct|E|invalid_fieldname": {
+      "fn": "cell2struct",
+      "axis": "E",
+      "probe_id": "invalid_fieldname",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "struct2cell|A|scalar_struct": {
+      "fn": "struct2cell",
+      "axis": "A",
+      "probe_id": "scalar_struct",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        }
+      }
+    },
+    "struct2cell|D|row_struct_1x2": {
+      "fn": "struct2cell",
+      "axis": "D",
+      "probe_id": "row_struct_1x2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            2,
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "first"
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            20.0,
+            30.0
+          ]
+        },
+        "y1{3}": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "second"
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            40.0,
+            50.0,
+            60.0
+          ]
+        }
+      }
+    },
+    "struct2cell|D|col_struct_2x1": {
+      "fn": "struct2cell",
+      "axis": "D",
+      "probe_id": "col_struct_2x1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "first"
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            20.0,
+            30.0
+          ]
+        },
+        "y1{3}": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "second"
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            40.0,
+            50.0,
+            60.0
+          ]
+        }
+      }
+    },
+    "struct2cell|D|mat_struct_2x2": {
+      "fn": "struct2cell",
+      "axis": "D",
+      "probe_id": "mat_struct_2x2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            2,
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.5
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0
+          ]
+        },
+        "y1{5}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        },
+        "y1{6}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -2.0
+          ]
+        },
+        "y1{7}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        },
+        "y1{8}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            7.25
+          ]
+        }
+      }
+    },
+    "struct2cell|D|zero_fields_and_0x0": {
+      "fn": "struct2cell",
+      "axis": "D",
+      "probe_id": "zero_fields_and_0x0",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "cell",
+          "size": [
+            0,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{2}": {
+          "class": "cell",
+          "size": [
+            0,
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "cell"
+        }
+      }
+    },
+    "struct2cell|E|non_struct_err": {
+      "fn": "struct2cell",
+      "axis": "E",
+      "probe_id": "non_struct_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "struct2cell|E|too_many_outs": {
+      "fn": "struct2cell",
+      "axis": "E",
+      "probe_id": "too_many_outs",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "deal|A|single_to_nout1": {
+      "fn": "deal",
+      "axis": "A",
+      "probe_id": "single_to_nout1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            42.0
+          ]
+        }
+      }
+    },
+    "deal|C|single_broadcast_nout3": {
+      "fn": "deal",
+      "axis": "C",
+      "probe_id": "single_broadcast_nout3",
+      "nout": 3,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            7.5
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            7.5
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            7.5
+          ]
+        }
+      }
+    },
+    "deal|C|array_broadcast_nout4": {
+      "fn": "deal",
+      "axis": "C",
+      "probe_id": "array_broadcast_nout4",
+      "nout": 4,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0,
+            2.0,
+            4.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0,
+            2.0,
+            4.0
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0,
+            2.0,
+            4.0
+          ]
+        },
+        "y4": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0,
+            2.0,
+            4.0
+          ]
+        }
+      }
+    },
+    "deal|C|matching_3_to_3": {
+      "fn": "deal",
+      "axis": "C",
+      "probe_id": "matching_3_to_3",
+      "nout": 3,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y2": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "hi"
+        },
+        "y3": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "deal|C|cell_cslist_expand_nout3": {
+      "fn": "deal",
+      "axis": "C",
+      "probe_id": "cell_cslist_expand_nout3",
+      "nout": 3,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            100.0
+          ]
+        },
+        "y2": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "numkit"
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0
+          ]
+        }
+      }
+    },
+    "deal|D|matching_2_structs_strings": {
+      "fn": "deal",
+      "axis": "D",
+      "probe_id": "matching_2_structs_strings",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "b",
+            "a",
+            "c"
+          ]
+        },
+        "y1(1).b": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y1(1).c": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        },
+        "y2": {
+          "class": "string",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "alpha",
+            "GAMMA",
+            "Beta",
+            "alpha"
+          ]
+        }
+      }
+    },
+    "deal|E|no_args": {
+      "fn": "deal",
+      "axis": "E",
+      "probe_id": "no_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "deal|E|mismatched_nin_nout": {
+      "fn": "deal",
+      "axis": "E",
+      "probe_id": "mismatched_nin_nout",
+      "nout": 3,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cellfun|A|handle_numel": {
+      "fn": "cellfun",
+      "axis": "A",
+      "probe_id": "handle_numel",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            5.0,
+            6.0,
+            5.0
+          ]
+        }
+      }
+    },
+    "cellfun|D|handle_char_output": {
+      "fn": "cellfun",
+      "axis": "D",
+      "probe_id": "handle_char_output",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "paoa"
+        }
+      }
+    },
+    "cellfun|A|multi_cells_plus": {
+      "fn": "cellfun",
+      "axis": "A",
+      "probe_id": "multi_cells_plus",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            11.0,
+            33.0,
+            22.0,
+            44.0
+          ]
+        }
+      }
+    },
+    "cellfun|B|uniform_false_nv": {
+      "fn": "cellfun",
+      "axis": "B",
+      "probe_id": "uniform_false_nv",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "x_1"
+        },
+        "y1{2}": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "y_2"
+        }
+      }
+    },
+    "cellfun|B|uniform_false_eq": {
+      "fn": "cellfun",
+      "axis": "B",
+      "probe_id": "uniform_false_eq",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "cellfun|C|nout2_max_val_idx": {
+      "fn": "cellfun",
+      "axis": "C",
+      "probe_id": "nout2_max_val_idx",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            9.0,
+            10.0,
+            -1.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            1.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "cellfun|B|error_handler_uniform": {
+      "fn": "cellfun",
+      "axis": "B",
+      "probe_id": "error_handler_uniform",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "d?s"
+        }
+      }
+    },
+    "cellfun|B|error_handler_index_nonunif": {
+      "fn": "cellfun",
+      "axis": "B",
+      "probe_id": "error_handler_index_nonunif",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -2.0
+          ]
+        }
+      }
+    },
+    "cellfun|B|legacy_isempty": {
+      "fn": "cellfun",
+      "axis": "B",
+      "probe_id": "legacy_isempty",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            true,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "cellfun|B|legacy_islogical": {
+      "fn": "cellfun",
+      "axis": "B",
+      "probe_id": "legacy_islogical",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "cellfun|B|legacy_isreal": {
+      "fn": "cellfun",
+      "axis": "B",
+      "probe_id": "legacy_isreal",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "cellfun|B|legacy_length": {
+      "fn": "cellfun",
+      "axis": "B",
+      "probe_id": "legacy_length",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            3.0,
+            4.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "cellfun|B|legacy_ndims": {
+      "fn": "cellfun",
+      "axis": "B",
+      "probe_id": "legacy_ndims",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            2.0,
+            3.0
+          ]
+        }
+      }
+    },
+    "cellfun|B|legacy_prodofsize": {
+      "fn": "cellfun",
+      "axis": "B",
+      "probe_id": "legacy_prodofsize",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            3.0,
+            8.0
+          ]
+        }
+      }
+    },
+    "cellfun|B|legacy_size_k": {
+      "fn": "cellfun",
+      "axis": "B",
+      "probe_id": "legacy_size_k",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            3.0,
+            0.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0,
+            1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "cellfun|B|legacy_isclass": {
+      "fn": "cellfun",
+      "axis": "B",
+      "probe_id": "legacy_isclass",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            false,
+            false
+          ]
+        },
+        "y1{2}": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "cellfun|D|empty_cell_0x3_preserve": {
+      "fn": "cellfun",
+      "axis": "D",
+      "probe_id": "empty_cell_0x3_preserve",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            0,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        }
+      }
+    },
+    "cellfun|E|non_scalar_uniform_err": {
+      "fn": "cellfun",
+      "axis": "E",
+      "probe_id": "non_scalar_uniform_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cellfun|E|mismatched_cell_dims": {
+      "fn": "cellfun",
+      "axis": "E",
+      "probe_id": "mismatched_cell_dims",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cellfun|E|unknown_legacy_str": {
+      "fn": "cellfun",
+      "axis": "E",
+      "probe_id": "unknown_legacy_str",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "arrayfun|A|unary_2d_poly": {
+      "fn": "arrayfun",
+      "axis": "A",
+      "probe_id": "unary_2d_poly",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            15.0,
+            3.0,
+            1.25,
+            0.0,
+            24.0,
+            -0.75,
+            5.25,
+            0.0,
+            35.0,
+            -0.75,
+            8.0,
+            1.25
+          ]
+        }
+      }
+    },
+    "arrayfun|A|binary_hypot": {
+      "fn": "arrayfun",
+      "axis": "A",
+      "probe_id": "binary_hypot",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0,
+            17.0,
+            13.0,
+            25.0
+          ]
+        }
+      }
+    },
+    "arrayfun|A|ternary_fma": {
+      "fn": "arrayfun",
+      "axis": "A",
+      "probe_id": "ternary_fma",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            15.0,
+            35.0,
+            90.0
+          ]
+        }
+      }
+    },
+    "arrayfun|B|uniform_false_nv": {
+      "fn": "arrayfun",
+      "axis": "B",
+      "probe_id": "uniform_false_nv",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "arrayfun|B|uniform_false_eq": {
+      "fn": "arrayfun",
+      "axis": "B",
+      "probe_id": "uniform_false_eq",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            -4.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            7.0,
+            -7.0
+          ]
+        }
+      }
+    },
+    "arrayfun|C|nout2_quot_rem": {
+      "fn": "arrayfun",
+      "axis": "C",
+      "probe_id": "nout2_quot_rem",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            3.0,
+            6.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "arrayfun|B|error_handler_oob": {
+      "fn": "arrayfun",
+      "axis": "B",
+      "probe_id": "error_handler_oob",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            2.0,
+            -3.0
+          ]
+        }
+      }
+    },
+    "arrayfun|D|struct_array_2x2": {
+      "fn": "arrayfun",
+      "axis": "D",
+      "probe_id": "struct_array_2x2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.5,
+            30.0,
+            18.0,
+            47.25
+          ]
+        }
+      }
+    },
+    "arrayfun|D|int_and_empty_0x3": {
+      "fn": "arrayfun",
+      "axis": "D",
+      "probe_id": "int_and_empty_0x3",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "logical",
+          "size": [
+            2,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            true,
+            false
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            0,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        }
+      }
+    },
+    "arrayfun|E|non_scalar_uniform_err": {
+      "fn": "arrayfun",
+      "axis": "E",
+      "probe_id": "non_scalar_uniform_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "arrayfun|E|size_mismatch_err": {
+      "fn": "arrayfun",
+      "axis": "E",
+      "probe_id": "size_mismatch_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "struct|A|zero_args_scalar": {
+      "fn": "struct",
+      "axis": "A",
+      "probe_id": "zero_args_scalar",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": []
+        }
+      }
+    },
+    "struct|A|empty_brackets_0x0": {
+      "fn": "struct",
+      "axis": "A",
+      "probe_id": "empty_brackets_0x0",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": []
+        }
+      }
+    },
+    "struct|A|scalar_multi_fields": {
+      "fn": "struct",
+      "axis": "A",
+      "probe_id": "scalar_multi_fields",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y1(1).b": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0
+          ]
+        },
+        "y1(1).c": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "hi"
+        }
+      }
+    },
+    "struct|A|cell_and_scalar_broadcast_2x2": {
+      "fn": "struct",
+      "axis": "A",
+      "probe_id": "cell_and_scalar_broadcast_2x2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "id",
+            "kind"
+          ]
+        },
+        "y1(1).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "y1(1).kind": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "node"
+        },
+        "y1(2).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        },
+        "y1(2).kind": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "node"
+        },
+        "y1(3).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        },
+        "y1(3).kind": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "node"
+        },
+        "y1(4).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        },
+        "y1(4).kind": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "node"
+        }
+      }
+    },
+    "struct|A|double_brace_cell_field": {
+      "fn": "struct",
+      "axis": "A",
+      "probe_id": "double_brace_cell_field",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "items",
+            "count"
+          ]
+        },
+        "y1(1).items": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1(1).items{1}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "x"
+        },
+        "y1(1).items{2}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "y"
+        },
+        "y1(1).items{3}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "z"
+        },
+        "y1(1).count": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        }
+      }
+    },
+    "struct|D|empty_cell_0x0_and_0x3": {
+      "fn": "struct",
+      "axis": "D",
+      "probe_id": "empty_cell_0x0_and_0x3",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "struct",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "a",
+            "b"
+          ]
+        },
+        "y1{2}": {
+          "class": "struct",
+          "size": [
+            0,
+            3
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "a",
+            "b"
+          ]
+        }
+      }
+    },
+    "struct|D|copy_struct_arg": {
+      "fn": "struct",
+      "axis": "D",
+      "probe_id": "copy_struct_arg",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "b",
+            "a",
+            "c"
+          ]
+        },
+        "y1(1).b": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y1(1).c": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        }
+      }
+    },
+    "struct|E|odd_nv_args": {
+      "fn": "struct",
+      "axis": "E",
+      "probe_id": "odd_nv_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "struct|E|mismatched_cell_dims": {
+      "fn": "struct",
+      "axis": "E",
+      "probe_id": "mismatched_cell_dims",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "struct|E|invalid_fieldname": {
+      "fn": "struct",
+      "axis": "E",
+      "probe_id": "invalid_fieldname",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "fieldnames|A|insertion_order": {
+      "fn": "fieldnames",
+      "axis": "A",
+      "probe_id": "insertion_order",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "b"
+        },
+        "y1{2}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "a"
+        },
+        "y1{3}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "c"
+        }
+      }
+    },
+    "fieldnames|D|struct_array_2x2": {
+      "fn": "fieldnames",
+      "axis": "D",
+      "probe_id": "struct_array_2x2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "id"
+        },
+        "y1{2}": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "val"
+        }
+      }
+    },
+    "fieldnames|D|zero_fields_and_0x0_typed": {
+      "fn": "fieldnames",
+      "axis": "D",
+      "probe_id": "zero_fields_and_0x0_typed",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "cell",
+          "size": [
+            0,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{2}": {
+          "class": "cell",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{2}{1}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "u"
+        },
+        "y1{2}{2}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "v"
+        }
+      }
+    },
+    "fieldnames|E|numeric_err": {
+      "fn": "fieldnames",
+      "axis": "E",
+      "probe_id": "numeric_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "fieldnames|E|too_many_outs": {
+      "fn": "fieldnames",
+      "axis": "E",
+      "probe_id": "too_many_outs",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isfield|A|char_hit_and_miss": {
+      "fn": "isfield",
+      "axis": "A",
+      "probe_id": "char_hit_and_miss",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "isfield|B|string_scalar": {
+      "fn": "isfield",
+      "axis": "B",
+      "probe_id": "string_scalar",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "isfield|D|cellstr_array": {
+      "fn": "isfield",
+      "axis": "D",
+      "probe_id": "cellstr_array",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "isfield|D|string_2d_array": {
+      "fn": "isfield",
+      "axis": "D",
+      "probe_id": "string_2d_array",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            false,
+            true
+          ]
+        }
+      }
+    },
+    "isfield|D|empty_0x0_typed_and_nonstruct": {
+      "fn": "isfield",
+      "axis": "D",
+      "probe_id": "empty_0x0_typed_and_nonstruct",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "isfield|E|one_arg": {
+      "fn": "isfield",
+      "axis": "E",
+      "probe_id": "one_arg",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isfield|E|too_many_outs": {
+      "fn": "isfield",
+      "axis": "E",
+      "probe_id": "too_many_outs",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "getfield|A|scalar_char": {
+      "fn": "getfield",
+      "axis": "A",
+      "probe_id": "scalar_char",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        }
+      }
+    },
+    "getfield|B|scalar_string": {
+      "fn": "getfield",
+      "axis": "B",
+      "probe_id": "scalar_string",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        }
+      }
+    },
+    "getfield|A|struct_arr_elem": {
+      "fn": "getfield",
+      "axis": "A",
+      "probe_id": "struct_arr_elem",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "second"
+        }
+      }
+    },
+    "getfield|A|nested_struct_and_vec_idx": {
+      "fn": "getfield",
+      "axis": "A",
+      "probe_id": "nested_struct_and_vec_idx",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            60.0
+          ]
+        }
+      }
+    },
+    "getfield|A|deep_multi_level_idx": {
+      "fn": "getfield",
+      "axis": "A",
+      "probe_id": "deep_multi_level_idx",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0
+          ]
+        }
+      }
+    },
+    "getfield|D|sub2d_struct_idx": {
+      "fn": "getfield",
+      "axis": "D",
+      "probe_id": "sub2d_struct_idx",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        }
+      }
+    },
+    "getfield|E|nonexistent_field": {
+      "fn": "getfield",
+      "axis": "E",
+      "probe_id": "nonexistent_field",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "getfield|E|oob_struct_index": {
+      "fn": "getfield",
+      "axis": "E",
+      "probe_id": "oob_struct_index",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "setfield|A|update_existing": {
+      "fn": "setfield",
+      "axis": "A",
+      "probe_id": "update_existing",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "b",
+            "a",
+            "c"
+          ]
+        },
+        "y1(1).b": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            999.0
+          ]
+        },
+        "y1(1).c": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        }
+      }
+    },
+    "setfield|A|create_new_field": {
+      "fn": "setfield",
+      "axis": "A",
+      "probe_id": "create_new_field",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "b",
+            "a",
+            "c",
+            "d"
+          ]
+        },
+        "y1(1).b": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y1(1).c": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        },
+        "y1(1).d": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            7.0,
+            8.0
+          ]
+        }
+      }
+    },
+    "setfield|A|struct_arr_elem": {
+      "fn": "setfield",
+      "axis": "A",
+      "probe_id": "struct_arr_elem",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "tag",
+            "f"
+          ]
+        },
+        "y1(1).tag": {
+          "class": "char",
+          "size": [
+            1,
+            7
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "updated"
+        },
+        "y1(1).f": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            20.0,
+            30.0
+          ]
+        },
+        "y1(2).tag": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "second"
+        },
+        "y1(2).f": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            40.0,
+            50.0,
+            60.0
+          ]
+        }
+      }
+    },
+    "setfield|A|nested_struct_and_vec_idx": {
+      "fn": "setfield",
+      "axis": "A",
+      "probe_id": "nested_struct_and_vec_idx",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "tag",
+            "f"
+          ]
+        },
+        "y1(1).tag": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "first"
+        },
+        "y1(1).f": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            20.0,
+            30.0
+          ]
+        },
+        "y1(2).tag": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "second"
+        },
+        "y1(2).f": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            40.0,
+            50.0,
+            777.0
+          ]
+        }
+      }
+    },
+    "setfield|A|deep_autovivify": {
+      "fn": "setfield",
+      "axis": "A",
+      "probe_id": "deep_autovivify",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "outer"
+          ]
+        },
+        "y1(1).outer": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "inner"
+          ]
+        },
+        "y1(1).outer(1).inner": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            42.0
+          ]
+        }
+      }
+    },
+    "setfield|D|sub2d_struct_idx": {
+      "fn": "setfield",
+      "axis": "D",
+      "probe_id": "sub2d_struct_idx",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "id",
+            "val"
+          ]
+        },
+        "y1(1).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "y1(1).val": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.5
+          ]
+        },
+        "y1(2).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        },
+        "y1(2).val": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0
+          ]
+        },
+        "y1(3).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        },
+        "y1(3).val": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            123.5
+          ]
+        },
+        "y1(4).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        },
+        "y1(4).val": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            7.25
+          ]
+        }
+      }
+    },
+    "setfield|E|two_args": {
+      "fn": "setfield",
+      "axis": "E",
+      "probe_id": "two_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "setfield|E|invalid_fieldname": {
+      "fn": "setfield",
+      "axis": "E",
+      "probe_id": "invalid_fieldname",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "rmfield|A|single_char": {
+      "fn": "rmfield",
+      "axis": "A",
+      "probe_id": "single_char",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "b",
+            "c"
+          ]
+        },
+        "y1(1).b": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y1(1).c": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        }
+      }
+    },
+    "rmfield|B|single_string": {
+      "fn": "rmfield",
+      "axis": "B",
+      "probe_id": "single_string",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "a",
+            "c"
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y1(1).c": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        }
+      }
+    },
+    "rmfield|A|cellstr_list": {
+      "fn": "rmfield",
+      "axis": "A",
+      "probe_id": "cellstr_list",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "a"
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        }
+      }
+    },
+    "rmfield|D|string_vec_list": {
+      "fn": "rmfield",
+      "axis": "D",
+      "probe_id": "string_vec_list",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "b"
+          ]
+        },
+        "y1(1).b": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        }
+      }
+    },
+    "rmfield|D|struct_array_2x2": {
+      "fn": "rmfield",
+      "axis": "D",
+      "probe_id": "struct_array_2x2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "id"
+          ]
+        },
+        "y1(1).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "y1(2).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        },
+        "y1(3).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        },
+        "y1(4).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        }
+      }
+    },
+    "rmfield|D|empty_cell_noop": {
+      "fn": "rmfield",
+      "axis": "D",
+      "probe_id": "empty_cell_noop",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "b",
+            "a",
+            "c"
+          ]
+        },
+        "y1(1).b": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y1(1).c": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        }
+      }
+    },
+    "rmfield|E|nonexistent_field": {
+      "fn": "rmfield",
+      "axis": "E",
+      "probe_id": "nonexistent_field",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "rmfield|E|non_struct_err": {
+      "fn": "rmfield",
+      "axis": "E",
+      "probe_id": "non_struct_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "orderfields|A|ascii_alpha_1out": {
+      "fn": "orderfields",
+      "axis": "A",
+      "probe_id": "ascii_alpha_1out",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "B",
+            "a",
+            "m",
+            "z"
+          ]
+        },
+        "y1(1).B": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        },
+        "y1(1).m": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        },
+        "y1(1).z": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        }
+      }
+    },
+    "orderfields|C|ascii_alpha_nout2_perm": {
+      "fn": "orderfields",
+      "axis": "C",
+      "probe_id": "ascii_alpha_nout2_perm",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "B",
+            "a",
+            "m",
+            "z"
+          ]
+        },
+        "y1(1).B": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        },
+        "y1(1).m": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        },
+        "y1(1).z": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            2.0,
+            4.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "orderfields|A|template_struct_1out": {
+      "fn": "orderfields",
+      "axis": "A",
+      "probe_id": "template_struct_1out",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "c",
+            "b",
+            "a"
+          ]
+        },
+        "y1(1).c": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        },
+        "y1(1).b": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        }
+      }
+    },
+    "orderfields|C|template_struct_nout2": {
+      "fn": "orderfields",
+      "axis": "C",
+      "probe_id": "template_struct_nout2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "a",
+            "c",
+            "b"
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y1(1).c": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        },
+        "y1(1).b": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            3.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "orderfields|B|cellstr_names_nout2": {
+      "fn": "orderfields",
+      "axis": "B",
+      "probe_id": "cellstr_names_nout2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "c",
+            "a",
+            "b"
+          ]
+        },
+        "y1(1).c": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y1(1).b": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            2.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "orderfields|B|string_names_1out": {
+      "fn": "orderfields",
+      "axis": "B",
+      "probe_id": "string_names_1out",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y1(1).b": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y1(1).c": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        }
+      }
+    },
+    "orderfields|C|perm_vector_nout2": {
+      "fn": "orderfields",
+      "axis": "C",
+      "probe_id": "perm_vector_nout2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "c",
+            "b",
+            "a"
+          ]
+        },
+        "y1(1).c": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0
+          ]
+        },
+        "y1(1).b": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "y1(1).a": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            1.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "orderfields|D|struct_array_2x2": {
+      "fn": "orderfields",
+      "axis": "D",
+      "probe_id": "struct_array_2x2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "val",
+            "id"
+          ]
+        },
+        "y1(1).val": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.5
+          ]
+        },
+        "y1(1).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "y1(2).val": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0
+          ]
+        },
+        "y1(2).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        },
+        "y1(3).val": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -2.0
+          ]
+        },
+        "y1(3).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        },
+        "y1(4).val": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            7.25
+          ]
+        },
+        "y1(4).id": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        }
+      }
+    },
+    "orderfields|E|mismatched_template_fields": {
+      "fn": "orderfields",
+      "axis": "E",
+      "probe_id": "mismatched_template_fields",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "orderfields|E|invalid_perm_vector": {
+      "fn": "orderfields",
+      "axis": "E",
+      "probe_id": "invalid_perm_vector",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "structfun|A|uniform_default_col": {
+      "fn": "structfun",
+      "axis": "A",
+      "probe_id": "uniform_default_col",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0,
+            30.0,
+            -5.0
+          ]
+        }
+      }
+    },
+    "structfun|D|uniform_logical_col": {
+      "fn": "structfun",
+      "axis": "D",
+      "probe_id": "uniform_logical_col",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            true
+          ]
+        }
+      }
+    },
+    "structfun|B|uniform_false_nv_struct_out": {
+      "fn": "structfun",
+      "axis": "B",
+      "probe_id": "uniform_false_nv_struct_out",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "u",
+            "v"
+          ]
+        },
+        "y1(1).u": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            4.0
+          ]
+        },
+        "y1(1).v": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0,
+            8.0,
+            10.0
+          ]
+        }
+      }
+    },
+    "structfun|B|uniform_false_eq_struct_out": {
+      "fn": "structfun",
+      "axis": "B",
+      "probe_id": "uniform_false_eq_struct_out",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "p",
+            "q"
+          ]
+        },
+        "y1(1).p": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "cba"
+        },
+        "y1(1).q": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0,
+            10.0
+          ]
+        }
+      }
+    },
+    "structfun|C|nout2_max_val_idx": {
+      "fn": "structfun",
+      "axis": "C",
+      "probe_id": "nout2_max_val_idx",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            9.0,
+            -1.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "structfun|B|error_handler_nv": {
+      "fn": "structfun",
+      "axis": "B",
+      "probe_id": "error_handler_nv",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0,
+            -1.0
+          ]
+        }
+      }
+    },
+    "structfun|D|zero_field_struct": {
+      "fn": "structfun",
+      "axis": "D",
+      "probe_id": "zero_field_struct",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            0,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y1{2}": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": []
+        }
+      }
+    },
+    "structfun|E|non_scalar_struct_err": {
+      "fn": "structfun",
+      "axis": "E",
+      "probe_id": "non_scalar_struct_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "structfun|E|non_scalar_out_uniform_err": {
+      "fn": "structfun",
+      "axis": "E",
+      "probe_id": "non_scalar_out_uniform_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "str2func|A|builtin_handle_obj": {
+      "fn": "str2func",
+      "axis": "A",
+      "probe_id": "builtin_handle_obj",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "function_handle",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "object"
+        }
+      }
+    },
+    "str2func|A|builtin_eval_roundtrip": {
+      "fn": "str2func",
+      "axis": "A",
+      "probe_id": "builtin_eval_roundtrip",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "hypot"
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0
+          ]
+        }
+      }
+    },
+    "str2func|B|anonymous_expr_eval": {
+      "fn": "str2func",
+      "axis": "B",
+      "probe_id": "anonymous_expr_eval",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            25.0
+          ]
+        }
+      }
+    },
+    "str2func|D|string_scalar_input": {
+      "fn": "str2func",
+      "axis": "D",
+      "probe_id": "string_scalar_input",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            9.0
+          ]
+        }
+      }
+    },
+    "str2func|E|numeric_input_err": {
+      "fn": "str2func",
+      "axis": "E",
+      "probe_id": "numeric_input_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "str2func|E|empty_char_err": {
+      "fn": "str2func",
+      "axis": "E",
+      "probe_id": "empty_char_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "func2str|A|named_builtin_handle": {
+      "fn": "func2str",
+      "axis": "A",
+      "probe_id": "named_builtin_handle",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "plus"
+        }
+      }
+    },
+    "func2str|D|anonymous_handle": {
+      "fn": "func2str",
+      "axis": "D",
+      "probe_id": "anonymous_handle",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "char",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "@(x)x.^2+1"
+        }
+      }
+    },
+    "func2str|A|roundtrip_with_str2func": {
+      "fn": "func2str",
+      "axis": "A",
+      "probe_id": "roundtrip_with_str2func",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "atan2"
+        }
+      }
+    },
+    "func2str|E|char_not_handle_err": {
+      "fn": "func2str",
+      "axis": "E",
+      "probe_id": "char_not_handle_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "func2str|E|no_args": {
+      "fn": "func2str",
+      "axis": "E",
+      "probe_id": "no_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "feval|A|handle_hypot": {
+      "fn": "feval",
+      "axis": "A",
+      "probe_id": "handle_hypot",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        }
+      }
+    },
+    "feval|B|char_name_sum_dim": {
+      "fn": "feval",
+      "axis": "B",
+      "probe_id": "char_name_sum_dim",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0,
+            7.0,
+            6.5
+          ]
+        }
+      }
+    },
+    "feval|B|string_name_min": {
+      "fn": "feval",
+      "axis": "B",
+      "probe_id": "string_name_min",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -1.5
+          ]
+        }
+      }
+    },
+    "feval|A|anon_handle_3args": {
+      "fn": "feval",
+      "axis": "A",
+      "probe_id": "anon_handle_3args",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            17.0
+          ]
+        }
+      }
+    },
+    "feval|C|nout2_max_val_idx": {
+      "fn": "feval",
+      "axis": "C",
+      "probe_id": "nout2_max_val_idx",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            9.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        }
+      }
+    },
+    "feval|C|nout3_find_ijv": {
+      "fn": "feval",
+      "axis": "C",
+      "probe_id": "nout3_find_ijv",
+      "nout": 3,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            1.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -3.0,
+            7.0
+          ]
+        }
+      }
+    },
+    "feval|A|zero_extra_args_eye": {
+      "fn": "feval",
+      "axis": "A",
+      "probe_id": "zero_extra_args_eye",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "feval|E|nonexistent_fn_name": {
+      "fn": "feval",
+      "axis": "E",
+      "probe_id": "nonexistent_fn_name",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "feval|E|numeric_first_arg": {
+      "fn": "feval",
+      "axis": "E",
+      "probe_id": "numeric_first_arg",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    }
+  }
+}

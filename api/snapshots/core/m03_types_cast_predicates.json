@@ -1,0 +1,4690 @@
+{
+  "schema_version": 1,
+  "reference_engine": "MATLAB R2025b",
+  "domain": "core",
+  "module": "m03_types_cast_predicates",
+  "probes": {
+    "double|A|from_single": {
+      "fn": "double",
+      "axis": "A",
+      "probe_id": "from_single",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            -2.0,
+            1.5,
+            -1.0,
+            5.0,
+            0.5,
+            2.5,
+            1.0,
+            6.0,
+            0.5,
+            3.0,
+            -1.5
+          ]
+        }
+      }
+    },
+    "double|D|from_i32": {
+      "fn": "double",
+      "axis": "D",
+      "probe_id": "from_i32",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            12.0,
+            -9.0,
+            -5.0,
+            18.0,
+            0.0,
+            4.0,
+            27.0,
+            -3.0
+          ]
+        }
+      }
+    },
+    "double|D|from_logical": {
+      "fn": "double",
+      "axis": "D",
+      "probe_id": "from_logical",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "double|D|from_char": {
+      "fn": "double",
+      "axis": "D",
+      "probe_id": "from_char",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            65.0,
+            66.0,
+            67.0
+          ]
+        }
+      }
+    },
+    "double|D|from_string": {
+      "fn": "double",
+      "axis": "D",
+      "probe_id": "from_string",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            12.5,
+            -3.0,
+            "NaN"
+          ]
+        }
+      }
+    },
+    "double|D|from_cplx_sng": {
+      "fn": "double",
+      "axis": "D",
+      "probe_id": "from_cplx_sng",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            2.0,
+            0.5,
+            -1.0,
+            -1.0,
+            3.0,
+            0.25,
+            0.5,
+            -1.5,
+            4.0
+          ],
+          "imag": [
+            1.0,
+            -0.5,
+            2.0,
+            0.5,
+            2.0,
+            -1.0,
+            -1.5,
+            1.0,
+            -0.5
+          ]
+        }
+      }
+    },
+    "double|D|from_sparse_keep": {
+      "fn": "double",
+      "axis": "D",
+      "probe_id": "from_sparse_keep",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            4
+          ],
+          "sparse": true,
+          "kind": "sparse_float",
+          "complex": false,
+          "triplets": [
+            [
+              1,
+              1,
+              4.0
+            ],
+            [
+              3,
+              1,
+              -1.5
+            ],
+            [
+              2,
+              2,
+              3.0
+            ],
+            [
+              4,
+              3,
+              2.5
+            ],
+            [
+              1,
+              4,
+              0.5
+            ],
+            [
+              4,
+              4,
+              5.0
+            ]
+          ]
+        }
+      }
+    },
+    "double|E|arg0_err": {
+      "fn": "double",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "double|E|cell_err": {
+      "fn": "double",
+      "axis": "E",
+      "probe_id": "cell_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "double|E|too_many_out": {
+      "fn": "double",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "single|A|from_double": {
+      "fn": "single",
+      "axis": "A",
+      "probe_id": "from_double",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            -2.0,
+            1.5,
+            -1.0,
+            5.0,
+            0.5,
+            2.5,
+            1.0,
+            6.0,
+            0.5,
+            3.0,
+            -1.5
+          ]
+        }
+      }
+    },
+    "single|D|from_i32": {
+      "fn": "single",
+      "axis": "D",
+      "probe_id": "from_i32",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            2,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            12.0,
+            -9.0,
+            -5.0,
+            18.0,
+            0.0,
+            4.0,
+            27.0,
+            -3.0
+          ]
+        }
+      }
+    },
+    "single|D|from_logical": {
+      "fn": "single",
+      "axis": "D",
+      "probe_id": "from_logical",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "single|D|from_char": {
+      "fn": "single",
+      "axis": "D",
+      "probe_id": "from_char",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            65.0,
+            66.0,
+            67.0
+          ]
+        }
+      }
+    },
+    "single|E|from_string_err": {
+      "fn": "single",
+      "axis": "E",
+      "probe_id": "from_string_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "single|D|from_cplx": {
+      "fn": "single",
+      "axis": "D",
+      "probe_id": "from_cplx",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            3,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            2.0,
+            0.5,
+            -1.0,
+            -1.0,
+            3.0,
+            0.25,
+            0.5,
+            -1.5,
+            4.0
+          ],
+          "imag": [
+            1.0,
+            -0.5,
+            2.0,
+            0.5,
+            2.0,
+            -1.0,
+            -1.5,
+            1.0,
+            -0.5
+          ]
+        }
+      }
+    },
+    "single|E|arg0_err": {
+      "fn": "single",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "single|D|sparse_single_r2025b": {
+      "fn": "single",
+      "axis": "D",
+      "probe_id": "sparse_single_r2025b",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            4,
+            4
+          ],
+          "sparse": true,
+          "kind": "sparse_float",
+          "complex": false,
+          "triplets": [
+            [
+              1,
+              1,
+              4.0
+            ],
+            [
+              3,
+              1,
+              -1.5
+            ],
+            [
+              2,
+              2,
+              3.0
+            ],
+            [
+              4,
+              3,
+              2.5
+            ],
+            [
+              1,
+              4,
+              0.5
+            ],
+            [
+              4,
+              4,
+              5.0
+            ]
+          ]
+        }
+      }
+    },
+    "single|E|too_many_out": {
+      "fn": "single",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "logical|A|from_double": {
+      "fn": "logical",
+      "axis": "A",
+      "probe_id": "from_double",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "logical|D|from_i32": {
+      "fn": "logical",
+      "axis": "D",
+      "probe_id": "from_i32",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            2,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "logical|D|from_char": {
+      "fn": "logical",
+      "axis": "D",
+      "probe_id": "from_char",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            true
+          ]
+        }
+      }
+    },
+    "logical|D|from_sparse": {
+      "fn": "logical",
+      "axis": "D",
+      "probe_id": "from_sparse",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            4,
+            4
+          ],
+          "sparse": true,
+          "kind": "sparse_logical",
+          "triplets": [
+            [
+              1,
+              1,
+              true
+            ],
+            [
+              3,
+              1,
+              true
+            ],
+            [
+              2,
+              2,
+              true
+            ],
+            [
+              4,
+              3,
+              true
+            ],
+            [
+              1,
+              4,
+              true
+            ],
+            [
+              4,
+              4,
+              true
+            ]
+          ]
+        }
+      }
+    },
+    "logical|D|empty_03": {
+      "fn": "logical",
+      "axis": "D",
+      "probe_id": "empty_03",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            0,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": []
+        }
+      }
+    },
+    "logical|E|nan_err": {
+      "fn": "logical",
+      "axis": "E",
+      "probe_id": "nan_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "logical|E|cplx_err": {
+      "fn": "logical",
+      "axis": "E",
+      "probe_id": "cplx_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "logical|E|too_many_out": {
+      "fn": "logical",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "int8|A|round_sat": {
+      "fn": "int8",
+      "axis": "A",
+      "probe_id": "round_sat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int8",
+          "size": [
+            1,
+            9
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -128,
+            -3,
+            -1,
+            0,
+            3,
+            127,
+            0,
+            127,
+            -128
+          ]
+        }
+      }
+    },
+    "int8|D|from_logical": {
+      "fn": "int8",
+      "axis": "D",
+      "probe_id": "from_logical",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int8",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "int8|E|sparse_err": {
+      "fn": "int8",
+      "axis": "E",
+      "probe_id": "sparse_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "int8|E|too_many_out": {
+      "fn": "int8",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "int16|A|round_sat": {
+      "fn": "int16",
+      "axis": "A",
+      "probe_id": "round_sat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int16",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -32768,
+            -3,
+            3,
+            32767,
+            0
+          ]
+        }
+      }
+    },
+    "int16|D|from_single": {
+      "fn": "int16",
+      "axis": "D",
+      "probe_id": "from_single",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int16",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            4,
+            -2,
+            2,
+            7,
+            1
+          ]
+        }
+      }
+    },
+    "int16|E|arg0_err": {
+      "fn": "int16",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "int16|E|too_many_out": {
+      "fn": "int16",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "int32|A|round_sat": {
+      "fn": "int32",
+      "axis": "A",
+      "probe_id": "round_sat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int32",
+          "size": [
+            1,
+            7
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -4,
+            -1,
+            1,
+            4,
+            0,
+            2147483647,
+            -2147483648
+          ]
+        }
+      }
+    },
+    "int32|D|from_u8": {
+      "fn": "int32",
+      "axis": "D",
+      "probe_id": "from_u8",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int32",
+          "size": [
+            2,
+            4
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            10,
+            128,
+            200,
+            64,
+            55,
+            255,
+            0,
+            3
+          ]
+        }
+      }
+    },
+    "int32|E|cell_err": {
+      "fn": "int32",
+      "axis": "E",
+      "probe_id": "cell_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "int32|E|too_many_out": {
+      "fn": "int32",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "int64|A|large_exact": {
+      "fn": "int64",
+      "axis": "A",
+      "probe_id": "large_exact",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int64",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -9007199254740992,
+            -3,
+            3,
+            9007199254740992
+          ]
+        }
+      }
+    },
+    "int64|D|inf_nan_sat": {
+      "fn": "int64",
+      "axis": "D",
+      "probe_id": "inf_nan_sat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int64",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            0,
+            "9223372036854775807",
+            "-9223372036854775808"
+          ]
+        }
+      }
+    },
+    "int64|E|arg0_err": {
+      "fn": "int64",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "int64|E|too_many_out": {
+      "fn": "int64",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "uint8|A|round_sat": {
+      "fn": "uint8",
+      "axis": "A",
+      "probe_id": "round_sat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint8",
+          "size": [
+            1,
+            7
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            0,
+            0,
+            1,
+            3,
+            255,
+            0,
+            255
+          ]
+        }
+      }
+    },
+    "uint8|D|from_char": {
+      "fn": "uint8",
+      "axis": "D",
+      "probe_id": "from_char",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint8",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            65,
+            90,
+            48,
+            57
+          ]
+        }
+      }
+    },
+    "uint8|E|sparse_err": {
+      "fn": "uint8",
+      "axis": "E",
+      "probe_id": "sparse_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "uint8|E|too_many_out": {
+      "fn": "uint8",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "uint16|A|round_sat": {
+      "fn": "uint16",
+      "axis": "A",
+      "probe_id": "round_sat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint16",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            0,
+            3,
+            65535,
+            0
+          ]
+        }
+      }
+    },
+    "uint16|D|from_i16_neg_clamp": {
+      "fn": "uint16",
+      "axis": "D",
+      "probe_id": "from_i16_neg_clamp",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint16",
+          "size": [
+            2,
+            4
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            100,
+            0,
+            0,
+            80,
+            25,
+            0,
+            300,
+            10
+          ]
+        }
+      }
+    },
+    "uint16|E|arg0_err": {
+      "fn": "uint16",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "uint16|E|too_many_out": {
+      "fn": "uint16",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "uint32|A|round_sat": {
+      "fn": "uint32",
+      "axis": "A",
+      "probe_id": "round_sat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint32",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            0,
+            1,
+            3,
+            4294967295,
+            0
+          ]
+        }
+      }
+    },
+    "uint32|D|empty_03": {
+      "fn": "uint32",
+      "axis": "D",
+      "probe_id": "empty_03",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint32",
+          "size": [
+            0,
+            3
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": []
+        }
+      }
+    },
+    "uint32|E|arg0_err": {
+      "fn": "uint32",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "uint32|E|too_many_out": {
+      "fn": "uint32",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "uint64|A|round_sat": {
+      "fn": "uint64",
+      "axis": "A",
+      "probe_id": "round_sat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint64",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            0,
+            0,
+            3,
+            1000000000000000,
+            0
+          ]
+        }
+      }
+    },
+    "uint64|D|from_logical": {
+      "fn": "uint64",
+      "axis": "D",
+      "probe_id": "from_logical",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint64",
+          "size": [
+            3,
+            3
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "uint64|E|arg0_err": {
+      "fn": "uint64",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "uint64|E|too_many_out": {
+      "fn": "uint64",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cast|B|cls_int16": {
+      "fn": "cast",
+      "axis": "B",
+      "probe_id": "cls_int16",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int16",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            4,
+            -2,
+            2,
+            -1,
+            5,
+            1,
+            3,
+            1,
+            6,
+            1,
+            3,
+            -2
+          ]
+        }
+      }
+    },
+    "cast|B|str_single": {
+      "fn": "cast",
+      "axis": "B",
+      "probe_id": "str_single",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            2,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            100.0,
+            -15.0,
+            -40.0,
+            80.0,
+            25.0,
+            -200.0,
+            300.0,
+            10.0
+          ]
+        }
+      }
+    },
+    "cast|B|cls_uint8_sat": {
+      "fn": "cast",
+      "axis": "B",
+      "probe_id": "cls_uint8_sat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint8",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            0,
+            10,
+            255
+          ]
+        }
+      }
+    },
+    "cast|B|cls_logical": {
+      "fn": "cast",
+      "axis": "B",
+      "probe_id": "cls_logical",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "cast|B|like_sng": {
+      "fn": "cast",
+      "axis": "B",
+      "probe_id": "like_sng",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            -2.0,
+            1.5,
+            -1.0,
+            5.0,
+            0.5,
+            2.5,
+            1.0,
+            6.0,
+            0.5,
+            3.0,
+            -1.5
+          ]
+        }
+      }
+    },
+    "cast|B|like_cplx": {
+      "fn": "cast",
+      "axis": "B",
+      "probe_id": "like_cplx",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            1.0,
+            3.0,
+            2.0,
+            4.0
+          ],
+          "imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "cast|B|like_sp": {
+      "fn": "cast",
+      "axis": "B",
+      "probe_id": "like_sp",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": true,
+          "kind": "sparse_float",
+          "complex": false,
+          "triplets": [
+            [
+              1,
+              1,
+              1.0
+            ],
+            [
+              2,
+              2,
+              2.0
+            ]
+          ]
+        }
+      }
+    },
+    "cast|E|arg1_err": {
+      "fn": "cast",
+      "axis": "E",
+      "probe_id": "arg1_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cast|E|bad_cls": {
+      "fn": "cast",
+      "axis": "E",
+      "probe_id": "bad_cls",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cast|E|nan_to_log_err": {
+      "fn": "cast",
+      "axis": "E",
+      "probe_id": "nan_to_log_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cast|E|too_many_out": {
+      "fn": "cast",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "typecast|A|u8_to_u16": {
+      "fn": "typecast",
+      "axis": "A",
+      "probe_id": "u8_to_u16",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint16",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "typecast|B|u16_to_str_u8": {
+      "fn": "typecast",
+      "axis": "B",
+      "probe_id": "u16_to_str_u8",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint8",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            2,
+            1,
+            4,
+            3
+          ]
+        }
+      }
+    },
+    "typecast|D|i16_neg_to_u16": {
+      "fn": "typecast",
+      "axis": "D",
+      "probe_id": "i16_neg_to_u16",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            65531
+          ]
+        }
+      }
+    },
+    "typecast|D|dbl_to_u64": {
+      "fn": "typecast",
+      "axis": "D",
+      "probe_id": "dbl_to_u64",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint64",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            "4609434218613702656"
+          ]
+        }
+      }
+    },
+    "typecast|D|sng_to_i32": {
+      "fn": "typecast",
+      "axis": "D",
+      "probe_id": "sng_to_i32",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int32",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            1065353216,
+            -1073741824
+          ]
+        }
+      }
+    },
+    "typecast|D|empty_u8_to_u32": {
+      "fn": "typecast",
+      "axis": "D",
+      "probe_id": "empty_u8_to_u32",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint32",
+          "size": [
+            1,
+            0
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": []
+        }
+      }
+    },
+    "typecast|E|odd_bytes_err": {
+      "fn": "typecast",
+      "axis": "E",
+      "probe_id": "odd_bytes_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "typecast|E|mat2d_err": {
+      "fn": "typecast",
+      "axis": "E",
+      "probe_id": "mat2d_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "typecast|D|cplx_supported": {
+      "fn": "typecast",
+      "axis": "D",
+      "probe_id": "cplx_supported",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint64",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            "4607182418800017408"
+          ]
+        }
+      }
+    },
+    "typecast|E|too_many_out": {
+      "fn": "typecast",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "swapbytes|A|u16_scalar": {
+      "fn": "swapbytes",
+      "axis": "A",
+      "probe_id": "u16_scalar",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            13330
+          ]
+        }
+      }
+    },
+    "swapbytes|D|u32_vec": {
+      "fn": "swapbytes",
+      "axis": "D",
+      "probe_id": "u32_vec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint32",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            16777216,
+            65536
+          ]
+        }
+      }
+    },
+    "swapbytes|D|i16_signed": {
+      "fn": "swapbytes",
+      "axis": "D",
+      "probe_id": "i16_signed",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int16",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -1,
+            513
+          ]
+        }
+      }
+    },
+    "swapbytes|D|u8_noop": {
+      "fn": "swapbytes",
+      "axis": "D",
+      "probe_id": "u8_noop",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint8",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            10,
+            200
+          ]
+        }
+      }
+    },
+    "swapbytes|D|dbl_roundtrip": {
+      "fn": "swapbytes",
+      "axis": "D",
+      "probe_id": "dbl_roundtrip",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5
+          ]
+        }
+      }
+    },
+    "swapbytes|D|mat2d_u16": {
+      "fn": "swapbytes",
+      "axis": "D",
+      "probe_id": "mat2d_u16",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint16",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            256,
+            512,
+            768,
+            1024
+          ]
+        }
+      }
+    },
+    "swapbytes|E|arg0_err": {
+      "fn": "swapbytes",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "swapbytes|E|logical_err": {
+      "fn": "swapbytes",
+      "axis": "E",
+      "probe_id": "logical_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "swapbytes|D|cplx_supported": {
+      "fn": "swapbytes",
+      "axis": "D",
+      "probe_id": "cplx_supported",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            256
+          ]
+        }
+      }
+    },
+    "swapbytes|E|too_many_out": {
+      "fn": "swapbytes",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "eps|A|arg0_dbl": {
+      "fn": "eps",
+      "axis": "A",
+      "probe_id": "arg0_dbl",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.220446049250313e-16
+          ]
+        }
+      }
+    },
+    "eps|A|val_zero_subnorm": {
+      "fn": "eps",
+      "axis": "A",
+      "probe_id": "val_zero_subnorm",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5e-324
+          ]
+        }
+      }
+    },
+    "eps|A|val_array": {
+      "fn": "eps",
+      "axis": "A",
+      "probe_id": "val_array",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            8.881784197001252e-16,
+            2.220446049250313e-16,
+            4.440892098500626e-16,
+            8.881784197001252e-16,
+            1.1102230246251565e-16
+          ]
+        }
+      }
+    },
+    "eps|B|cls_single": {
+      "fn": "eps",
+      "axis": "B",
+      "probe_id": "cls_single",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.1920928955078125e-07
+          ]
+        }
+      }
+    },
+    "eps|B|str_double": {
+      "fn": "eps",
+      "axis": "B",
+      "probe_id": "str_double",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.220446049250313e-16
+          ]
+        }
+      }
+    },
+    "eps|B|like_sng": {
+      "fn": "eps",
+      "axis": "B",
+      "probe_id": "like_sng",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.1920928955078125e-07
+          ]
+        }
+      }
+    },
+    "eps|D|inf_nan_vals": {
+      "fn": "eps",
+      "axis": "D",
+      "probe_id": "inf_nan_vals",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            "NaN",
+            "NaN",
+            "NaN"
+          ]
+        }
+      }
+    },
+    "eps|D|single_val": {
+      "fn": "eps",
+      "axis": "D",
+      "probe_id": "single_val",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            9.5367431640625e-07
+          ]
+        }
+      }
+    },
+    "eps|D|cplx_val": {
+      "fn": "eps",
+      "axis": "D",
+      "probe_id": "cplx_val",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            8.881784197001252e-16
+          ]
+        }
+      }
+    },
+    "eps|E|int_cls_err": {
+      "fn": "eps",
+      "axis": "E",
+      "probe_id": "int_cls_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "eps|E|int_val_err": {
+      "fn": "eps",
+      "axis": "E",
+      "probe_id": "int_val_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "eps|E|too_many_out": {
+      "fn": "eps",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "realmax|A|arg0_dbl": {
+      "fn": "realmax",
+      "axis": "A",
+      "probe_id": "arg0_dbl",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.7976931348623157e+308
+          ]
+        }
+      }
+    },
+    "realmax|B|cls_single": {
+      "fn": "realmax",
+      "axis": "B",
+      "probe_id": "cls_single",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.4028234663852886e+38
+          ]
+        }
+      }
+    },
+    "realmax|B|str_double": {
+      "fn": "realmax",
+      "axis": "B",
+      "probe_id": "str_double",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.7976931348623157e+308
+          ]
+        }
+      }
+    },
+    "realmax|B|like_sng": {
+      "fn": "realmax",
+      "axis": "B",
+      "probe_id": "like_sng",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.4028234663852886e+38
+          ]
+        }
+      }
+    },
+    "realmax|E|int_cls_err": {
+      "fn": "realmax",
+      "axis": "E",
+      "probe_id": "int_cls_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "realmax|E|num_arg_err": {
+      "fn": "realmax",
+      "axis": "E",
+      "probe_id": "num_arg_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "realmax|E|too_many_out": {
+      "fn": "realmax",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "realmin|A|arg0_dbl": {
+      "fn": "realmin",
+      "axis": "A",
+      "probe_id": "arg0_dbl",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.2250738585072014e-308
+          ]
+        }
+      }
+    },
+    "realmin|B|cls_single": {
+      "fn": "realmin",
+      "axis": "B",
+      "probe_id": "cls_single",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.1754943508222875e-38
+          ]
+        }
+      }
+    },
+    "realmin|B|str_double": {
+      "fn": "realmin",
+      "axis": "B",
+      "probe_id": "str_double",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.2250738585072014e-308
+          ]
+        }
+      }
+    },
+    "realmin|B|like_sng": {
+      "fn": "realmin",
+      "axis": "B",
+      "probe_id": "like_sng",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.1754943508222875e-38
+          ]
+        }
+      }
+    },
+    "realmin|E|int_cls_err": {
+      "fn": "realmin",
+      "axis": "E",
+      "probe_id": "int_cls_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "realmin|E|too_many_out": {
+      "fn": "realmin",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "intmax|A|arg0_i32": {
+      "fn": "intmax",
+      "axis": "A",
+      "probe_id": "arg0_i32",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int32",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            2147483647
+          ]
+        }
+      }
+    },
+    "intmax|B|all_signed": {
+      "fn": "intmax",
+      "axis": "B",
+      "probe_id": "all_signed",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "int8",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            127
+          ]
+        },
+        "y1{2}": {
+          "class": "int16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            32767
+          ]
+        },
+        "y1{3}": {
+          "class": "int32",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            2147483647
+          ]
+        },
+        "y1{4}": {
+          "class": "int64",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            "9223372036854775807"
+          ]
+        }
+      }
+    },
+    "intmax|B|all_unsigned": {
+      "fn": "intmax",
+      "axis": "B",
+      "probe_id": "all_unsigned",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "uint8",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            255
+          ]
+        },
+        "y1{2}": {
+          "class": "uint16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            65535
+          ]
+        },
+        "y1{3}": {
+          "class": "uint32",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            4294967295
+          ]
+        },
+        "y1{4}": {
+          "class": "uint64",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            "18446744073709551615"
+          ]
+        }
+      }
+    },
+    "intmax|B|like_i16": {
+      "fn": "intmax",
+      "axis": "B",
+      "probe_id": "like_i16",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            32767
+          ]
+        }
+      }
+    },
+    "intmax|B|like_u8": {
+      "fn": "intmax",
+      "axis": "B",
+      "probe_id": "like_u8",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "uint8",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            255
+          ]
+        }
+      }
+    },
+    "intmax|E|dbl_cls_err": {
+      "fn": "intmax",
+      "axis": "E",
+      "probe_id": "dbl_cls_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "intmax|E|too_many_out": {
+      "fn": "intmax",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "intmin|A|arg0_i32": {
+      "fn": "intmin",
+      "axis": "A",
+      "probe_id": "arg0_i32",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int32",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -2147483648
+          ]
+        }
+      }
+    },
+    "intmin|B|all_signed": {
+      "fn": "intmin",
+      "axis": "B",
+      "probe_id": "all_signed",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "int8",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -128
+          ]
+        },
+        "y1{2}": {
+          "class": "int16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -32768
+          ]
+        },
+        "y1{3}": {
+          "class": "int32",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -2147483648
+          ]
+        },
+        "y1{4}": {
+          "class": "int64",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            "-9223372036854775808"
+          ]
+        }
+      }
+    },
+    "intmin|B|all_unsigned": {
+      "fn": "intmin",
+      "axis": "B",
+      "probe_id": "all_unsigned",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "uint8",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            0
+          ]
+        },
+        "y1{2}": {
+          "class": "uint16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            0
+          ]
+        },
+        "y1{3}": {
+          "class": "uint32",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            0
+          ]
+        },
+        "y1{4}": {
+          "class": "uint64",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            0
+          ]
+        }
+      }
+    },
+    "intmin|B|like_i16": {
+      "fn": "intmin",
+      "axis": "B",
+      "probe_id": "like_i16",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "int16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -32768
+          ]
+        }
+      }
+    },
+    "intmin|E|dbl_cls_err": {
+      "fn": "intmin",
+      "axis": "E",
+      "probe_id": "dbl_cls_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "intmin|E|too_many_out": {
+      "fn": "intmin",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "flintmax|A|arg0_dbl": {
+      "fn": "flintmax",
+      "axis": "A",
+      "probe_id": "arg0_dbl",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            9007199254740992.0
+          ]
+        }
+      }
+    },
+    "flintmax|B|cls_single": {
+      "fn": "flintmax",
+      "axis": "B",
+      "probe_id": "cls_single",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            16777216.0
+          ]
+        }
+      }
+    },
+    "flintmax|B|str_double": {
+      "fn": "flintmax",
+      "axis": "B",
+      "probe_id": "str_double",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            9007199254740992.0
+          ]
+        }
+      }
+    },
+    "flintmax|B|like_sng": {
+      "fn": "flintmax",
+      "axis": "B",
+      "probe_id": "like_sng",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            16777216.0
+          ]
+        }
+      }
+    },
+    "flintmax|E|int_cls_err": {
+      "fn": "flintmax",
+      "axis": "E",
+      "probe_id": "int_cls_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "flintmax|E|too_many_out": {
+      "fn": "flintmax",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "class|A|core_types": {
+      "fn": "class",
+      "axis": "A",
+      "probe_id": "core_types",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "double"
+        },
+        "y1{2}": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "single"
+        },
+        "y1{3}": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "int32"
+        },
+        "y1{4}": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "uint8"
+        },
+        "y1{5}": {
+          "class": "char",
+          "size": [
+            1,
+            7
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "logical"
+        }
+      }
+    },
+    "class|D|containers_sp": {
+      "fn": "class",
+      "axis": "D",
+      "probe_id": "containers_sp",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "double"
+        },
+        "y1{2}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "char"
+        },
+        "y1{3}": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "string"
+        },
+        "y1{4}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "cell"
+        },
+        "y1{5}": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "struct"
+        }
+      }
+    },
+    "class|D|fhandle": {
+      "fn": "class",
+      "axis": "D",
+      "probe_id": "fhandle",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "char",
+          "size": [
+            1,
+            15
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "function_handle"
+        }
+      }
+    },
+    "class|E|arg0_err": {
+      "fn": "class",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "class|E|too_many_out": {
+      "fn": "class",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isa|B|str_double": {
+      "fn": "isa",
+      "axis": "B",
+      "probe_id": "str_double",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "isa|B|cat_numeric": {
+      "fn": "isa",
+      "axis": "B",
+      "probe_id": "cat_numeric",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "isa|B|cat_float": {
+      "fn": "isa",
+      "axis": "B",
+      "probe_id": "cat_float",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "isa|B|cat_integer": {
+      "fn": "isa",
+      "axis": "B",
+      "probe_id": "cat_integer",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "isa|D|sparse_and_fhandle": {
+      "fn": "isa",
+      "axis": "D",
+      "probe_id": "sparse_and_fhandle",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "isa|E|arg1_err": {
+      "fn": "isa",
+      "axis": "E",
+      "probe_id": "arg1_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isa|E|non_text_cls_err": {
+      "fn": "isa",
+      "axis": "E",
+      "probe_id": "non_text_cls_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isa|E|too_many_out": {
+      "fn": "isa",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isnumeric|D|type_matrix": {
+      "fn": "isnumeric",
+      "axis": "D",
+      "probe_id": "type_matrix",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "isnumeric|E|arg0_err": {
+      "fn": "isnumeric",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isnumeric|E|too_many_out": {
+      "fn": "isnumeric",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isfloat|D|type_matrix": {
+      "fn": "isfloat",
+      "axis": "D",
+      "probe_id": "type_matrix",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "isfloat|E|arg0_err": {
+      "fn": "isfloat",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isinteger|D|type_matrix": {
+      "fn": "isinteger",
+      "axis": "D",
+      "probe_id": "type_matrix",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "isinteger|E|arg0_err": {
+      "fn": "isinteger",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "islogical|D|type_matrix": {
+      "fn": "islogical",
+      "axis": "D",
+      "probe_id": "type_matrix",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "islogical|E|arg0_err": {
+      "fn": "islogical",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "ischar|D|type_matrix": {
+      "fn": "ischar",
+      "axis": "D",
+      "probe_id": "type_matrix",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "ischar|E|arg0_err": {
+      "fn": "ischar",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isstring|D|type_matrix": {
+      "fn": "isstring",
+      "axis": "D",
+      "probe_id": "type_matrix",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "isstring|E|arg0_err": {
+      "fn": "isstring",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "iscell|D|type_matrix": {
+      "fn": "iscell",
+      "axis": "D",
+      "probe_id": "type_matrix",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "iscell|E|arg0_err": {
+      "fn": "iscell",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "iscellstr|D|valid_and_empty": {
+      "fn": "iscellstr",
+      "axis": "D",
+      "probe_id": "valid_and_empty",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "iscellstr|D|non_cellstr": {
+      "fn": "iscellstr",
+      "axis": "D",
+      "probe_id": "non_cellstr",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "iscellstr|E|arg0_err": {
+      "fn": "iscellstr",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isstruct|D|type_matrix": {
+      "fn": "isstruct",
+      "axis": "D",
+      "probe_id": "type_matrix",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "isstruct|E|arg0_err": {
+      "fn": "isstruct",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "istable|D|non_tables": {
+      "fn": "istable",
+      "axis": "D",
+      "probe_id": "non_tables",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "istable|D|true_table": {
+      "fn": "istable",
+      "axis": "D",
+      "probe_id": "true_table",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "istable|E|arg0_err": {
+      "fn": "istable",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "iscategorical|D|non_cat": {
+      "fn": "iscategorical",
+      "axis": "D",
+      "probe_id": "non_cat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "iscategorical|D|true_cat": {
+      "fn": "iscategorical",
+      "axis": "D",
+      "probe_id": "true_cat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "iscategorical|E|arg0_err": {
+      "fn": "iscategorical",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isdatetime|D|non_dt": {
+      "fn": "isdatetime",
+      "axis": "D",
+      "probe_id": "non_dt",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "isdatetime|D|true_dt": {
+      "fn": "isdatetime",
+      "axis": "D",
+      "probe_id": "true_dt",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "isdatetime|E|arg0_err": {
+      "fn": "isdatetime",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isduration|D|non_dur": {
+      "fn": "isduration",
+      "axis": "D",
+      "probe_id": "non_dur",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "isduration|D|true_dur": {
+      "fn": "isduration",
+      "axis": "D",
+      "probe_id": "true_dur",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "isduration|E|arg0_err": {
+      "fn": "isduration",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isobject|D|primitives_false": {
+      "fn": "isobject",
+      "axis": "D",
+      "probe_id": "primitives_false",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "isobject|D|mcos_true": {
+      "fn": "isobject",
+      "axis": "D",
+      "probe_id": "mcos_true",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "isobject|E|arg0_err": {
+      "fn": "isobject",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isreal|A|real_vs_cplx": {
+      "fn": "isreal",
+      "axis": "A",
+      "probe_id": "real_vs_cplx",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "isreal|D|zero_imag_alloc": {
+      "fn": "isreal",
+      "axis": "D",
+      "probe_id": "zero_imag_alloc",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false
+          ]
+        }
+      }
+    },
+    "isreal|D|types_sweep": {
+      "fn": "isreal",
+      "axis": "D",
+      "probe_id": "types_sweep",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "isreal|E|arg0_err": {
+      "fn": "isreal",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isreal|E|too_many_out": {
+      "fn": "isreal",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "issparse|A|sp_vs_full": {
+      "fn": "issparse",
+      "axis": "A",
+      "probe_id": "sp_vs_full",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "issparse|D|sp_logical": {
+      "fn": "issparse",
+      "axis": "D",
+      "probe_id": "sp_logical",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "issparse|E|arg0_err": {
+      "fn": "issparse",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "issparse|E|too_many_out": {
+      "fn": "issparse",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isnan|A|inf_vec": {
+      "fn": "isnan",
+      "axis": "A",
+      "probe_id": "inf_vec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ]
+        }
+      }
+    },
+    "isnan|D|nan_mat": {
+      "fn": "isnan",
+      "axis": "D",
+      "probe_id": "nan_mat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            3,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            false,
+            true,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "isnan|D|cplx_imag_nan": {
+      "fn": "isnan",
+      "axis": "D",
+      "probe_id": "cplx_imag_nan",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    "isnan|D|int_and_log": {
+      "fn": "isnan",
+      "axis": "D",
+      "probe_id": "int_and_log",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "isnan|D|sparse_nan": {
+      "fn": "isnan",
+      "axis": "D",
+      "probe_id": "sparse_nan",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": true,
+          "kind": "sparse_logical",
+          "triplets": [
+            [
+              2,
+              2,
+              true
+            ]
+          ]
+        }
+      }
+    },
+    "isnan|E|cell_err": {
+      "fn": "isnan",
+      "axis": "E",
+      "probe_id": "cell_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isnan|E|too_many_out": {
+      "fn": "isnan",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isinf|A|inf_vec": {
+      "fn": "isinf",
+      "axis": "A",
+      "probe_id": "inf_vec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            false,
+            false,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "isinf|D|cplx_inf": {
+      "fn": "isinf",
+      "axis": "D",
+      "probe_id": "cplx_inf",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "isinf|D|int_false": {
+      "fn": "isinf",
+      "axis": "D",
+      "probe_id": "int_false",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            2,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "isinf|D|sparse_inf": {
+      "fn": "isinf",
+      "axis": "D",
+      "probe_id": "sparse_inf",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": true,
+          "kind": "sparse_logical",
+          "triplets": [
+            [
+              1,
+              1,
+              true
+            ]
+          ]
+        }
+      }
+    },
+    "isinf|E|cell_err": {
+      "fn": "isinf",
+      "axis": "E",
+      "probe_id": "cell_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isinf|E|too_many_out": {
+      "fn": "isinf",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isfinite|A|inf_vec": {
+      "fn": "isfinite",
+      "axis": "A",
+      "probe_id": "inf_vec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "isfinite|D|cplx_vals": {
+      "fn": "isfinite",
+      "axis": "D",
+      "probe_id": "cplx_vals",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "isfinite|D|int_true": {
+      "fn": "isfinite",
+      "axis": "D",
+      "probe_id": "int_true",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            2,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "isfinite|D|sparse_full_out": {
+      "fn": "isfinite",
+      "axis": "D",
+      "probe_id": "sparse_full_out",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "isfinite|E|cell_err": {
+      "fn": "isfinite",
+      "axis": "E",
+      "probe_id": "cell_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "isfinite|E|too_many_out": {
+      "fn": "isfinite",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "ismissing|A|nan_row": {
+      "fn": "ismissing",
+      "axis": "A",
+      "probe_id": "nan_row",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            false,
+            false,
+            true
+          ]
+        }
+      }
+    },
+    "ismissing|A|custom_num_ind": {
+      "fn": "ismissing",
+      "axis": "A",
+      "probe_id": "custom_num_ind",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "ismissing|A|custom_str_ind": {
+      "fn": "ismissing",
+      "axis": "A",
+      "probe_id": "custom_str_ind",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "ismissing|D|str_miss_arr": {
+      "fn": "ismissing",
+      "axis": "D",
+      "probe_id": "str_miss_arr",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "ismissing|D|cellstr_empty": {
+      "fn": "ismissing",
+      "axis": "D",
+      "probe_id": "cellstr_empty",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "ismissing|E|arg0_err": {
+      "fn": "ismissing",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "ismissing|E|too_many_out": {
+      "fn": "ismissing",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "anynan|A|clean_vs_nan": {
+      "fn": "anynan",
+      "axis": "A",
+      "probe_id": "clean_vs_nan",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "anynan|D|empty_cplx_int": {
+      "fn": "anynan",
+      "axis": "D",
+      "probe_id": "empty_cplx_int",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "anynan|E|arg0_err": {
+      "fn": "anynan",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "anynan|E|too_many_out": {
+      "fn": "anynan",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "anymissing|A|num_and_str": {
+      "fn": "anymissing",
+      "axis": "A",
+      "probe_id": "num_and_str",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "anymissing|D|empty_cellstr": {
+      "fn": "anymissing",
+      "axis": "D",
+      "probe_id": "empty_cellstr",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "anymissing|E|arg0_err": {
+      "fn": "anymissing",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "anymissing|E|too_many_out": {
+      "fn": "anymissing",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "allfinite|A|cases": {
+      "fn": "allfinite",
+      "axis": "A",
+      "probe_id": "cases",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "allfinite|D|empty_int_cplx": {
+      "fn": "allfinite",
+      "axis": "D",
+      "probe_id": "empty_int_cplx",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            false,
+            true
+          ]
+        }
+      }
+    },
+    "allfinite|E|cell_err": {
+      "fn": "allfinite",
+      "axis": "E",
+      "probe_id": "cell_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "allfinite|E|too_many_out": {
+      "fn": "allfinite",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    }
+  }
+}

@@ -13,8 +13,15 @@ conformance/
 ├── LICENSE                 # BSD Zero Clause (0BSD)
 ├── README.md               # Test contract & runner CLI guide
 ├── MATRIX.md               # Core coverage roadmap & design pillars
-├── run.py                  # Batch conformance recorder, verifier & micro-benchmark runner
+├── run.py                  # Batch language/VM conformance recorder & verifier (150 cases)
+├── api.py                  # 5-Axis API Conformance recorder, verifier & Ledger scorecard (3,720 probes)
 ├── bench.py                # Multi-size (S / M / L) core performance benchmark & A/B comparator
+├── tools/                  # Multi-source R2025b docs/schema + corpus API reconnaissance (`api_recon.py`)
+├── api/                    # Isolated 5-axis API probe modules, fixture bank, ledger & R2025b snapshots
+│   ├── harness/            # `nk_api_fixtures.m`, `nk_probe.m`, `nk_probe_err.m`
+│   ├── ledger/             # Canonical R2025b function & signature denominator (`core.json`)
+│   ├── suites/core/        # 18 modular pure-.m API probe suites (`m01_*.m` .. `m18_*.m`, 601 functions)
+│   └── snapshots/core/     # Committed R2025b ground-truth snapshots for 3,720 isolated API probes
 ├── bench/                  # Single-process multi-size benchmark superscript (`core_perf.m`)
 ├── benchmarks/             # Reference MATLAB R2025b multi-size timing & checksum baseline
 ├── harness/                # Engine-neutral .m serialization helpers
@@ -65,6 +72,30 @@ python run.py --verify --exe ../bundle/build/bin/Release/numkit.exe
 ### Verify snapshots against MATLAB itself (self-check)
 ```bash
 python run.py --verify --engine matlab
+```
+
+### 5-Axis API Conformance & Ledger Scorecard (`api.py`)
+Verifies **601 core MATLAB functions** across **3,720 isolated API call probes** in 18 modules (`api/suites/core/m01_*.m` .. `m18_*.m`) without aborting on individual unsupported overloads, scored against the canonical R2025b ledger (`api/ledger/core.json`):
+- **Axis `A` (Overloads & Dims):** positional overloads, `[]` placeholders, `dim`, `dim > ndims`, `vecdim`, `'all'`
+- **Axis `B` (Flags, `"string"` & Name-Value):** all documented flags, `"string"` scalar & mixed-case flags (`"OmitNaN"`), `'Name', val` & `Name=val`
+- **Axis `C` (Output Arities `nargout`):** every documented `[y1, ..., yk] = fn(...)` output form (`nout = 0..6`)
+- **Axis `D` (Type & Shape Polymorphism):** `1xN` row vs `Nx1` col, `0x0`/`0x3` empties, `single`, `complex`, `sparse`, `int*`, `logical`, `NaN`
+- **Axis `E` (Negative Error Parity):** too few/many inputs, `nout > max_out`, invalid `dim`, unknown flags
+
+```bash
+# Refresh API reconnaissance ledger from local MATLAB R2025b + corpus
+python tools/api_recon.py --domain core
+
+# Record API ground-truth snapshots in MATLAB R2025b (~13s for all 3,720 probes)
+python api.py --record
+
+# Verify numkit API conformance and export detailed Markdown scorecard
+python api.py --verify --markdown API_REPORT.md
+
+# Filter by module or single function, or inspect offline Ledger coverage
+python api.py --verify --module m05_datafun
+python api.py --verify --fn unique
+python api.py --coverage
 ```
 
 ### Multi-Size (`S` / `M` / `L`) Core Performance Superscript (`bench.py`)
