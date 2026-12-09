@@ -1,0 +1,2556 @@
+{
+  "reference_engine": "MATLAB R2025b",
+  "suite": "01_syntax",
+  "cases": {
+    "01_syntax/anonymous_fn_syntax_edges": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 12.721,
+      "vars": {
+        "out_captured": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            20.0,
+            30.0
+          ]
+        },
+        "out_curried": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            8.0,
+            3.0,
+            35.0
+          ]
+        },
+        "out_feval_direct": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            40.0
+          ]
+        },
+        "out_fn_class": {
+          "class": "char",
+          "size": [
+            1,
+            15
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "function_handle"
+        },
+        "out_from_cell": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            8.0,
+            21.0,
+            21.0
+          ]
+        },
+        "out_from_struct": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            9.0,
+            16.0,
+            25.0
+          ]
+        },
+        "out_zero_arg": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            42.0,
+            42.0
+          ]
+        }
+      }
+    },
+    "01_syntax/block_comments_nesting_and_line_trap": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 12.329,
+      "vars": {
+        "out_basic": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            15.0
+          ]
+        },
+        "out_line_trap": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            250.0
+          ]
+        },
+        "out_nested": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            27.0
+          ]
+        }
+      }
+    },
+    "01_syntax/block_keywords_and_switch_syntax": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 19.742,
+      "vars": {
+        "out_buckets": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -1.0,
+            0.0,
+            1.0,
+            2.0
+          ]
+        },
+        "out_if_all_nz": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_if_has_zero": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false
+          ]
+        },
+        "out_nested_1line": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            11.0
+          ]
+        },
+        "out_switch_char": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            2.0,
+            0.0
+          ]
+        },
+        "out_switch_num": {
+          "class": "double",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            100.0,
+            200.0,
+            300.0,
+            -1.0,
+            100.0
+          ]
+        }
+      }
+    },
+    "01_syntax/command_vs_expr_syntax": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 12.281,
+      "vars": {
+        "out_char_esc": {
+          "class": "char",
+          "size": [
+            1,
+            20
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "it's a 'quoted' word"
+        },
+        "out_char_len": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        },
+        "out_cmd_arg_classes": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_cmd_arg_classes{1}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "char"
+        },
+        "out_cmd_arg_classes{2}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "char"
+        },
+        "out_cmd_arg_classes{3}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "char"
+        },
+        "out_cmd_arg_classes{4}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "char"
+        },
+        "out_cmd_args": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_cmd_args{1}": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "alpha"
+        },
+        "out_cmd_args{2}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "beta"
+        },
+        "out_cmd_args{3}": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "-1"
+        },
+        "out_cmd_args{4}": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "2+3"
+        },
+        "out_cmd_matches_fn": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_cmd_quoted": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_cmd_quoted{1}": {
+          "class": "char",
+          "size": [
+            1,
+            11
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "hello world"
+        },
+        "out_cmd_quoted{2}": {
+          "class": "char",
+          "size": [
+            1,
+            11
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "plain_token"
+        },
+        "out_double_quote_str": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "\""
+          ]
+        },
+        "out_fn_args": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_fn_args{1}": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "alpha"
+        },
+        "out_fn_args{2}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "beta"
+        },
+        "out_fn_args{3}": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "-1"
+        },
+        "out_fn_args{4}": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "2+3"
+        },
+        "out_quote_codes": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            39.0,
+            34.0
+          ]
+        },
+        "out_single_quote_char": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "'"
+        },
+        "out_str_esc": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "say \"hi\" to \"MATLAB\""
+          ]
+        },
+        "out_str_len": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0
+          ]
+        }
+      }
+    },
+    "01_syntax/complex_literals_vs_shadowed_ij": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 8.128,
+      "vars": {
+        "out_lit_post_shadow": {
+          "class": "double",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "imag": [
+            2.0,
+            2.5,
+            0.001,
+            0.5,
+            300.0
+          ]
+        },
+        "out_mixed_row": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            1.0,
+            10.0,
+            0.0,
+            20.0,
+            0.0,
+            1.0,
+            21.0,
+            20.0
+          ],
+          "imag": [
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            3.0,
+            2.0,
+            0.0,
+            -4.0
+          ]
+        },
+        "out_neg_lit": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            "-0.0",
+            "-0.0",
+            0.0
+          ],
+          "imag": [
+            -4.0,
+            -15.0,
+            2.25
+          ]
+        },
+        "out_pre_shadow": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "imag": [
+            1.0,
+            2.5,
+            0.001,
+            0.25
+          ]
+        },
+        "out_var_exprs": {
+          "class": "double",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            20.0,
+            20.0,
+            50.0,
+            30.0
+          ]
+        },
+        "out_zero_imag_isreal": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_zero_imag_val": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0
+          ]
+        }
+      }
+    },
+    "01_syntax/contextual_keywords_as_vars": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 5.03,
+      "vars": {
+        "out_vec": {
+          "class": "double",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0,
+            40.0,
+            60.0,
+            47.0,
+            23.0
+          ]
+        }
+      }
+    },
+    "01_syntax/dot_operator_disambig": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 6.881,
+      "vars": {
+        "out_chained": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6666666666666666,
+            0.8,
+            0.8888888888888888
+          ]
+        },
+        "out_field_mul": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0,
+            12.0
+          ]
+        },
+        "out_ldiv": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            4.0
+          ]
+        },
+        "out_pow": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            16.0,
+            256.0
+          ]
+        },
+        "out_rdiv": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5,
+            0.25,
+            0.125
+          ]
+        },
+        "out_sci": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            25.0,
+            20.0
+          ]
+        }
+      }
+    },
+    "01_syntax/hex_and_binary_integer_literals": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 4.895,
+      "vars": {
+        "out_bin_s8_neg1": {
+          "class": "int8",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -1
+          ]
+        },
+        "out_bin_u8": {
+          "class": "uint8",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            165
+          ]
+        },
+        "out_bin_upper": {
+          "class": "uint16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            15
+          ]
+        },
+        "out_hex_row": {
+          "class": "uint8",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            1,
+            16,
+            255
+          ]
+        },
+        "out_hex_u16": {
+          "class": "uint16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            256
+          ]
+        },
+        "out_hex_u8": {
+          "class": "uint8",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            255
+          ]
+        },
+        "out_s16_128": {
+          "class": "int16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            128
+          ]
+        },
+        "out_s16_255": {
+          "class": "int16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            255
+          ]
+        },
+        "out_s8_min": {
+          "class": "int8",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -128
+          ]
+        },
+        "out_s8_neg1": {
+          "class": "int8",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -1
+          ]
+        },
+        "out_s8_pos": {
+          "class": "int8",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            127
+          ]
+        },
+        "out_twos_comp_eq": {
+          "class": "logical",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "out_u32_upper": {
+          "class": "uint32",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            65536
+          ]
+        },
+        "out_u64_big": {
+          "class": "uint64",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            4294967296
+          ]
+        }
+      }
+    },
+    "01_syntax/line_continuations": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 8.304,
+      "vars": {
+        "out_call": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            9.0,
+            8.0
+          ]
+        },
+        "out_cell": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_cell{1}": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "first"
+        },
+        "out_cell{2}": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0
+          ]
+        },
+        "out_cell{3}": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "third"
+          ]
+        },
+        "out_expr": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            85.0
+          ]
+        },
+        "out_logic": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_mat_2d": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            4.0,
+            2.0,
+            5.0,
+            3.0,
+            6.0
+          ]
+        },
+        "out_mat_comma": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            -2.0,
+            7.0
+          ]
+        },
+        "out_mat_ws_sub": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            8.0
+          ]
+        },
+        "out_mat_ws_two": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            -2.0
+          ]
+        }
+      }
+    },
+    "01_syntax/matrix_whitespace_ops": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 6.953,
+      "vars": {
+        "out_comma_sp": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            -2.0,
+            3.0
+          ]
+        },
+        "out_nested": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            -2.0,
+            -1.0
+          ]
+        },
+        "out_one_elem": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -1.0
+          ]
+        },
+        "out_trans_sp": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -8.0,
+            -15.0
+          ]
+        },
+        "out_trans_sub": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -8.0,
+            -15.0
+          ]
+        },
+        "out_trans_two": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            5.0,
+            -10.0,
+            -20.0
+          ]
+        },
+        "out_two_elems": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            -2.0
+          ]
+        },
+        "out_unary_pos": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            4.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "01_syntax/name_Equals_value_call_syntax": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 9.493,
+      "vars": {
+        "out_first_key_class": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "string"
+        },
+        "out_matches_classic": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_raw_eq": {
+          "class": "cell",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_raw_eq{1}": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "Scale"
+          ]
+        },
+        "out_raw_eq{2}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        },
+        "out_raw_eq{3}": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "Offset"
+          ]
+        },
+        "out_raw_eq{4}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -2.0
+          ]
+        },
+        "out_raw_eq{5}": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "Mode"
+          ]
+        },
+        "out_raw_eq{6}": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "fast"
+          ]
+        },
+        "out_raw_expr": {
+          "class": "cell",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_raw_expr{1}": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "Offset"
+          ]
+        },
+        "out_raw_expr{2}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            7.0
+          ]
+        },
+        "out_raw_expr{3}": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "Scale"
+          ]
+        },
+        "out_raw_expr{4}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        },
+        "out_raw_expr{5}": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "Mode"
+          ]
+        },
+        "out_raw_expr{6}": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "accurate"
+          ]
+        },
+        "out_res_eq": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            128.0
+          ]
+        },
+        "out_res_expr": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            227.0
+          ]
+        },
+        "out_zero_pos": {
+          "class": "cell",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_zero_pos{1}": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "Alpha"
+          ]
+        },
+        "out_zero_pos{2}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "out_zero_pos{3}": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "Beta"
+          ]
+        },
+        "out_zero_pos{4}": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0
+          ]
+        },
+        "out_zero_pos{5}": {
+          "class": "string",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "Flag"
+          ]
+        },
+        "out_zero_pos{6}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "01_syntax/negative/arguments_after_executable_stmt": {
+      "expect": "parse-error",
+      "tol": 1e-11,
+      "matlab_ms": 0.0,
+      "vars": {}
+    },
+    "01_syntax/negative/brace_on_lhs_multi_assign": {
+      "expect": "parse-error",
+      "tol": 1e-11,
+      "matlab_ms": 0.0,
+      "vars": {}
+    },
+    "01_syntax/negative/case_after_otherwise_in_switch": {
+      "expect": "parse-error",
+      "tol": 1e-11,
+      "matlab_ms": 0.0,
+      "vars": {}
+    },
+    "01_syntax/negative/chained_assignment": {
+      "expect": "parse-error",
+      "tol": 1e-11,
+      "matlab_ms": 0.0,
+      "vars": {}
+    },
+    "01_syntax/negative/classdef_after_stmt": {
+      "expect": "parse-error",
+      "tol": 1e-11,
+      "matlab_ms": 0.0,
+      "vars": {}
+    },
+    "01_syntax/negative/extra_stray_end": {
+      "expect": "parse-error",
+      "tol": 1e-11,
+      "matlab_ms": 0.0,
+      "vars": {}
+    },
+    "01_syntax/negative/increment_operator_unsupported": {
+      "expect": "parse-error",
+      "tol": 1e-11,
+      "matlab_ms": 0.0,
+      "vars": {}
+    },
+    "01_syntax/negative/invalid_lhs_expr_assign": {
+      "expect": "parse-error",
+      "tol": 1e-11,
+      "matlab_ms": 0.0,
+      "vars": {}
+    },
+    "01_syntax/negative/malformed_hex_literal": {
+      "expect": "parse-error",
+      "tol": 1e-11,
+      "matlab_ms": 0.0,
+      "vars": {}
+    },
+    "01_syntax/negative/unclosed_block_comment": {
+      "expect": "parse-error",
+      "tol": 1e-11,
+      "matlab_ms": 0.0,
+      "vars": {}
+    },
+    "01_syntax/negative/unclosed_double_quote_string": {
+      "expect": "parse-error",
+      "tol": 1e-11,
+      "matlab_ms": 0.0,
+      "vars": {}
+    },
+    "01_syntax/negative/unclosed_if_block": {
+      "expect": "parse-error",
+      "tol": 1e-11,
+      "matlab_ms": 0.0,
+      "vars": {}
+    },
+    "01_syntax/negative/unmatched_brackets": {
+      "expect": "parse-error",
+      "tol": 1e-11,
+      "matlab_ms": 0.0,
+      "vars": {}
+    },
+    "01_syntax/numeric_literal_forms_and_leading_dot": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 9.43,
+      "vars": {
+        "out_ediv_dots": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        },
+        "out_lead_dot": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5
+          ]
+        },
+        "out_lead_sci": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            50.0
+          ]
+        },
+        "out_lead_sci_neg": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.005
+          ]
+        },
+        "out_mat_forms": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0,
+            100.0,
+            0.5,
+            50.0
+          ]
+        },
+        "out_mix_arith": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -19.25
+          ]
+        },
+        "out_mul_trail": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0
+          ]
+        },
+        "out_neg_lead_dot": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.25
+          ]
+        },
+        "out_pos_lead_dot": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.75
+          ]
+        },
+        "out_trail_dot": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0
+          ]
+        },
+        "out_trail_sci": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            100.0
+          ]
+        },
+        "out_trail_sci_up": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2000.0
+          ]
+        },
+        "out_vec_dots": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.1,
+            0.2,
+            -0.3,
+            0.4
+          ]
+        }
+      }
+    },
+    "01_syntax/operator_precedence_matrix": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 29.456,
+      "vars": {
+        "out_add_mul": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            14.0,
+            20.0,
+            9.0
+          ]
+        },
+        "out_colon_arith": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            3.0,
+            4.0,
+            5.0
+          ]
+        },
+        "out_colon_lt": {
+          "class": "logical",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        "out_colon_rel": {
+          "class": "logical",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            false,
+            false
+          ]
+        },
+        "out_colon_step": {
+          "class": "double",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0,
+            5.0,
+            7.0,
+            9.0
+          ]
+        },
+        "out_epow_left_assoc": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            64.0
+          ]
+        },
+        "out_mul_div_assoc": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            8.0,
+            12.0
+          ]
+        },
+        "out_neg_epow": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -4.0
+          ]
+        },
+        "out_neg_pow": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -4.0
+          ]
+        },
+        "out_not_pow": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false
+          ]
+        },
+        "out_pos_neg_exp": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.125
+          ]
+        },
+        "out_pow_left_assoc": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            64.0
+          ]
+        },
+        "out_rel_and_or": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false
+          ]
+        },
+        "out_rel_chain": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true
+          ]
+        },
+        "out_sc_guard_and": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false
+          ]
+        },
+        "out_sc_guard_or": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_sc_prec": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "01_syntax/quote_transpose_concat_traps": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 5.255,
+      "vars": {
+        "out_cat_comma": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "ab"
+        },
+        "out_cat_space": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "ab"
+        },
+        "out_cell_quotes": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_cell_quotes{1}": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "a'b"
+        },
+        "out_cell_quotes{2}": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "cd"
+        },
+        "out_col_cat": {
+          "class": "char",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "abcd"
+        },
+        "out_escaped_sq": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "ab'cd"
+        },
+        "out_escaped_sq_len": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0
+          ]
+        },
+        "out_str_quotes": {
+          "class": "string",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "a\"b",
+            "c"
+          ]
+        },
+        "out_trailing_sq": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "ab'"
+        }
+      }
+    },
+    "01_syntax/semicolon_comma_statement_sep": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 9.173,
+      "vars": {
+        "out_acc_tag": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            55.0,
+            1.0
+          ]
+        },
+        "out_mat_mixed": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            4.0,
+            2.0,
+            5.0,
+            3.0,
+            6.0
+          ]
+        },
+        "out_mat_std": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0,
+            2.0,
+            4.0
+          ]
+        },
+        "out_scalars": {
+          "class": "double",
+          "size": [
+            1,
+            7
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0,
+            6.0,
+            10.0,
+            20.0,
+            194.0
+          ]
+        }
+      }
+    },
+    "01_syntax/transpose_and_quote_chains": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 6.138,
+      "vars": {
+        "out_cell_col": {
+          "class": "cell",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_cell_col{1}": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "ab"
+        },
+        "out_cell_col{2}": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "cde"
+        },
+        "out_cell_col{3}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "f"
+        },
+        "out_cell_elem_sz": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            1.0,
+            3.0
+          ]
+        },
+        "out_cell_grid_t": {
+          "class": "cell",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_cell_grid_t{1}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "r1c1"
+        },
+        "out_cell_grid_t{2}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "r1c2"
+        },
+        "out_cell_grid_t{3}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "r2c1"
+        },
+        "out_cell_grid_t{4}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "r2c2"
+        },
+        "out_cplx_conj_t": {
+          "class": "double",
+          "size": [
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            1.0,
+            3.0,
+            "-0.0",
+            6.0,
+            -7.0,
+            9.0
+          ],
+          "imag": [
+            -2.0,
+            4.0,
+            5.0,
+            0.0,
+            -8.0,
+            1.0
+          ]
+        },
+        "out_cplx_dbl_t": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            1.0,
+            6.0,
+            3.0,
+            -7.0,
+            "-0.0",
+            9.0
+          ],
+          "imag": [
+            2.0,
+            0.0,
+            -4.0,
+            8.0,
+            -5.0,
+            -1.0
+          ]
+        },
+        "out_cplx_mix_t1": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            1.0,
+            6.0,
+            3.0,
+            -7.0,
+            "-0.0",
+            9.0
+          ],
+          "imag": [
+            -2.0,
+            0.0,
+            4.0,
+            -8.0,
+            5.0,
+            1.0
+          ]
+        },
+        "out_cplx_mix_t2": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            1.0,
+            6.0,
+            3.0,
+            -7.0,
+            "-0.0",
+            9.0
+          ],
+          "imag": [
+            -2.0,
+            0.0,
+            4.0,
+            -8.0,
+            5.0,
+            1.0
+          ]
+        },
+        "out_cplx_nonconj_t": {
+          "class": "double",
+          "size": [
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            1.0,
+            3.0,
+            "-0.0",
+            6.0,
+            -7.0,
+            9.0
+          ],
+          "imag": [
+            2.0,
+            -4.0,
+            -5.0,
+            0.0,
+            8.0,
+            -1.0
+          ]
+        },
+        "out_real_dbl_t": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            4.0,
+            2.0,
+            5.0,
+            3.0,
+            6.0
+          ]
+        },
+        "out_real_dot_t": {
+          "class": "double",
+          "size": [
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0
+          ]
+        },
+        "out_real_par_t": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            4.0,
+            2.0,
+            5.0,
+            3.0,
+            6.0
+          ]
+        },
+        "out_real_t": {
+          "class": "double",
+          "size": [
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0
+          ]
+        }
+      }
+    }
+  }
+}

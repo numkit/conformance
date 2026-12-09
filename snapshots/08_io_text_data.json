@@ -1,0 +1,4112 @@
+{
+  "reference_engine": "MATLAB R2025b",
+  "suite": "08_io_text_data",
+  "cases": {
+    "08_io_text_data/accumarray_and_group_splitapply": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 86.023,
+      "vars": {
+        "out_acc_1d": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            14.0,
+            0.0,
+            8.0,
+            -3.25
+          ]
+        },
+        "out_acc_2d": {
+          "class": "double",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            -3.0,
+            0.0,
+            20.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            12.5
+          ]
+        },
+        "out_acc_count": {
+          "class": "double",
+          "size": [
+            5,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            0.0,
+            1.0,
+            2.0,
+            0.0
+          ]
+        },
+        "out_acc_max": {
+          "class": "double",
+          "size": [
+            5,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.5,
+            "-Inf",
+            8.0,
+            -1.25,
+            "-Inf"
+          ]
+        },
+        "out_acc_sp": {
+          "class": "double",
+          "size": [
+            60,
+            1
+          ],
+          "sparse": true,
+          "kind": "sparse_float",
+          "complex": false,
+          "triplets": [
+            [
+              1,
+              1,
+              3.5
+            ],
+            [
+              50,
+              1,
+              7.25
+            ]
+          ]
+        },
+        "out_acc_sp_issparse": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_fg_G": {
+          "class": "double",
+          "size": [
+            6,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            1.0,
+            2.0,
+            3.0,
+            1.0,
+            2.0
+          ]
+        },
+        "out_fg_id": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            20.0,
+            30.0
+          ]
+        },
+        "out_fg_nan_G": {
+          "class": "double",
+          "size": [
+            5,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            "NaN",
+            1.0,
+            2.0,
+            1.0
+          ]
+        },
+        "out_fg_nan_id": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0
+          ]
+        },
+        "out_split_max": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0,
+            6.0,
+            4.0
+          ]
+        },
+        "out_split_nan_sum": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            80.0,
+            50.0
+          ]
+        },
+        "out_split_sum": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            7.0,
+            10.0,
+            4.0
+          ]
+        }
+      }
+    },
+    "08_io_text_data/ascii_save_load_roundtrip": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 66.81,
+      "vars": {
+        "out_class": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "double"
+        },
+        "out_cleanup_ok": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_loaded": {
+          "class": "double",
+          "size": [
+            4,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.25,
+            -271828.1828459045,
+            602214076.0,
+            -0.008125,
+            -3.141592653589793,
+            9.876543210987653e-08,
+            -1.602176634e-09,
+            1.414213562373095,
+            0.0,
+            -0.5,
+            42.0,
+            -1.732050807568877,
+            45000.0,
+            71.25,
+            -0.9999999999999999,
+            2.23606797749979,
+            -1.25e-06,
+            0.3333333333333333,
+            0.00025,
+            -10000000.0
+          ]
+        },
+        "out_shape": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            5.0
+          ]
+        }
+      }
+    },
+    "08_io_text_data/base_conversions_swapbytes_typecast": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 68.1,
+      "vars": {
+        "out_b2d": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            42.0,
+            255.0,
+            0.0
+          ]
+        },
+        "out_base36_2d": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            35.0,
+            1295.0,
+            1296.0,
+            1348432643.0
+          ]
+        },
+        "out_base7_rt": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            343.0
+          ]
+        },
+        "out_d2b_pad": {
+          "class": "char",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "00101010"
+        },
+        "out_d2b_vec": {
+          "class": "char",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "001010000110"
+        },
+        "out_d2base36": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "ZZ"
+        },
+        "out_d2base36_pad": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "000Z"
+        },
+        "out_d2h_pad": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "00FF"
+        },
+        "out_d2h_scalar": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "FF"
+        },
+        "out_d2h_vec": {
+          "class": "char",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "0010000F0AF0"
+        },
+        "out_h2d": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            255.0,
+            4096.0,
+            3735928559.0
+          ]
+        },
+        "out_swap_i64_rt": {
+          "class": "int64",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -123456789012345
+          ]
+        },
+        "out_swap_u16": {
+          "class": "uint16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            13330
+          ]
+        },
+        "out_swap_u16_ok": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_swap_u32": {
+          "class": "uint32",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            2018915346
+          ]
+        },
+        "out_swap_u32_ok": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_tc_1p5": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5
+          ]
+        },
+        "out_tc_1p5_exact": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_tc_single_rt": {
+          "class": "single",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.25,
+            -2.5,
+            0.0
+          ]
+        },
+        "out_tc_u16_to_u8": {
+          "class": "uint8",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            2,
+            1,
+            4,
+            3
+          ]
+        },
+        "out_tc_u8_to_u16": {
+          "class": "uint16",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    "08_io_text_data/binary_file_io_fseek_ftell": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 24.867,
+      "vars": {
+        "out_cleanup_ok": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_eof_cleared": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_eof_reached": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_extra_empty": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_fclose_status": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0
+          ]
+        },
+        "out_fseek_ok": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_hdr_class": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "uint32"
+        },
+        "out_hdr_read": {
+          "class": "uint32",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            305419896
+          ]
+        },
+        "out_payload": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5,
+            -2.25,
+            3.75,
+            4.0,
+            -5.5,
+            6.125
+          ]
+        },
+        "out_payload_class": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "double"
+        },
+        "out_pos_after_payload": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            52.0
+          ]
+        },
+        "out_pos_after_write": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            56.0
+          ]
+        },
+        "out_pos_bof4": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        },
+        "out_pos_eof_m4": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            52.0
+          ]
+        },
+        "out_pos_rewound": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0
+          ]
+        },
+        "out_tail_class": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "int32"
+        },
+        "out_tail_i32": {
+          "class": "int32",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            -100,
+            250
+          ]
+        },
+        "out_write_counts": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            6.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "08_io_text_data/cumulative_ops_and_diff_gradient": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 32.78,
+      "vars": {
+        "out_cummax_d1": {
+          "class": "double",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0,
+            3.0,
+            4.0,
+            4.0,
+            6.0,
+            2.0,
+            5.0,
+            5.0,
+            7.0,
+            7.0,
+            7.0
+          ]
+        },
+        "out_cummax_d2": {
+          "class": "double",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0,
+            2.0,
+            4.0,
+            3.0,
+            6.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            5.0,
+            6.0
+          ]
+        },
+        "out_cummax_omit_rev": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0,
+            5.0,
+            5.0,
+            4.0,
+            4.0,
+            4.0
+          ]
+        },
+        "out_cummin_d1": {
+          "class": "double",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0,
+            4.0,
+            0.0,
+            0.0,
+            2.0,
+            2.0,
+            1.0,
+            7.0,
+            -2.0,
+            -2.0
+          ]
+        },
+        "out_cummin_d2_rev": {
+          "class": "double",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            -2.0,
+            1.0,
+            2.0,
+            -2.0,
+            1.0,
+            2.0,
+            -2.0,
+            1.0,
+            7.0,
+            -2.0,
+            4.0
+          ]
+        },
+        "out_cummin_omit": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            2.0,
+            2.0,
+            -1.0,
+            -1.0,
+            -1.0
+          ]
+        },
+        "out_cumprod_d1": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            8.0,
+            -1.0,
+            -5.0,
+            3.0,
+            -6.0
+          ]
+        },
+        "out_cumprod_d2_rev": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -6.0,
+            -40.0,
+            -3.0,
+            -10.0,
+            3.0,
+            -2.0
+          ]
+        },
+        "out_cumprod_omit": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            2.0,
+            6.0,
+            3.0
+          ]
+        },
+        "out_cumsum_d1": {
+          "class": "double",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            4.0,
+            6.0,
+            4.0,
+            4.0,
+            10.0,
+            2.0,
+            7.0,
+            8.0,
+            7.0,
+            5.0,
+            9.0
+          ]
+        },
+        "out_cumsum_d2": {
+          "class": "double",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0,
+            2.0,
+            5.0,
+            3.0,
+            8.0,
+            7.0,
+            8.0,
+            9.0,
+            14.0,
+            6.0,
+            13.0
+          ]
+        },
+        "out_cumsum_incl": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            "NaN",
+            "NaN",
+            "NaN",
+            "NaN",
+            "NaN"
+          ]
+        },
+        "out_cumsum_omit": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            2.0,
+            7.0,
+            6.0,
+            6.0,
+            10.0
+          ]
+        },
+        "out_cumsum_rev": {
+          "class": "double",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0,
+            5.0,
+            2.0,
+            10.0,
+            6.0,
+            6.0,
+            8.0,
+            6.0,
+            1.0,
+            9.0,
+            2.0,
+            4.0
+          ]
+        },
+        "out_diff_1_1": {
+          "class": "double",
+          "size": [
+            2,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            -1.0,
+            -4.0,
+            6.0,
+            3.0,
+            -4.0,
+            -9.0,
+            6.0
+          ]
+        },
+        "out_diff_2_2": {
+          "class": "double",
+          "size": [
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -5.0,
+            8.0,
+            -9.0,
+            7.0,
+            -12.0,
+            8.0
+          ]
+        },
+        "out_diff_quad2": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "out_grad2_fx": {
+          "class": "double",
+          "size": [
+            5,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        "out_grad2_fy": {
+          "class": "double",
+          "size": [
+            5,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5,
+            -1.5
+          ]
+        },
+        "out_grad_lin": {
+          "class": "double",
+          "size": [
+            1,
+            9
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            4.0,
+            4.0,
+            4.0,
+            4.0,
+            4.0,
+            4.0,
+            4.0,
+            4.0
+          ]
+        },
+        "out_grad_quad": {
+          "class": "double",
+          "size": [
+            1,
+            9
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -1.25,
+            -0.5,
+            1.0,
+            2.5,
+            4.0,
+            5.5,
+            7.0,
+            8.5,
+            9.25
+          ]
+        },
+        "out_grad_quad_exact_interior": {
+          "class": "double",
+          "size": [
+            1,
+            7
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.5,
+            1.0,
+            2.5,
+            4.0,
+            5.5,
+            7.0,
+            8.5
+          ]
+        },
+        "out_grad_quad_interior": {
+          "class": "double",
+          "size": [
+            1,
+            7
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.5,
+            1.0,
+            2.5,
+            4.0,
+            5.5,
+            7.0,
+            8.5
+          ]
+        }
+      }
+    },
+    "08_io_text_data/find_k_first_last_and_nonzeros": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 15.309,
+      "vars": {
+        "out_col_idx": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            4.0,
+            5.0
+          ]
+        },
+        "out_find_all": {
+          "class": "double",
+          "size": [
+            5,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            4.0,
+            8.0,
+            10.0,
+            12.0
+          ]
+        },
+        "out_find_empty": {
+          "class": "double",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "out_find_first3": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            4.0,
+            8.0
+          ]
+        },
+        "out_find_last2": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            12.0
+          ]
+        },
+        "out_find_zeros_mat": {
+          "class": "double",
+          "size": [
+            0,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "out_find_zeros_row": {
+          "class": "double",
+          "size": [
+            1,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "out_nnz_dense": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0
+          ]
+        },
+        "out_nnz_sparse": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        },
+        "out_nonzeros_dense": {
+          "class": "double",
+          "size": [
+            5,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            5.0,
+            7.0,
+            -2.0,
+            9.0
+          ]
+        },
+        "out_nonzeros_row": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            -20.0,
+            30.0
+          ]
+        },
+        "out_nonzeros_sparse": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -2.0,
+            10.5,
+            4.0,
+            7.25
+          ]
+        },
+        "out_row_c": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            4.0,
+            5.0
+          ]
+        },
+        "out_row_idx": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            4.0,
+            5.0
+          ]
+        },
+        "out_row_r": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "out_row_v": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            -20.0,
+            30.0
+          ]
+        },
+        "out_sp_c": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            2.0,
+            4.0
+          ]
+        },
+        "out_sp_last2": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            8.0,
+            14.0
+          ]
+        },
+        "out_sp_r": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            1.0,
+            4.0,
+            2.0
+          ]
+        },
+        "out_sp_v": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -2.0,
+            10.5,
+            4.0,
+            7.25
+          ]
+        },
+        "out_sub_c": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0
+          ]
+        },
+        "out_sub_r": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            1.0,
+            2.0
+          ]
+        },
+        "out_sub_v": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            5.0,
+            7.0
+          ]
+        }
+      }
+    },
+    "08_io_text_data/histcounts_and_discretize_edges": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 72.031,
+      "vars": {
+        "out_cdf": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.2727272727272727,
+            0.45454545454545453,
+            0.7272727272727273
+          ]
+        },
+        "out_counts": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            2.0,
+            3.0
+          ]
+        },
+        "out_disc_bins": {
+          "class": "double",
+          "size": [
+            1,
+            11
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            "NaN",
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            3.0,
+            3.0,
+            3.0,
+            "NaN",
+            "NaN"
+          ]
+        },
+        "out_disc_mapped": {
+          "class": "double",
+          "size": [
+            1,
+            11
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            "NaN",
+            100.0,
+            100.0,
+            100.0,
+            200.0,
+            200.0,
+            300.0,
+            300.0,
+            300.0,
+            "NaN",
+            "NaN"
+          ]
+        },
+        "out_disc_outside_nan": {
+          "class": "logical",
+          "size": [
+            1,
+            11
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ]
+        },
+        "out_edges": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            10.0,
+            20.0,
+            30.0
+          ]
+        },
+        "out_hc_bins": {
+          "class": "double",
+          "size": [
+            1,
+            11
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            3.0,
+            3.0,
+            3.0,
+            0.0,
+            0.0
+          ]
+        },
+        "out_pdf_nonunif": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.04,
+            0.02,
+            0.02
+          ]
+        },
+        "out_prob": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.2727272727272727,
+            0.18181818181818182,
+            0.2727272727272727
+          ]
+        }
+      }
+    },
+    "08_io_text_data/mat_save_load_roundtrip": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 51.873,
+      "vars": {
+        "out_all_field_cnt": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            11.0
+          ]
+        },
+        "out_cell": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_cell{1}": {
+          "class": "int32",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            1,
+            2
+          ]
+        },
+        "out_cell{2}": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "hello"
+        },
+        "out_cell{3}": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            20.0
+          ]
+        },
+        "out_chr": {
+          "class": "char",
+          "size": [
+            2,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "NMuAmTKLiAtB"
+        },
+        "out_cleanup_ok": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_cplx": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            1.5,
+            0.0,
+            -3.0,
+            -1.25
+          ],
+          "imag": [
+            -2.5,
+            4.25,
+            0.0,
+            -0.5
+          ]
+        },
+        "out_dbl": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.25,
+            0.0,
+            -3.5,
+            "Inf",
+            3.141592653589793,
+            -1e-12
+          ]
+        },
+        "out_i64": {
+          "class": "int64",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            9007199254740992,
+            -9007199254740992,
+            0
+          ]
+        },
+        "out_log": {
+          "class": "logical",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            false,
+            true,
+            true,
+            false
+          ]
+        },
+        "out_sel_fields": {
+          "class": "string",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "v_i64",
+            "v_sp"
+          ]
+        },
+        "out_sel_i64_match": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_sel_sp_flag": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_sel_sp_match": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_sng": {
+          "class": "single",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.5,
+            30.125,
+            -20.25,
+            0.5
+          ]
+        },
+        "out_sp": {
+          "class": "double",
+          "size": [
+            4,
+            4
+          ],
+          "sparse": true,
+          "kind": "sparse_float",
+          "complex": false,
+          "triplets": [
+            [
+              3,
+              1,
+              -2.0
+            ],
+            [
+              1,
+              2,
+              4.5
+            ],
+            [
+              4,
+              3,
+              8.25
+            ]
+          ]
+        },
+        "out_str": {
+          "class": "string",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "alpha",
+            "beta",
+            "",
+            "gamma"
+          ]
+        },
+        "out_struct": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "id",
+            "flag",
+            "vec"
+          ]
+        },
+        "out_struct(1).id": {
+          "class": "int16",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            7
+          ]
+        },
+        "out_struct(1).flag": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_struct(1).vec": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0
+          ]
+        },
+        "out_u8": {
+          "class": "uint8",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            0,
+            127,
+            128,
+            255
+          ]
+        }
+      }
+    },
+    "08_io_text_data/regexp_tokens_named_and_split": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 15.134,
+      "vars": {
+        "out_end_idx": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            18.0,
+            33.0
+          ]
+        },
+        "out_icase_idx": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            5.0,
+            9.0
+          ]
+        },
+        "out_icase_matches": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_icase_matches{1}": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "Err"
+        },
+        "out_icase_matches{2}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "WARN"
+        },
+        "out_icase_matches{3}": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "err"
+        },
+        "out_icase_matches{4}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "warn"
+        },
+        "out_match_once": {
+          "class": "char",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "2025-03-14"
+        },
+        "out_matches": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_matches{1}": {
+          "class": "char",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "2025-03-14"
+        },
+        "out_matches{2}": {
+          "class": "char",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "2026-11-09"
+        },
+        "out_name_once": {
+          "class": "struct",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "year",
+            "month",
+            "day"
+          ]
+        },
+        "out_name_once(1).year": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "2025"
+        },
+        "out_name_once(1).month": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "03"
+        },
+        "out_name_once(1).day": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "14"
+        },
+        "out_names": {
+          "class": "struct",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "struct",
+          "fields": [
+            "year",
+            "month",
+            "day"
+          ]
+        },
+        "out_names(1).year": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "2025"
+        },
+        "out_names(1).month": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "03"
+        },
+        "out_names(1).day": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "14"
+        },
+        "out_names(2).year": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "2026"
+        },
+        "out_names(2).month": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "11"
+        },
+        "out_names(2).day": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "09"
+        },
+        "out_split": {
+          "class": "cell",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_split{1}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "a"
+        },
+        "out_split{2}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "b"
+        },
+        "out_split{3}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "c"
+        },
+        "out_split{4}": {
+          "class": "char",
+          "size": [
+            0,
+            0
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": ""
+        },
+        "out_split{5}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "d"
+        },
+        "out_start_idx": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            9.0,
+            24.0
+          ]
+        },
+        "out_tok_once": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_tok_once{1}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "2025"
+        },
+        "out_tok_once{2}": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "03"
+        },
+        "out_tok_once{3}": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "14"
+        },
+        "out_tokens": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_tokens{1}": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_tokens{1}{1}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "2025"
+        },
+        "out_tokens{1}{2}": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "03"
+        },
+        "out_tokens{1}{3}": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "14"
+        },
+        "out_tokens{2}": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_tokens{2}{1}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "2026"
+        },
+        "out_tokens{2}{2}": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "11"
+        },
+        "out_tokens{2}{3}": {
+          "class": "char",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "09"
+        }
+      }
+    },
+    "08_io_text_data/regexprep_backrefs_and_arrays": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 16.071,
+      "vars": {
+        "out_cellstr": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_cellstr{1}": {
+          "class": "char",
+          "size": [
+            1,
+            13
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "lead_mid_tail"
+        },
+        "out_cellstr{2}": {
+          "class": "char",
+          "size": [
+            1,
+            9
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "one_token"
+        },
+        "out_cellstr{3}": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "a_b"
+        },
+        "out_icase": {
+          "class": "char",
+          "size": [
+            1,
+            15
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "baz baz baz bar"
+        },
+        "out_named_ref": {
+          "class": "char",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "10:x, 20:y"
+        },
+        "out_once": {
+          "class": "char",
+          "size": [
+            1,
+            14
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "XX bb aa cc aa"
+        },
+        "out_str_arr": {
+          "class": "string",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "string",
+          "data": [
+            "#01",
+            "none",
+            "#02",
+            "#99"
+          ]
+        },
+        "out_swap_ym": {
+          "class": "char",
+          "size": [
+            1,
+            16
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "08/2025, 12/2026"
+        }
+      }
+    },
+    "08_io_text_data/set_ops_unique_ismember_rows": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 111.029,
+      "vars": {
+        "out_col_C": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            20.0,
+            30.0
+          ]
+        },
+        "out_col_ia": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            3.0,
+            1.0
+          ]
+        },
+        "out_col_ic": {
+          "class": "double",
+          "size": [
+            6,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            1.0,
+            2.0,
+            1.0,
+            3.0,
+            2.0
+          ]
+        },
+        "out_col_inv_ia": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_col_inv_ic": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_diff_c": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            7.0
+          ]
+        },
+        "out_diff_ia": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            5.0
+          ]
+        },
+        "out_inter_c": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            4.0
+          ]
+        },
+        "out_inter_ia": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            1.0
+          ]
+        },
+        "out_inter_ib": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0
+          ]
+        },
+        "out_inter_rows": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0,
+            1.0
+          ]
+        },
+        "out_inter_stable": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            3.0
+          ]
+        },
+        "out_ism_loc": {
+          "class": "double",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "out_ism_rows_loc": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            0.0,
+            1.0
+          ]
+        },
+        "out_ism_rows_tf": {
+          "class": "logical",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false,
+            true
+          ]
+        },
+        "out_ism_tf": {
+          "class": "logical",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            false,
+            true,
+            false
+          ]
+        },
+        "out_row_C": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            20.0,
+            30.0
+          ]
+        },
+        "out_row_ia": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            3.0,
+            1.0
+          ]
+        },
+        "out_row_ic": {
+          "class": "double",
+          "size": [
+            6,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            1.0,
+            2.0,
+            1.0,
+            3.0,
+            2.0
+          ]
+        },
+        "out_row_inv_ia": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_row_inv_ic": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_stable_C": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0,
+            10.0,
+            20.0
+          ]
+        },
+        "out_stable_ia": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0
+          ]
+        },
+        "out_stable_ic": {
+          "class": "double",
+          "size": [
+            6,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0,
+            2.0,
+            1.0,
+            3.0
+          ]
+        },
+        "out_stable_inv_ia": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_stable_inv_ic": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_union_c": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            7.0
+          ]
+        },
+        "out_union_ia": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            3.0,
+            1.0,
+            5.0
+          ]
+        },
+        "out_union_ib": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            2.0
+          ]
+        },
+        "out_urows_C": {
+          "class": "double",
+          "size": [
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            3.0,
+            1.0
+          ]
+        },
+        "out_urows_ia": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            2.0,
+            1.0
+          ]
+        },
+        "out_urows_ic": {
+          "class": "double",
+          "size": [
+            5,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            2.0,
+            3.0,
+            1.0,
+            2.0
+          ]
+        },
+        "out_urows_recon": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_xor_c": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            5.0,
+            7.0
+          ]
+        },
+        "out_xor_ia": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            5.0
+          ]
+        },
+        "out_xor_ib": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "08_io_text_data/sorting_complex_nan_and_sortrows": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 17.35,
+      "vars": {
+        "out_asc": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -4.0,
+            -1.5,
+            2.0,
+            3.0,
+            "NaN",
+            "NaN"
+          ]
+        },
+        "out_asc_idx": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0,
+            3.0,
+            4.0,
+            1.0,
+            2.0,
+            5.0
+          ]
+        },
+        "out_cplx_desc": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            2.0,
+            "-0.0",
+            1.0,
+            1.0,
+            -1.0,
+            0.0,
+            1.0,
+            "-0.0"
+          ],
+          "imag": [
+            0.0,
+            -2.0,
+            1.0,
+            -1.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "out_cplx_idx": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            4.0,
+            1.0,
+            2.0,
+            8.0,
+            7.0,
+            6.0,
+            5.0
+          ]
+        },
+        "out_cplx_sorted": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            "-0.0",
+            1.0,
+            0.0,
+            -1.0,
+            1.0,
+            1.0,
+            "-0.0",
+            2.0
+          ],
+          "imag": [
+            -1.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.0,
+            1.0,
+            -2.0,
+            0.0
+          ]
+        },
+        "out_desc": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            "NaN",
+            "NaN",
+            3.0,
+            2.0,
+            -1.5,
+            -4.0
+          ]
+        },
+        "out_desc_idx": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            5.0,
+            1.0,
+            4.0,
+            3.0,
+            6.0
+          ]
+        },
+        "out_issorted_asc": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_issorted_desc": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_issorted_nan_asc": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_issorted_strict": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false
+          ]
+        },
+        "out_issortedrows_ok": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_mat_dim1": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0,
+            1.0,
+            4.0,
+            0.0,
+            2.0
+          ]
+        },
+        "out_mat_dim2_desc": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            4.0,
+            2.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        },
+        "out_miss_first": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            "NaN",
+            "NaN",
+            -4.0,
+            -1.5,
+            2.0,
+            3.0
+          ]
+        },
+        "out_miss_last_desc": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            2.0,
+            -1.5,
+            -4.0,
+            "NaN",
+            "NaN"
+          ]
+        },
+        "out_sortrows_B": {
+          "class": "double",
+          "size": [
+            5,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            20.0,
+            5.0,
+            30.0,
+            20.0,
+            10.0,
+            2.0,
+            9.0,
+            4.0,
+            7.0,
+            1.0
+          ]
+        },
+        "out_sortrows_idx": {
+          "class": "double",
+          "size": [
+            5,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            2.0,
+            3.0,
+            5.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "08_io_text_data/sprintf_cyclic_and_formatting": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 15.575,
+      "vars": {
+        "out_char_seq": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "X-Y-Z-"
+        },
+        "out_compact_g": {
+          "class": "char",
+          "size": [
+            1,
+            15
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "123.5|1.235e-05"
+        },
+        "out_cyc_pair": {
+          "class": "char",
+          "size": [
+            1,
+            12
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "10:30;20:40;"
+        },
+        "out_cyc_partial": {
+          "class": "char",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "(1,2)(3,"
+        },
+        "out_cyc_single": {
+          "class": "char",
+          "size": [
+            1,
+            12
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "[1][3][2][4]"
+        },
+        "out_hex_oct_pct": {
+          "class": "char",
+          "size": [
+            1,
+            14
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "ff|FF|100|100%"
+        },
+        "out_left_flt": {
+          "class": "char",
+          "size": [
+            1,
+            19
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "|12.35   |-0.50   |"
+        },
+        "out_multi_interleave": {
+          "class": "char",
+          "size": [
+            1,
+            16
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "A=[1,2];B=[3,4];"
+        },
+        "out_positional": {
+          "class": "char",
+          "size": [
+            1,
+            7
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "id=0099"
+        },
+        "out_sci": {
+          "class": "char",
+          "size": [
+            1,
+            22
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "1.2346e-03|-9.8765E+03"
+        },
+        "out_sign_zpad": {
+          "class": "char",
+          "size": [
+            1,
+            19
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "+00042/-00042/ 0007"
+        },
+        "out_star_left": {
+          "class": "char",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "|   2.500|"
+        },
+        "out_star_pos": {
+          "class": "char",
+          "size": [
+            1,
+            7
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "   3.14"
+        },
+        "out_str_kv": {
+          "class": "char",
+          "size": [
+            1,
+            12
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "k1:10 k2:20 "
+        }
+      }
+    },
+    "08_io_text_data/sscanf_and_textscan_parsing": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 23.819,
+      "vars": {
+        "out_ss_cnt": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0
+          ]
+        },
+        "out_ss_err_empty": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_ss_mat": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            20.0,
+            30.0,
+            40.0,
+            50.0,
+            60.0
+          ]
+        },
+        "out_ss_next": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            18.0
+          ]
+        },
+        "out_ss_skip": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            42.0,
+            -7.0,
+            105.0
+          ]
+        },
+        "out_stop_cnt": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        },
+        "out_stop_has_err": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_stop_next": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            9.0
+          ]
+        },
+        "out_stop_tail": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "xyz 99"
+        },
+        "out_stop_vals": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            12.0,
+            34.5
+          ]
+        },
+        "out_ts_float_isnan": {
+          "class": "logical",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            false
+          ]
+        },
+        "out_ts_floats": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5,
+            "NaN",
+            3.25
+          ]
+        },
+        "out_ts_int_class": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "int32"
+        },
+        "out_ts_ints": {
+          "class": "int32",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "integer",
+          "data": [
+            10,
+            -25,
+            40
+          ]
+        },
+        "out_ts_names": {
+          "class": "cell",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "out_ts_names{1}": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "alpha"
+        },
+        "out_ts_names{2}": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "beta"
+        },
+        "out_ts_names{3}": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "gamma"
+        }
+      }
+    },
+    "08_io_text_data/text_file_io_fgetl_vs_fgets": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 23.222,
+      "vars": {
+        "out_cleanup_ok": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_eof_l_isnum": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_eof_l_val": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -1.0
+          ]
+        },
+        "out_eof_s_isnum": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_eof_s_val": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -1.0
+          ]
+        },
+        "out_fgetl_1": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "line1"
+        },
+        "out_fgetl_2": {
+          "class": "char",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "line2"
+        },
+        "out_fgetl_3": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "last"
+        },
+        "out_fgets_1_codes": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            108.0,
+            105.0,
+            110.0,
+            101.0,
+            49.0,
+            10.0
+          ]
+        },
+        "out_fgets_2_codes": {
+          "class": "double",
+          "size": [
+            1,
+            7
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            108.0,
+            105.0,
+            110.0,
+            101.0,
+            50.0,
+            13.0,
+            10.0
+          ]
+        },
+        "out_fgets_3": {
+          "class": "char",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "last"
+        },
+        "out_fgets_nchar": {
+          "class": "char",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "lin"
+        }
+      }
+    }
+  }
+}

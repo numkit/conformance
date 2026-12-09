@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.cache/
+tmp/
+reports/local_*
+*.mat
+.DS_Store
