@@ -285,17 +285,63 @@ def load_numkit_inventory(domain: str) -> dict[str, dict[str, Any]]:
                     for m in reg_re.finditer(txt):
                         fn = m.group(1)
                         inv.setdefault(fn, {"min": None, "max": None})
-        # Also pick up core specs from qa/parity/specs/core if present
-        core_specs = ROOT.parent / "qa" / "parity" / "specs" / "core"
-        if core_specs.exists():
-            for sp in core_specs.glob("*.json"):
-                try:
-                    nm = json.loads(sp.read_text(encoding="utf-8")).get("name", "")
-                    if IDENT_RE.match(nm):
-                        inv.setdefault(nm, {"min": None, "max": None})
-                except Exception:
-                    pass
     return inv
+
+
+CORE_INTERACTIVE_OR_UI = {
+    "clc", "home", "more", "diary", "input", "keyboard", "pause", "echo",
+    "commandwindow", "commandhistory", "workspace", "filebrowser", " lookfor",
+    "doc", "docsearch", "help", "demo", "ver", "version", "license", "verLessThan",
+    "disp", "display", "type", "dbstop", "dbclear", "dbcont", "dbstep", "dbquit",
+    "dbup", "dbdown", "dbstatus", "dbtype", "open", "edit", "uiopen", "uisave",
+    "savepath", "system",
+}
+
+CORE_UI_TOOLBOX_SUBDIRS = {
+    "graphics", "graph2d", "graph3d", "specgraph", "scribe", "uitools",
+    "uicomponents", "appdesigner", "guide", "imagesci", "audiovideo",
+    "hardware", "serial", "bluetooth", "webcam", "addons", "buildtool",
+    "codeanalysis", "codetools", "project", "testframework", "bigdata",
+    "mapreduceio", "datastoreio", "parquetio",
+}
+
+
+def probe_matlab_which(ml_root: Path, fns: list[str]) -> dict[str, str]:
+    """Query `which(fn)` in one MATLAB R2025b batch to determine exact toolbox ownership."""
+    import subprocess
+    import tempfile
+
+    matlab_exe = ml_root / "bin" / ("matlab.exe" if sys.platform == "win32" else "matlab")
+    if not matlab_exe.exists():
+        return {}
+
+    lines = []
+    for fn in fns:
+        lines.append(
+            f"try; w__ = which('{fn}'); "
+            f"fprintf('__W__ {fn} | %s\\n', strrep(strrep(w__, char(10), ' '), char(13), ' ')); "
+            f"catch; fprintf('__W__ {fn} | \\n'); end"
+        )
+    with tempfile.TemporaryDirectory(prefix="nk_which_") as td:
+        drv = Path(td) / "probe_which.m"
+        drv.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        drv_posix = str(drv).replace("\\", "/")
+        proc = subprocess.run(
+            [str(matlab_exe), "-batch", f"run('{drv_posix}')"],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            timeout=120,
+        )
+    out: dict[str, str] = {}
+    for ln in proc.stdout.splitlines():
+        s = ln.strip()
+        if s.startswith("__W__ "):
+            rest = s[6:]
+            fn_part, _, w_part = rest.partition("|")
+            out[fn_part.strip()] = w_part.strip()
+    return out
 
 
 def scan_corpus_calls(known_fns: set[str], max_files: int = 3500) -> dict[str, dict[str, Any]]:
@@ -351,11 +397,33 @@ MATLAB_KEYWORDS = {
 }
 
 
-def classify_scope(domain: str, fn: str, toc_info: dict[str, Any] | None, in_nk: bool) -> str:
+def classify_scope(domain: str, fn: str, toc_info: dict[str, Any] | None, which_str: str | None = None) -> str:
     if fn in MATLAB_KEYWORDS:
         return "out_of_scope"
     if domain != "core":
         return "in_scope"
+    if fn in CORE_INTERACTIVE_OR_UI:
+        return "out_of_scope"
+    if which_str is not None:
+        raw_w = which_str.strip().replace("\\", "/")
+        wl = raw_w.lower()
+        if not wl or "not found" in wl or "is a variable" in wl:
+            return "out_of_scope"
+        # Enforce case-exact function name on Windows case-insensitive NTFS
+        m_file = re.search(r"/([A-Za-z0-9_]+)\.(m|p|mex\w*)\b", raw_w)
+        if m_file and m_file.group(1) != fn:
+            return "out_of_scope"
+        m_bi = re.search(r"\(([A-Za-z0-9_:/\\.-]+)\)", raw_w)
+        if m_bi:
+            bi_base = m_bi.group(1).replace("\\", "/").split("/")[-1].split(".")[0]
+            if bi_base and bi_base != fn:
+                return "out_of_scope"
+        # Must live in toolbox/matlab/ (or built-in under toolbox/matlab), not in external toolboxes
+        if "/toolbox/" in wl and "/toolbox/matlab/" not in wl:
+            return "out_of_scope"
+        for ui_sub in CORE_UI_TOOLBOX_SUBDIRS:
+            if f"/toolbox/matlab/{ui_sub}/" in wl:
+                return "out_of_scope"
     if toc_info:
         crumbs = toc_info.get("section_path", [])
         if crumbs and crumbs[0] in CORE_OUT_OF_SCOPE_TOP:
@@ -382,6 +450,10 @@ def build_ledger(domain: str) -> int:
 
     # Canonical union: TOC functions + NumKit registered functions for this domain
     candidate_fns = sorted(set(toc_funcs.keys()) | set(nk_funcs.keys()))
+    which_map: dict[str, str] = {}
+    if domain == "core" and nk_funcs:
+        print(f"[recon] Verifying {len(nk_funcs)} NumKit-registered names via MATLAB `which()`...")
+        which_map = probe_matlab_which(ml_root, sorted(nk_funcs.keys()))
     print(f"[recon] Scanning real-world corpus call patterns across {len(candidate_fns)} candidate functions...")
     corpus_stats = scan_corpus_calls(set(candidate_fns))
 
@@ -396,7 +468,8 @@ def build_ledger(domain: str) -> int:
         corp = corpus_stats.get(fn, {})
         in_nk = nk is not None
 
-        scope = classify_scope(domain, fn, toc, in_nk)
+        w_info = which_map.get(fn, "") if (domain == "core" and in_nk) else None
+        scope = classify_scope(domain, fn, toc, which_str=w_info)
         html_ar = extract_html_output_arities(help_dir, toc["target"], fn) if toc else {"syntax_count": 0, "nargout_forms": []}
 
         if scope == "in_scope":

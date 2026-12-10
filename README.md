@@ -14,14 +14,14 @@ conformance/
 ├── README.md               # Test contract & runner CLI guide
 ├── MATRIX.md               # Core coverage roadmap & design pillars
 ├── run.py                  # Batch language/VM conformance recorder & verifier (150 cases)
-├── api.py                  # 5-Axis API Conformance recorder, verifier & Ledger scorecard (3,720 probes)
+├── api.py                  # 5-Axis API Conformance recorder, verifier & Ledger scorecard (4,486 probes)
 ├── bench.py                # Multi-size (S / M / L) core performance benchmark & A/B comparator
 ├── tools/                  # Multi-source R2025b docs/schema + corpus API reconnaissance (`api_recon.py`)
 ├── api/                    # Isolated 5-axis API probe modules, fixture bank, ledger & R2025b snapshots
 │   ├── harness/            # `nk_api_fixtures.m`, `nk_probe.m`, `nk_probe_err.m`
 │   ├── ledger/             # Canonical R2025b function & signature denominator (`core.json`)
-│   ├── suites/core/        # 18 modular pure-.m API probe suites (`m01_*.m` .. `m18_*.m`, 601 functions)
-│   └── snapshots/core/     # Committed R2025b ground-truth snapshots for 3,720 isolated API probes
+│   ├── suites/core/        # 21 modular pure-.m API probe suites (`m01_*.m` .. `m21_*.m`, 695 functions)
+│   └── snapshots/core/     # Committed R2025b ground-truth snapshots for 4,486 isolated API probes
 ├── bench/                  # Single-process multi-size benchmark superscript (`core_perf.m`)
 ├── benchmarks/             # Reference MATLAB R2025b multi-size timing & checksum baseline
 ├── harness/                # Engine-neutral .m serialization helpers
@@ -75,7 +75,7 @@ python run.py --verify --engine matlab
 ```
 
 ### 5-Axis API Conformance & Ledger Scorecard (`api.py`)
-Verifies **601 core MATLAB functions** across **3,720 isolated API call probes** in 18 modules (`api/suites/core/m01_*.m` .. `m18_*.m`) without aborting on individual unsupported overloads, scored against the canonical R2025b ledger (`api/ledger/core.json`):
+Verifies **695 core MATLAB functions** across **4,486 isolated API call probes** in 21 modules (`api/suites/core/m01_*.m` .. `m21_*.m`) without aborting on individual unsupported overloads (including automatic per-probe chunked fallback if a module hits a parse error), scored against the MATLAB-verified R2025b ledger (`api/ledger/core.json` — **100.0%** of corpus-active core functions and **99.8%** of NumKit-registered core functions):
 - **Axis `A` (Overloads & Dims):** positional overloads, `[]` placeholders, `dim`, `dim > ndims`, `vecdim`, `'all'`
 - **Axis `B` (Flags, `"string"` & Name-Value):** all documented flags, `"string"` scalar & mixed-case flags (`"OmitNaN"`), `'Name', val` & `Name=val`
 - **Axis `C` (Output Arities `nargout`):** every documented `[y1, ..., yk] = fn(...)` output form (`nout = 0..6`)

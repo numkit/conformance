@@ -181,6 +181,75 @@ def parse_api_output(stdout: str) -> tuple[dict[str, list[ProbeOutcome]], dict[s
     return by_mod, mod_errors
 
 
+def split_module_for_fallback(mod: Path) -> tuple[list[str], list[str], list[str]]:
+    """Split an API module into (setup_lines, individual_probe_stmts, local_fn_lines)
+    so a single unparseable probe line cannot take down the other ~200 probes."""
+    setup: list[str] = []
+    probes: list[str] = []
+    local_fns: list[str] = []
+
+    lines = mod.read_text(encoding="utf-8").splitlines()
+    in_local_fns = False
+    i = 0
+    while i < len(lines):
+        s = lines[i].strip()
+        if not in_local_fns and (s.startswith("function ") or s.startswith("function[")):
+            in_local_fns = True
+        if in_local_fns:
+            local_fns.append(lines[i])
+            i += 1
+            continue
+        if s.startswith("nk_probe(") or s.startswith("nk_probe_err("):
+            stmt_lines = [lines[i]]
+            while stmt_lines[-1].rstrip().endswith("...") and (i + 1) < len(lines):
+                i += 1
+                stmt_lines.append(lines[i])
+            probes.append("\n".join(stmt_lines))
+        elif s and not s.startswith("%"):
+            setup.append(lines[i])
+        i += 1
+    return setup, probes, local_fns
+
+
+def isolate_failed_module(mod: Path, engine: str, exe: str) -> list[ProbeOutcome]:
+    """Recover maximum probe results from a module that failed whole-file parse/run."""
+    setup, probes, local_fns = split_module_for_fallback(mod)
+    if not probes:
+        return []
+
+    recovered: dict[str, ProbeOutcome] = {}
+    chunk_size = 16
+    chunks = [probes[i:i + chunk_size] for i in range(0, len(probes), chunk_size)]
+
+    with tempfile.TemporaryDirectory(prefix="nk_api_iso_") as td:
+        td_p = Path(td)
+
+        def run_slice(sub_probes: list[str], tag: str) -> tuple[list[ProbeOutcome], bool]:
+            script_path = td_p / f"iso_{tag}.m"
+            body = "\n".join(setup + sub_probes + ([""] + local_fns if local_fns else [])) + "\n"
+            script_path.write_text(body, encoding="utf-8")
+            drv = td_p / f"drv_{tag}.m"
+            drv.write_text(build_api_driver([script_path]), encoding="utf-8")
+            cmd = [exe, "-batch", f"run({m_quote(str(drv))})"] if engine == "matlab" else [exe, str(drv)]
+            proc = subprocess.run(cmd, cwd=td, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=45)
+            bm, me = parse_api_output(proc.stdout)
+            got = bm.get(script_path.stem, [])
+            ok = (script_path.stem not in me) and (len(got) == len(sub_probes))
+            return got, ok
+
+        for ci, ch in enumerate(chunks):
+            got, ok = run_slice(ch, f"c{ci}")
+            for p in got:
+                recovered[p.key] = p
+            if not ok and len(ch) > 1:
+                for pi, single_p in enumerate(ch):
+                    sgot, _ = run_slice([single_p], f"c{ci}_p{pi}")
+                    for p in sgot:
+                        recovered[p.key] = p
+
+    return list(recovered.values())
+
+
 def run_api_modules(modules: list[Path], engine: str, exe: str, timeout_s: int = 300) -> tuple[dict[str, list[ProbeOutcome]], dict[str, str], float]:
     driver = build_api_driver(modules)
     with tempfile.TemporaryDirectory(prefix="nk_api_") as td:
@@ -214,6 +283,19 @@ def run_api_modules(modules: list[Path], engine: str, exe: str, timeout_s: int =
         tail = (proc.stderr or proc.stdout)[-400:].strip()
         mod_errors[missing[0].stem] = f"process crash: {tail}"
         by_mod.setdefault(missing[0].stem, [])
+
+    # Per-probe chunked fallback when a whole module failed to parse/compile in target engine
+    if engine != "matlab" and mod_errors:
+        mod_by_stem = {m.stem: m for m in modules}
+        for mstem in list(mod_errors.keys()):
+            if mstem in mod_by_stem:
+                rec = isolate_failed_module(mod_by_stem[mstem], engine=engine, exe=exe)
+                if rec:
+                    existing = {p.key: p for p in by_mod.get(mstem, [])}
+                    for p in rec:
+                        existing[p.key] = p
+                    by_mod[mstem] = list(existing.values())
+
     return by_mod, mod_errors, wall_s
 
 

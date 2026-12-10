@@ -3,11 +3,11 @@
   "domain": "core",
   "reference": "MATLAB R2025b",
   "summary": {
-    "total_cataloged": 2709,
-    "in_scope": 1819,
-    "out_of_scope": 890,
-    "registered_in_numkit": 845,
-    "in_scope_and_in_numkit": 783
+    "total_cataloged": 2546,
+    "in_scope": 1614,
+    "out_of_scope": 932,
+    "registered_in_numkit": 543,
+    "in_scope_and_in_numkit": 472
   },
   "functions": {
     "CloudPermissions": {
@@ -382,21 +382,6 @@
       "namevalues": [],
       "corpus_calls": 1770
     },
-    "abs_integer": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "accellog": {
       "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Hardware and Network Communication > Cameras and Mobile Sensing > Mobile Device Sensors",
@@ -426,36 +411,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 3
-    },
-    "accumarray_fn": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "accumarray_integer_vals": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "acos": {
       "in_numkit": true,
@@ -903,7 +858,7 @@
       "corpus_calls": 0
     },
     "addtodate": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Dates and Time",
       "arity": [
         3,
@@ -1633,21 +1588,6 @@
       "namevalues": [],
       "corpus_calls": 31
     },
-    "assignmentoptimal": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "atan": {
       "in_numkit": true,
       "section": "Mathematics > Elementary Math > Trigonometry",
@@ -1841,36 +1781,6 @@
       ],
       "corpus_calls": 2
     },
-    "augknt": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "aveknt": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "aviinfo": {
       "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Standard File Formats > Audio and Video Data",
@@ -1887,7 +1797,7 @@
       "corpus_calls": 0
     },
     "balance": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         1,
@@ -1920,36 +1830,6 @@
       ],
       "namevalues": [],
       "corpus_calls": 3
-    },
-    "barthannwin": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "bartlett": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "baryToCart": {
       "in_numkit": false,
@@ -2392,21 +2272,6 @@
       "namevalues": [],
       "corpus_calls": 3
     },
-    "bitrevorder": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "bitset": {
       "in_numkit": true,
       "section": "Language Fundamentals > Operators and Elementary Operations > Bit-Wise Operations",
@@ -2478,36 +2343,6 @@
       ],
       "namevalues": [],
       "corpus_calls": 4
-    },
-    "blackman": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 2
-    },
-    "blackmanharris": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "blanks": {
       "in_numkit": true,
@@ -2614,21 +2449,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "bohmanwin": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "boundary": {
       "in_numkit": true,
       "section": "Mathematics > Computational Geometry > Bounding Regions",
@@ -2690,7 +2510,7 @@
       "corpus_calls": 0
     },
     "bounds": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Descriptive Statistics",
       "arity": [
         1,
@@ -2708,21 +2528,6 @@
       ],
       "namevalues": [],
       "corpus_calls": 2
-    },
-    "brk2knt": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "bsxfun": {
       "in_numkit": true,
@@ -2753,21 +2558,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 2
-    },
-    "builtins": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "bvp4c": {
       "in_numkit": false,
@@ -2911,7 +2701,7 @@
       "corpus_calls": 0
     },
     "calendar": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Dates and Time",
       "arity": [
         0,
@@ -3174,21 +2964,6 @@
       "section": "Language Fundamentals > Data Types > Characters and Strings",
       "arity": [
         1,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "case_reverse_string_class": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
         null
       ],
       "syntax_count": 1,
@@ -3548,23 +3323,8 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "chebwin": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "chol": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         1,
@@ -3586,7 +3346,7 @@
       "corpus_calls": 81
     },
     "cholupdate": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         2,
@@ -4046,21 +3806,6 @@
       "namevalues": [],
       "corpus_calls": 2
     },
-    "compose_multispec": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "compositeGate": {
       "in_numkit": false,
       "section": "Mathematics > Quantum Computing > Gate-Based Quantum Computing",
@@ -4093,23 +3838,8 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "concat_integer_types": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "cond": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         1,
@@ -4126,23 +3856,8 @@
       "namevalues": [],
       "corpus_calls": 52
     },
-    "cond_pnorm": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "condeig": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -4172,7 +3887,7 @@
       "corpus_calls": 0
     },
     "condest": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -4293,21 +4008,6 @@
       ],
       "corpus_calls": 17
     },
-    "contains_cell_source": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "containsrange": {
       "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Timetables",
@@ -4324,7 +4024,7 @@
       "corpus_calls": 0
     },
     "conv": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Elementary Math > Polynomials",
       "arity": [
         2,
@@ -4343,7 +4043,7 @@
       "corpus_calls": 85
     },
     "conv2": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Fourier Analysis and Filtering",
       "arity": [
         2,
@@ -4437,51 +4137,6 @@
       ],
       "corpus_calls": 0
     },
-    "convertcharstostrings": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "convertcontainedstringstochars": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "convertstringstochars": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "convertvars": {
       "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Tables",
@@ -4544,23 +4199,8 @@
       "namevalues": [],
       "corpus_calls": 1
     },
-    "convmtx": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 11
-    },
     "convn": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Fourier Analysis and Filtering",
       "arity": [
         2,
@@ -4657,21 +4297,6 @@
       "section": "Mathematics > Elementary Math > Trigonometry",
       "arity": [
         1,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "cosint": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
         null
       ],
       "syntax_count": 1,
@@ -4889,7 +4514,7 @@
       "corpus_calls": 0
     },
     "cross": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -4902,21 +4527,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 21
-    },
-    "cross_integer_class": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "crxGate": {
       "in_numkit": false,
@@ -4951,21 +4561,6 @@
     "crzGate": {
       "in_numkit": false,
       "section": "Mathematics > Quantum Computing > Gate-Based Quantum Computing",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "csapi": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
       "arity": [
         0,
         null
@@ -5088,21 +4683,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "cummax_cummin_integer": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "cummin": {
       "in_numkit": true,
       "section": "Data Import and Analysis > Descriptive Statistics",
@@ -5177,21 +4757,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 2
-    },
-    "cumulative_logical": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "cxGate": {
       "in_numkit": false,
@@ -5333,7 +4898,7 @@
       "corpus_calls": 11
     },
     "datenum": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Dates and Time",
       "arity": [
         0,
@@ -5346,21 +4911,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 5
-    },
-    "datenum_string": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "dateshift": {
       "in_numkit": false,
@@ -5383,7 +4933,7 @@
       "corpus_calls": 17
     },
     "datestr": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Dates and Time",
       "arity": [
         0,
@@ -5398,66 +4948,6 @@
       ],
       "namevalues": [],
       "corpus_calls": 32
-    },
-    "datestr_ampm": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "datestr_codes": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "datestr_multidate": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "datestr_strinput": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "datetime": {
       "in_numkit": false,
@@ -5500,7 +4990,7 @@
       "corpus_calls": 108
     },
     "datevec": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Dates and Time",
       "arity": [
         0,
@@ -5513,21 +5003,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 2
-    },
-    "datevec_string": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "day": {
       "in_numkit": false,
@@ -5566,21 +5041,6 @@
       "namevalues": [],
       "corpus_calls": 4
     },
-    "db": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "dblquad": {
       "in_numkit": false,
       "section": "Mathematics > Numerical Integration and Differential Equations > Numerical Integration and Differentiation",
@@ -5610,21 +5070,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 0
-    },
-    "dct": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 9
     },
     "dde23": {
       "in_numkit": false,
@@ -5827,7 +5272,7 @@
       "corpus_calls": 7
     },
     "decomposition": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         1,
@@ -5842,7 +5287,7 @@
       "corpus_calls": 4
     },
     "deconv": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Elementary Math > Polynomials",
       "arity": [
         0,
@@ -5890,21 +5335,6 @@
     "degree": {
       "in_numkit": false,
       "section": "Mathematics > Graph and Network Algorithms",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "degtorad": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
       "arity": [
         0,
         null
@@ -6102,7 +5532,7 @@
       "corpus_calls": 0
     },
     "det": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -6202,21 +5632,6 @@
     "dfsearch": {
       "in_numkit": false,
       "section": "Mathematics > Graph and Network Algorithms",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "dftmtx": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
       "arity": [
         0,
         null
@@ -6376,36 +5791,6 @@
       ],
       "corpus_calls": 0
     },
-    "disp": {
-      "in_numkit": true,
-      "section": "Data Import and Analysis > Data Import and Export > Workspace Variables and MAT Files",
-      "arity": [
-        1,
-        1
-      ],
-      "syntax_count": 2,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 1561
-    },
-    "display": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        1,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 67
-    },
     "displayImage": {
       "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Hardware and Network Communication > Hardware Boards and Kits > Raspberry Pi Hardware > Sense HAT",
@@ -6450,21 +5835,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 0
-    },
-    "dist": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 4
     },
     "distances": {
       "in_numkit": false,
@@ -6553,7 +5923,7 @@
       "corpus_calls": 1
     },
     "dot": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -6660,23 +6030,8 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "edit": {
-      "in_numkit": false,
-      "section": "Programming > Scripts",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 1
-    },
     "eig": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -6693,7 +6048,7 @@
       "corpus_calls": 70
     },
     "eigs": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -6852,21 +6207,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "enbw": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 1
-    },
     "endsWith": {
       "in_numkit": true,
       "section": "Language Fundamentals > Data Types > Characters and Strings",
@@ -6930,7 +6270,7 @@
       "corpus_calls": 0
     },
     "eomday": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Dates and Time",
       "arity": [
         0,
@@ -7030,51 +6370,6 @@
       ],
       "corpus_calls": 0
     },
-    "erase_count_cell": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "erase_pad_string_class": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "erasebetween": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "erf": {
       "in_numkit": true,
       "section": "Mathematics > Elementary Math > Special Functions",
@@ -7166,7 +6461,7 @@
       "corpus_calls": 843
     },
     "etime": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Dates and Time",
       "arity": [
         0,
@@ -7433,7 +6728,7 @@
       "corpus_calls": 4
     },
     "expm": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -7463,7 +6758,7 @@
       "corpus_calls": 0
     },
     "expmv": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -7555,66 +6850,6 @@
       "namevalues": [
         "Boundaries"
       ],
-      "corpus_calls": 0
-    },
-    "extract_insert_string_class": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "extractafter": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "extractbefore": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "extractbetween": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
       "corpus_calls": 0
     },
     "extractevents": {
@@ -7725,7 +6960,7 @@
       "corpus_calls": 11
     },
     "fclose": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Low-Level File I/O",
       "arity": [
         1,
@@ -7757,7 +6992,7 @@
       "corpus_calls": 0
     },
     "feof": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Low-Level File I/O",
       "arity": [
         1,
@@ -7772,7 +7007,7 @@
       "corpus_calls": 11
     },
     "ferror": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Low-Level File I/O",
       "arity": [
         1,
@@ -7805,7 +7040,7 @@
       "corpus_calls": 132
     },
     "fft": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Fourier Analysis and Filtering",
       "arity": [
         1,
@@ -7820,7 +7055,7 @@
       "corpus_calls": 233
     },
     "fft2": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Fourier Analysis and Filtering",
       "arity": [
         1,
@@ -7833,21 +7068,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 15
-    },
-    "fftfilt": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "fftn": {
       "in_numkit": false,
@@ -7865,7 +7085,7 @@
       "corpus_calls": 0
     },
     "fftshift": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Fourier Analysis and Filtering",
       "arity": [
         0,
@@ -7904,7 +7124,7 @@
       "corpus_calls": 0
     },
     "fgetl": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Low-Level File I/O",
       "arity": [
         1,
@@ -7919,7 +7139,7 @@
       "corpus_calls": 69
     },
     "fgets": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Low-Level File I/O",
       "arity": [
         1,
@@ -7932,21 +7152,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 51
-    },
-    "fhandle_plot": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "fieldnames": {
       "in_numkit": true,
@@ -7962,21 +7167,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 38
-    },
-    "figure_export": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "figurepalette": {
       "in_numkit": false,
@@ -8051,21 +7241,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "filebrowser": {
-      "in_numkit": false,
-      "section": "Programming > Files and Folders > File Operations",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "filemarker": {
       "in_numkit": false,
       "section": "Programming > Files and Folders > Filename Construction",
@@ -8082,7 +7257,7 @@
       "corpus_calls": 0
     },
     "fileparts": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Programming > Files and Folders > Filename Construction",
       "arity": [
         1,
@@ -8099,7 +7274,7 @@
       "corpus_calls": 34
     },
     "fileread": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Standard File Formats > Text Files",
       "arity": [
         1,
@@ -8116,7 +7291,7 @@
       "corpus_calls": 0
     },
     "filesep": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Programming > Files and Folders > Filename Construction",
       "arity": [
         0,
@@ -8195,7 +7370,7 @@
       "corpus_calls": 0
     },
     "filter": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Time Series",
       "arity": [
         3,
@@ -8211,7 +7386,7 @@
       "corpus_calls": 122
     },
     "filter2": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Fourier Analysis and Filtering",
       "arity": [
         2,
@@ -8253,21 +7428,6 @@
     "findEvent": {
       "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Time Series",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "find_rowcol": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
       "arity": [
         0,
         null
@@ -8356,21 +7516,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "fir1": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 21
-    },
     "fix": {
       "in_numkit": true,
       "section": "Language Fundamentals > Operators and Elementary Operations > Arithmetic Operations",
@@ -8434,21 +7579,6 @@
         "VariableNamingRule"
       ],
       "corpus_calls": 0
-    },
-    "flattopwin": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 6
     },
     "flintmax": {
       "in_numkit": true,
@@ -8575,24 +7705,8 @@
       "namevalues": [],
       "corpus_calls": 6
     },
-    "fmincon": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1,
-        2
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 9
-    },
     "fminsearch": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Optimization",
       "arity": [
         0,
@@ -8609,53 +7723,8 @@
       "namevalues": [],
       "corpus_calls": 24
     },
-    "fminsearch_convergence": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "fminunc": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "fnval": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "fopen": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Low-Level File I/O",
       "arity": [
         1,
@@ -8721,21 +7790,6 @@
       ],
       "corpus_calls": 0
     },
-    "formatteddisplaytext": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "fprintf": {
       "in_numkit": true,
       "section": "Data Import and Analysis > Data Import and Export > Low-Level File I/O",
@@ -8755,7 +7809,7 @@
       "corpus_calls": 2302
     },
     "fread": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Low-Level File I/O",
       "arity": [
         1,
@@ -8802,7 +7856,7 @@
       "corpus_calls": 0
     },
     "freqspace": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Matrices and Arrays",
       "arity": [
         1,
@@ -8820,7 +7874,7 @@
       "corpus_calls": 0
     },
     "frewind": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Low-Level File I/O",
       "arity": [
         1,
@@ -8851,7 +7905,7 @@
       "corpus_calls": 2
     },
     "fseek": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Low-Level File I/O",
       "arity": [
         3,
@@ -8869,24 +7923,8 @@
       "namevalues": [],
       "corpus_calls": 11
     },
-    "fsolve": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1,
-        3
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 4
-    },
     "ftell": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Low-Level File I/O",
       "arity": [
         1,
@@ -8916,7 +7954,7 @@
       "corpus_calls": 2
     },
     "fullfile": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Programming > Files and Folders > Filename Construction",
       "arity": [
         1,
@@ -8945,21 +7983,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "func2str_anonymous": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "function_handle": {
       "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Function Handles",
@@ -8976,7 +7999,7 @@
       "corpus_calls": 0
     },
     "functions": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Function Handles",
       "arity": [
         0,
@@ -8991,7 +8014,7 @@
       "corpus_calls": 5
     },
     "funm": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -9006,7 +8029,7 @@
       "corpus_calls": 0
     },
     "fwrite": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Low-Level File I/O",
       "arity": [
         2,
@@ -9038,7 +8061,7 @@
       "corpus_calls": 27
     },
     "fzero": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Optimization",
       "arity": [
         0,
@@ -9101,21 +8124,6 @@
       "namevalues": [],
       "corpus_calls": 14
     },
-    "gamma_poles": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "gammainc": {
       "in_numkit": true,
       "section": "Mathematics > Elementary Math > Special Functions",
@@ -9164,21 +8172,6 @@
     "gather": {
       "in_numkit": false,
       "section": "Data Import and Analysis > Large Files and Big Data > Tall Arrays",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "gausswin": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
       "arity": [
         0,
         null
@@ -9944,21 +8937,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "gmonopuls": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "gmres": {
       "in_numkit": false,
       "section": "Mathematics > Sparse Matrices",
@@ -10035,21 +9013,6 @@
       "namevalues": [],
       "corpus_calls": 11
     },
-    "gradient_nd": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "graph": {
       "in_numkit": false,
       "section": "Mathematics > Graph and Network Algorithms",
@@ -10068,126 +9031,6 @@
       ],
       "namevalues": [],
       "corpus_calls": 1
-    },
-    "graphics_axes_props": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "graphics_colorbar_text_export": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "graphics_contour_hist_export": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "graphics_findobj_annotation": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "graphics_handle": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "graphics_handle_objects": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "graphics_imagesc_export": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "graphics_surf3d_export": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "griddata": {
       "in_numkit": true,
@@ -10225,21 +9068,6 @@
     "griddedInterpolant": {
       "in_numkit": false,
       "section": "Mathematics > Interpolation",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "group": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
       "arity": [
         0,
         null
@@ -10334,7 +9162,7 @@
       "corpus_calls": 0
     },
     "gsvd": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         2,
@@ -10428,21 +9256,6 @@
       "namevalues": [],
       "corpus_calls": 1
     },
-    "hamming": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 32
-    },
     "hankel": {
       "in_numkit": true,
       "section": "Mathematics > Elementary Math > Constants and Test Matrices",
@@ -10457,21 +9270,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 1
-    },
-    "hann": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 16
     },
     "hasActiveValue": {
       "in_numkit": false,
@@ -10653,21 +9451,6 @@
       "namevalues": [],
       "corpus_calls": 1
     },
-    "heaviside": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "height": {
       "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Tables",
@@ -10684,7 +9467,7 @@
       "corpus_calls": 26
     },
     "hess": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -10719,21 +9502,6 @@
       "arity": [
         1,
         1
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "hexnum": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
       ],
       "syntax_count": 1,
       "nargout_forms": [
@@ -10842,66 +9610,6 @@
         "XBinLimits",
         "YBinLimits"
       ],
-      "corpus_calls": 0
-    },
-    "histcounts_autobin": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "histcounts_binedges": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "histcounts_integers": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "histcounts_norm": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
       "corpus_calls": 0
     },
     "hms": {
@@ -11118,21 +9826,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "idct": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 9
-    },
     "idealfilter": {
       "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Time Series",
@@ -11169,7 +9862,7 @@
       "corpus_calls": 0
     },
     "ifft": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Fourier Analysis and Filtering",
       "arity": [
         1,
@@ -11187,7 +9880,7 @@
       "corpus_calls": 86
     },
     "ifft2": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Fourier Analysis and Filtering",
       "arity": [
         1,
@@ -11203,36 +9896,6 @@
       ],
       "namevalues": [],
       "corpus_calls": 12
-    },
-    "ifft2_symmetric": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "ifft_symmetric": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "ifftn": {
       "in_numkit": false,
@@ -11253,7 +9916,7 @@
       "corpus_calls": 0
     },
     "ifftshift": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Fourier Analysis and Filtering",
       "arity": [
         0,
@@ -11266,21 +9929,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 7
-    },
-    "ignorecase_strfns": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "ilu": {
       "in_numkit": false,
@@ -11656,21 +10304,6 @@
       "namevalues": [],
       "corpus_calls": 2
     },
-    "input": {
-      "in_numkit": true,
-      "section": "Programming > Scripts",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 173
-    },
     "inputParser": {
       "in_numkit": false,
       "section": "Programming > Argument Definitions",
@@ -11736,36 +10369,6 @@
       "section": "Language Fundamentals > Data Types > Characters and Strings",
       "arity": [
         2,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "insertafter": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "insertbefore": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
         null
       ],
       "syntax_count": 1,
@@ -11934,36 +10537,6 @@
       "namevalues": [],
       "corpus_calls": 77
     },
-    "interp1_extrap": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "interp1_v5cubic": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "interp1q": {
       "in_numkit": false,
       "section": "Mathematics > Interpolation",
@@ -11994,21 +10567,6 @@
       "namevalues": [],
       "corpus_calls": 36
     },
-    "interp2_spline": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "interp3": {
       "in_numkit": true,
       "section": "Mathematics > Interpolation",
@@ -12025,7 +10583,7 @@
       "corpus_calls": 0
     },
     "interpft": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Interpolation",
       "arity": [
         0,
@@ -12123,7 +10681,7 @@
       "corpus_calls": 0
     },
     "inv": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -12510,21 +11068,6 @@
     "isaUnderlying": {
       "in_numkit": false,
       "section": "Data Import and Analysis > Large Files and Big Data > Tall Arrays",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "isallpass": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
       "arity": [
         0,
         null
@@ -13115,21 +11658,6 @@
       "namevalues": [],
       "corpus_calls": 2
     },
-    "islinphase": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "islocalmax": {
       "in_numkit": false,
       "section": "Data Import and Analysis > Data Preprocessing",
@@ -13289,21 +11817,6 @@
       "namevalues": [],
       "corpus_calls": 20
     },
-    "ismaxphase": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "ismember": {
       "in_numkit": true,
       "section": "Language Fundamentals > Data Types > Tables",
@@ -13344,21 +11857,6 @@
     "ismethod": {
       "in_numkit": false,
       "section": "Programming > Classes > Define Classes > Methods",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "isminphase": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
       "arity": [
         0,
         null
@@ -13691,21 +12189,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "issingle": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        1,
-        1
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "issorted": {
       "in_numkit": true,
       "section": "Language Fundamentals > Matrices and Arrays",
@@ -13825,21 +12308,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 4
-    },
-    "isstringscalar": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        1,
-        1
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "isstrprop": {
       "in_numkit": true,
@@ -14144,7 +12612,7 @@
       "corpus_calls": 0
     },
     "juliandate": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Dates and Time",
       "arity": [
         1,
@@ -14160,21 +12628,6 @@
       ],
       "namevalues": [],
       "corpus_calls": 0
-    },
-    "kaiser": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 10
     },
     "kde": {
       "in_numkit": false,
@@ -14237,7 +12690,7 @@
       "corpus_calls": 2
     },
     "kron": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -14250,21 +12703,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 57
-    },
-    "kron_integer_class": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "labeledge": {
       "in_numkit": false,
@@ -14310,21 +12748,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 10
-    },
-    "lambertw": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 2
     },
     "land": {
       "in_numkit": false,
@@ -14401,21 +12824,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "latc2tf": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "layout": {
       "in_numkit": false,
       "section": "Mathematics > Graph and Network Algorithms",
@@ -14477,7 +12885,7 @@
       "corpus_calls": 0
     },
     "ldl": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         1,
@@ -14590,21 +12998,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "license": {
-      "in_numkit": false,
-      "section": "Environment and Settings > Platform and License",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "lin2mu": {
       "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Standard File Formats > Audio and Video Data",
@@ -14639,23 +13032,8 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "linprog": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 1
-    },
     "linsolve": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -14777,21 +13155,6 @@
       "namevalues": [],
       "corpus_calls": 47
     },
-    "loadedmodules": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "loadenv": {
       "in_numkit": false,
       "section": "Programming > Security in MATLAB Code",
@@ -14816,21 +13179,6 @@
       ],
       "corpus_calls": 0
     },
-    "loadmodule": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "loadobj": {
       "in_numkit": false,
       "section": "Programming > Classes > Class Customization > Object Save and Load",
@@ -14847,7 +13195,7 @@
       "corpus_calls": 0
     },
     "localfunctions": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Function Handles",
       "arity": [
         0,
@@ -14937,7 +13285,7 @@
       "corpus_calls": 10
     },
     "logm": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -15214,37 +13562,6 @@
       ],
       "corpus_calls": 0
     },
-    "lsqminnorm_lsqnonneg": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "lsqnonlin": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1,
-        3
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 7
-    },
     "lsqnonneg": {
       "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
@@ -15290,23 +13607,8 @@
       "namevalues": [],
       "corpus_calls": 8
     },
-    "lt_complex": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "lu": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         1,
@@ -15401,21 +13703,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 2
-    },
-    "makima_ppform": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "mape": {
       "in_numkit": false,
@@ -15530,36 +13817,6 @@
       "namevalues": [],
       "corpus_calls": 6
     },
-    "mat2str_char": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "match_cell_patterns": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "matches": {
       "in_numkit": true,
       "section": "Language Fundamentals > Data Types > Characters and Strings",
@@ -15575,21 +13832,6 @@
       "namevalues": [
         "IgnoreCase"
       ],
-      "corpus_calls": 0
-    },
-    "matches_count_string_array": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
       "corpus_calls": 0
     },
     "matchpairs": {
@@ -15741,21 +13983,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "max_min_all": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "maxcut2qubo": {
       "in_numkit": false,
       "section": "Mathematics > Quantum Computing > Quadratic Unconstrained Binary Optimization (QUBO)",
@@ -15787,7 +14014,7 @@
       "corpus_calls": 0
     },
     "maxk": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Descriptive Statistics",
       "arity": [
         2,
@@ -15805,36 +14032,6 @@
       "namevalues": [
         "ComparisonMethod"
       ],
-      "corpus_calls": 0
-    },
-    "maxmin_char_double": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "maxmin_complex": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
       "corpus_calls": 0
     },
     "mcxGate": {
@@ -15875,7 +14072,7 @@
       "corpus_calls": 781
     },
     "median": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Time Series",
       "arity": [
         1,
@@ -15988,21 +14185,6 @@
       "namevalues": [],
       "corpus_calls": 11
     },
-    "mexception": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "mfilename": {
       "in_numkit": true,
       "section": "Programming > Argument Definitions",
@@ -16064,7 +14246,7 @@
       "corpus_calls": 740
     },
     "mink": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Descriptive Statistics",
       "arity": [
         2,
@@ -16189,21 +14371,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "mjuliandate": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "mkpp": {
       "in_numkit": true,
       "section": "Mathematics > Interpolation",
@@ -16310,7 +14477,7 @@
       "corpus_calls": 149
     },
     "mode": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Descriptive Statistics",
       "arity": [
         1,
@@ -16325,21 +14492,6 @@
       ],
       "namevalues": [],
       "corpus_calls": 6
-    },
-    "mode_cell": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "month": {
       "in_numkit": false,
@@ -17731,7 +15883,7 @@
       "corpus_calls": 1
     },
     "nextpow2": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Elementary Math > Exponents and Logarithms",
       "arity": [
         1,
@@ -17776,7 +15928,7 @@
       "corpus_calls": 0
     },
     "norm": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -17806,7 +15958,7 @@
       "corpus_calls": 9
     },
     "normest": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -17866,7 +16018,7 @@
       "corpus_calls": 0
     },
     "now": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Dates and Time",
       "arity": [
         0,
@@ -17945,7 +16097,7 @@
       "corpus_calls": 0
     },
     "null": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         1,
@@ -18003,51 +16155,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 1556
-    },
-    "num2str_complex": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "num2str_format": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "num2str_negatives": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "numArgumentsFromSubscript": {
       "in_numkit": false,
@@ -18201,21 +16308,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "nuttallwin": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "nweekdate": {
       "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Dates and Time",
@@ -18295,7 +16387,7 @@
       "corpus_calls": 10
     },
     "ode23": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Numerical Integration and Differential Equations > Ordinary Differential Equations",
       "arity": [
         0,
@@ -18358,7 +16450,7 @@
       "corpus_calls": 4
     },
     "ode45": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Numerical Integration and Differential Equations > Ordinary Differential Equations",
       "arity": [
         0,
@@ -18405,7 +16497,7 @@
       "corpus_calls": 0
     },
     "odeget": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Numerical Integration and Differential Equations > Ordinary Differential Equations",
       "arity": [
         2,
@@ -18437,7 +16529,7 @@
       "corpus_calls": 0
     },
     "odeset": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Numerical Integration and Differential Equations > Ordinary Differential Equations",
       "arity": [
         0,
@@ -18522,21 +16614,6 @@
       "namevalues": [],
       "corpus_calls": 790
     },
-    "open": {
-      "in_numkit": false,
-      "section": "Data Import and Analysis > Data Import and Export > Standard File Formats > Audio and Video Data",
-      "arity": [
-        1,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 17
-    },
     "openShell": {
       "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Hardware and Network Communication > Hardware Boards and Kits > Raspberry Pi Hardware > Linux",
@@ -18568,7 +16645,7 @@
       "corpus_calls": 0
     },
     "optimget": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Optimization",
       "arity": [
         0,
@@ -18582,23 +16659,8 @@
       "namevalues": [],
       "corpus_calls": 8
     },
-    "optimoptions": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 9
-    },
     "optimset": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Optimization",
       "arity": [
         0,
@@ -18643,7 +16705,7 @@
       "corpus_calls": 0
     },
     "ordeig": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -18673,7 +16735,7 @@
       "corpus_calls": 3
     },
     "ordqz": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         5,
@@ -18693,7 +16755,7 @@
       "corpus_calls": 0
     },
     "ordschur": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         3,
@@ -18728,7 +16790,7 @@
       "corpus_calls": 0
     },
     "orth": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -18851,36 +16913,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "padecoef": {
-      "in_numkit": true,
-      "section": "Mathematics > Interpolation",
-      "arity": [
-        1,
-        2
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "page_family": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "pagectranspose": {
       "in_numkit": true,
       "section": "Language Fundamentals > Operators and Elementary Operations > Arithmetic Operations",
@@ -18917,7 +16949,7 @@
       "corpus_calls": 0
     },
     "pageinv": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -19205,21 +17237,6 @@
       "namevalues": [],
       "corpus_calls": 4
     },
-    "parzenwin": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "pascal": {
       "in_numkit": true,
       "section": "Mathematics > Elementary Math > Constants and Test Matrices",
@@ -19328,21 +17345,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "pause": {
-      "in_numkit": true,
-      "section": "Data Import and Analysis > Data Import and Export > Standard File Formats > Audio and Video Data",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 74
-    },
     "pcg": {
       "in_numkit": false,
       "section": "Mathematics > Sparse Matrices",
@@ -19372,21 +17374,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 3
-    },
-    "pchip_ppform": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "pcode": {
       "in_numkit": false,
@@ -19426,21 +17413,6 @@
     "pdeval": {
       "in_numkit": false,
       "section": "Mathematics > Numerical Integration and Differential Equations > 1-D Partial Differential Equations",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "peak2rms": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
       "arity": [
         0,
         null
@@ -19544,7 +17516,7 @@
       "corpus_calls": 0
     },
     "pinv": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -19602,21 +17574,6 @@
         "RowsBinMethod"
       ],
       "corpus_calls": 4
-    },
-    "pkg": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "planerot": {
       "in_numkit": false,
@@ -19679,7 +17636,7 @@
       "corpus_calls": 0
     },
     "plot": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Time Series",
       "arity": [
         0,
@@ -19702,21 +17659,6 @@
         "Layout"
       ],
       "corpus_calls": 3611
-    },
-    "plot_scale": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "plotbrowser": {
       "in_numkit": false,
@@ -19854,21 +17796,6 @@
       "namevalues": [],
       "corpus_calls": 3
     },
-    "polyder_product": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "polydiv": {
       "in_numkit": true,
       "section": "Mathematics > Elementary Math > Polynomials",
@@ -19885,7 +17812,7 @@
       "corpus_calls": 0
     },
     "polyeig": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Elementary Math > Polynomials",
       "arity": [
         0,
@@ -20111,36 +18038,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "predicates_band": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "predicates_sym": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "prefdir": {
       "in_numkit": false,
       "section": "Environment and Settings > Desktop",
@@ -20283,21 +18180,6 @@
       "namevalues": [],
       "corpus_calls": 181
     },
-    "psi_zero": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "publish": {
       "in_numkit": false,
       "section": "Programming > Scripts",
@@ -20374,7 +18256,7 @@
       "corpus_calls": 0
     },
     "qr": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         1,
@@ -20431,7 +18313,7 @@
       "corpus_calls": 0
     },
     "qrupdate": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -20516,22 +18398,6 @@
       "namevalues": [],
       "corpus_calls": 4
     },
-    "quadprog": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1,
-        2
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 1
-    },
     "quadv": {
       "in_numkit": false,
       "section": "Mathematics > Numerical Integration and Differential Equations > Numerical Integration and Differentiation",
@@ -20608,7 +18474,7 @@
       "corpus_calls": 0
     },
     "qz": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         2,
@@ -20654,21 +18520,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 222
-    },
-    "radtodeg": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "rand": {
       "in_numkit": true,
@@ -20730,23 +18581,8 @@
       "namevalues": [],
       "corpus_calls": 31
     },
-    "rands": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "rank": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -21392,7 +19228,7 @@
       "corpus_calls": 0
     },
     "readlines": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Standard File Formats > Text Files",
       "arity": [
         1,
@@ -21421,7 +19257,7 @@
       "corpus_calls": 0
     },
     "readmatrix": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Standard File Formats > Text Files",
       "arity": [
         0,
@@ -21640,21 +19476,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "rectwin": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 14
-    },
     "recycle": {
       "in_numkit": false,
       "section": "Programming > Files and Folders > File Operations",
@@ -21728,36 +19549,6 @@
       ],
       "corpus_calls": 0
     },
-    "regexp_multiout": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "regexp_once": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "regexpi": {
       "in_numkit": true,
       "section": "Language Fundamentals > Data Types > Characters and Strings",
@@ -21820,21 +19611,6 @@
       ],
       "namevalues": [],
       "corpus_calls": 10
-    },
-    "regexprep_once": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "regexptranslate": {
       "in_numkit": true,
@@ -22134,36 +19910,6 @@
       ],
       "corpus_calls": 0
     },
-    "replace_cell": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "replacebetween": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "repmat": {
       "in_numkit": true,
       "section": "Language Fundamentals > Matrices and Arrays",
@@ -22284,38 +20030,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 413
-    },
-    "residue": {
-      "in_numkit": true,
-      "section": "Mathematics > Elementary Math > Polynomials",
-      "arity": [
-        1,
-        3
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "residuez": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        1,
-        3
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1,
-        2,
-        3
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 3
     },
     "resize": {
       "in_numkit": true,
@@ -22562,7 +20276,7 @@
       "corpus_calls": 0
     },
     "rms": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Descriptive Statistics",
       "arity": [
         1,
@@ -22581,7 +20295,7 @@
       "corpus_calls": 0
     },
     "rmse": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Descriptive Statistics",
       "arity": [
         2,
@@ -22796,21 +20510,6 @@
       "namevalues": [],
       "corpus_calls": 4
     },
-    "rref_rcond_planerot": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "rsf2csf": {
       "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
@@ -22840,21 +20539,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 18
-    },
-    "runNative": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "rxGate": {
       "in_numkit": false,
@@ -23038,21 +20722,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "savepath": {
-      "in_numkit": true,
-      "section": "Programming > Files and Folders > Search Path",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "scale": {
       "in_numkit": false,
       "section": "Mathematics > Computational Geometry > Elementary Polygons",
@@ -23136,7 +20805,7 @@
       "corpus_calls": 1
     },
     "schur": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         1,
@@ -23150,36 +20819,6 @@
         "complex",
         "real"
       ],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "schur_convert": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "schur_general": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
       "namevalues": [],
       "corpus_calls": 0
     },
@@ -23513,36 +21152,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "setops_indices": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "setops_typeclass": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "setpref": {
       "in_numkit": false,
       "section": "Environment and Settings > System Commands",
@@ -23847,36 +21456,6 @@
       "namevalues": [],
       "corpus_calls": 79
     },
-    "sign_complex": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "sign_integer": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "simplify": {
       "in_numkit": false,
       "section": "Mathematics > Graph and Network Algorithms",
@@ -23951,21 +21530,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 6
-    },
-    "sinint": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "sinpi": {
       "in_numkit": true,
@@ -24135,51 +21699,6 @@
       ],
       "corpus_calls": 344
     },
-    "sort_char": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "sort_logical": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "sort_missingplacement": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "sortboundaries": {
       "in_numkit": false,
       "section": "Mathematics > Computational Geometry > Elementary Polygons",
@@ -24236,51 +21755,6 @@
         "MissingPlacement"
       ],
       "corpus_calls": 17
-    },
-    "sortrows_complex": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "sortrows_direction": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "sos2zp": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "sound": {
       "in_numkit": false,
@@ -24458,21 +21932,6 @@
       "namevalues": [],
       "corpus_calls": 4
     },
-    "spline_n3": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "split": {
       "in_numkit": true,
       "section": "Language Fundamentals > Data Types > Characters and Strings",
@@ -24503,21 +21962,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 1
-    },
-    "split_string_class": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "splitapply": {
       "in_numkit": true,
@@ -24740,96 +22184,6 @@
       "namevalues": [],
       "corpus_calls": 405
     },
-    "sprintf_complex": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "sprintf_inf_nan": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "sprintf_int_fallback": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "sprintf_star": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "sprintf_string": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "sprintf_width": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "spy": {
       "in_numkit": false,
       "section": "Mathematics > Sparse Matrices",
@@ -24861,7 +22215,7 @@
       "corpus_calls": 1443
     },
     "sqrtm": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -25151,36 +22505,6 @@
       "namevalues": [],
       "corpus_calls": 101
     },
-    "str2double_cell": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "str2double_complex": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "str2func": {
       "in_numkit": true,
       "section": "Language Fundamentals > Data Types > Function Handles",
@@ -25231,21 +22555,6 @@
       ],
       "corpus_calls": 245
     },
-    "str2num_eval": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "strcat": {
       "in_numkit": true,
       "section": "Language Fundamentals > Data Types > Characters and Strings",
@@ -25275,21 +22584,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 333
-    },
-    "strcmp_string_array": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "strcmpi": {
       "in_numkit": true,
@@ -25322,21 +22616,6 @@
         "ForceCellOutput"
       ],
       "corpus_calls": 47
-    },
-    "strfind_string_array": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "string": {
       "in_numkit": true,
@@ -25532,21 +22811,6 @@
       ],
       "corpus_calls": 1
     },
-    "strsplit_matches": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "strtok": {
       "in_numkit": true,
       "section": "Language Fundamentals > Data Types > Characters and Strings",
@@ -25690,21 +22954,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "subplus": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "subsasgn": {
       "in_numkit": false,
       "section": "Programming > Classes > Class Customization > Customize Object Indexing",
@@ -25766,7 +23015,7 @@
       "corpus_calls": 0
     },
     "subspace": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -25944,7 +23193,7 @@
       "corpus_calls": 0
     },
     "svd": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         1,
@@ -25965,7 +23214,7 @@
       "corpus_calls": 118
     },
     "svdappend": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -25980,7 +23229,7 @@
       "corpus_calls": 0
     },
     "svds": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -26012,7 +23261,7 @@
       "corpus_calls": 3
     },
     "svdsketch": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         1,
@@ -26057,7 +23306,7 @@
       "corpus_calls": 1
     },
     "sylvester": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -26190,23 +23439,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 0
-    },
-    "system": {
-      "in_numkit": true,
-      "section": "Data Import and Analysis > Data Import and Export > Hardware and Network Communication > Hardware Boards and Kits > Raspberry Pi Hardware > Linux",
-      "arity": [
-        1,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [
-        "-echo"
-      ],
-      "namevalues": [],
-      "corpus_calls": 4
     },
     "tGate": {
       "in_numkit": false,
@@ -26457,23 +23689,8 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "taylorwin": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "tempdir": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Programming > Files and Folders > Filename Construction",
       "arity": [
         0,
@@ -26488,7 +23705,7 @@
       "corpus_calls": 0
     },
     "tempname": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Programming > Files and Folders > Filename Construction",
       "arity": [
         0,
@@ -26598,22 +23815,6 @@
         "TreatAsEmpty",
         "Whitespace"
       ],
-      "corpus_calls": 1
-    },
-    "tf2zp": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        1,
-        2
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1,
-        3
-      ],
-      "flags": [],
-      "namevalues": [],
       "corpus_calls": 1
     },
     "tfqmr": {
@@ -27040,7 +24241,7 @@
       "corpus_calls": 0
     },
     "trace": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         0,
@@ -27159,21 +24360,6 @@
       "namevalues": [],
       "corpus_calls": 168
     },
-    "trapz_logical": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "treelayout": {
       "in_numkit": false,
       "section": "Mathematics > Sparse Matrices",
@@ -27219,21 +24405,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "triang": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "triangulation": {
       "in_numkit": false,
       "section": "Mathematics > Computational Geometry > Triangulation Representation",
@@ -27263,21 +24434,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 1
-    },
-    "trim_string_class": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "trimdata": {
       "in_numkit": true,
@@ -27424,21 +24580,6 @@
       "namevalues": [],
       "corpus_calls": 0
     },
-    "tukeywin": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "turn": {
       "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Hardware and Network Communication > Drones > Ryze Tello Drones > Drone Navigation",
@@ -27468,21 +24609,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 0
-    },
-    "type": {
-      "in_numkit": true,
-      "section": "Data Import and Analysis > Data Import and Export > Standard File Formats > Text Files",
-      "arity": [
-        1,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 6
     },
     "typecast": {
       "in_numkit": true,
@@ -27745,66 +24871,6 @@
       ],
       "namevalues": [],
       "corpus_calls": 69
-    },
-    "unique_last": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "unique_orientation": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "unique_rows_stable": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "unique_typeclass": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
     },
     "uniquetol": {
       "in_numkit": true,
@@ -28280,23 +25346,8 @@
       "namevalues": [],
       "corpus_calls": 2
     },
-    "vec2ind": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 2
-    },
     "vecnorm": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Mathematics > Linear Algebra",
       "arity": [
         1,
@@ -28324,51 +25375,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 32
-    },
-    "ver": {
-      "in_numkit": false,
-      "section": "Environment and Settings > Platform and License",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 2
-    },
-    "verLessThan": {
-      "in_numkit": false,
-      "section": "Environment and Settings > Platform and License",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 7
-    },
-    "version": {
-      "in_numkit": false,
-      "section": "Environment and Settings > Platform and License",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 2
     },
     "vertcat": {
       "in_numkit": true,
@@ -28573,7 +25579,7 @@
       "corpus_calls": 0
     },
     "weekday": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Dates and Time",
       "arity": [
         1,
@@ -28593,7 +25599,7 @@
       "corpus_calls": 0
     },
     "weeknum": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Dates and Time",
       "arity": [
         0,
@@ -28869,81 +25875,6 @@
       ],
       "corpus_calls": 0
     },
-    "wrapTo180": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "wrapTo2Pi": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "wrapTo360": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
-    "wrapToPi": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 11
-    },
-    "wrap_angle": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        0,
-        null
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 0
-    },
     "writeAngularPosition": {
       "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Hardware and Network Communication > Hardware Boards and Kits > Arduino Hardware > Motor Carrier",
@@ -29200,7 +26131,7 @@
       "corpus_calls": 0
     },
     "writelines": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Standard File Formats > Text Files",
       "arity": [
         2,
@@ -29226,7 +26157,7 @@
       "corpus_calls": 0
     },
     "writematrix": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Data Import and Analysis > Data Import and Export > Standard File Formats > Text Files",
       "arity": [
         1,
@@ -29530,7 +26461,7 @@
       "corpus_calls": 0
     },
     "yyyymmdd": {
-      "in_numkit": true,
+      "in_numkit": false,
       "section": "Language Fundamentals > Data Types > Dates and Time",
       "arity": [
         1,
@@ -29588,22 +26519,6 @@
       "flags": [],
       "namevalues": [],
       "corpus_calls": 1
-    },
-    "zp2tf": {
-      "in_numkit": true,
-      "section": "Core / Builtin",
-      "arity": [
-        1,
-        3
-      ],
-      "syntax_count": 1,
-      "nargout_forms": [
-        1,
-        2
-      ],
-      "flags": [],
-      "namevalues": [],
-      "corpus_calls": 6
     }
   }
 }
