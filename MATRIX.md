@@ -1,9 +1,9 @@
-# NumKit Core Conformance Coverage Matrix (`MATRIX.md`)
+# NumKit Conformance Coverage Matrix (`MATRIX.md`)
 
-Clean-room (`0BSD`) coverage blueprint for `numkit/conformance`.
-Every test in `suite/` is written from scratch and verified against **MATLAB R2025b** ground-truth snapshots stored in `snapshots/`.
+Clean-room (`0BSD`) coverage blueprint for `numkit/conformance`, spanning both the **MATLAB Core Language / VM** and **all 9 Computational Toolboxes** (`signal`, `stats`, `image`, `comm`, `control`, `wavelet`, `audio`, `optim`, `cas`).
+Every test in `suite/`, `api/suites/`, and `bench/` is written from scratch and verified against **MATLAB R2025b** ground-truth snapshots and checksum baselines.
 
-## Corpus Summary
+## 1. End-to-End Language, VM & Workflow Corpus (`suite/` — 168 Cases)
 
 | Suite | Cases | Focus |
 |---|---:|---|
@@ -15,20 +15,42 @@ Every test in `suite/` is written from scratch and verified against **MATLAB R20
 | `06_linalg_num` | 21 | Higham ill-conditioned invariants, `ode45`/`ode23`/`ode15s` + Events, `fminsearch`, FFT, polynomials, quadrature |
 | `07_kernels` | 12 | Self-contained pure-`.m` algorithmic VM kernels (`@bench: true`) |
 | `08_io_text_data` | 15 | `sprintf`/`sscanf`/`textscan`, `regexp`/`regexprep`, binary/text/MAT I/O, sets, sorting & `accumarray` |
-| **Total** | **150** | **Complete v1.0 core language, VM, object model, I/O, data ops, solvers & algorithmic kernels** |
+| `09_workflows` | 18 | End-to-end multi-step engineering & cross-toolbox pipelines across all 9 computational toolboxes (`@bench: true`) |
+| **Total** | **168** | **Complete Core Language, VM, OOP, Solvers, Kernels & 9-Toolbox Engineering Workflows (1,667 `out_*` variables)** |
+
+## 2. Multi-Domain 5-Axis API Conformance Matrix (`api/` — 50 Modules, 10,404 Probes)
+
+| Domain | Modules | Functions Probed | NumKit Registered Coverage | Axis `A` | Axis `B` | Axis `C` | Axis `D` | Axis `E` | Total Probes |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `core` | 21 | 695 | 471 / 472 (**99.8%**) | 1,313 | 648 | 256 | 1,012 | 1,257 | **4,486** |
+| `signal` | 6 | 237 | 237 / 237 (**100.0%**) | 475 | 234 | 101 | 133 | 253 | **1,196** |
+| `stats` | 7 | 304 | 304 / 304 (**100.0%**) | 527 | 387 | 153 | 263 | 621 | **1,951** |
+| `image` | 6 | 243 | 243 / 243 (**100.0%**) | 327 | 145 | 41 | 107 | 247 | **867** |
+| `comm` | 2 | 74 | 74 / 74 (**100.0%**) | 180 | 122 | 29 | 82 | 276 | **689** |
+| `control` | 2 | 52 | 52 / 52 (**100.0%**) | 101 | 24 | 28 | 72 | 83 | **308** |
+| `wavelet` | 2 | 54 | 54 / 54 (**100.0%**) | 102 | 52 | 16 | 44 | 75 | **289** |
+| `audio` | 1 | 30 | 30 / 30 (**100.0%**) | 90 | 65 | 13 | 49 | 119 | **336** |
+| `optim` | 1 | 9 | 9 / 9 (**100.0%**) | 21 | 11 | 8 | 5 | 11 | **56** |
+| `cas` | 2 | 57 | 57 / 57 (**100.0%**) | 92 | 24 | 4 | 46 | 60 | **226** |
+| **Total** | **50** | **1,755** | **1,531 / 1,532 (99.9%)** | **3,228** | **1,712** | **649** | **1,813** | **3,002** | **10,404** |
+
+## 3. Multi-Size (`S` / `M` / `L`) Performance Benchmark Matrix (`bench/` — 69 Ops, 207 Points)
+
+- **`core` (`bench/core_perf.m` -> `benchmarks/matlab_r2025b.json`):** 42 atomic operations × 3 size tiers = **126 points** across `vm_loops` (6), `oop_containers` (5), `indexing_mem` (6), `ewise_math` (6), `data_text` (6), `linalg_dense` (7), and `sparse_fft_ode_str` (6).
+- **`toolboxes` (`bench/toolbox_perf.m` -> `benchmarks/matlab_r2025b_toolboxes.json`):** 27 atomic operations × 3 size tiers = **81 points** across `signal` (4), `stats` (4), `image` (4), `comm` (3), `control` (3), `wavelet` (3), `audio` (2), `optim` (2), and `cas` (2).
 
 ---
 
 ## Four-Pillar Design Methodology
 
-1. **MATLAB Language Specification (Top-Down):** Complete coverage of language constructs, operator precedence, data types, container rules, scoping, I/O, and object model.
+1. **MATLAB Language & Toolbox Specification (Top-Down):** Complete coverage of core language constructs, operator precedence, data types, container rules, scoping, I/O, object model, and R2025b toolbox `functionSignatures.json` + HTML reference synopses.
 2. **VM & Compiler Fast-Path / Slow-Path Boundaries (White-Box):** Paired assertions verifying that specialized bytecode paths produce bit-identical / semantically identical results to general fallback paths.
-3. **Ecosystem Edge-Case Taxonomy (Clean-Room Black-Box):** Distilled categories of historical MATLAB compatibility traps (grammar ambiguities, block comment rules, integer saturation, empty N-D shapes, cyclic `sprintf`, ill-conditioned matrix residuals).
+3. **Ecosystem Edge-Case Taxonomy (Clean-Room Black-Box):** Distilled categories of MATLAB compatibility traps (grammar ambiguities, block comment rules, integer saturation, empty N-D shapes, cyclic `sprintf`, ill-conditioned matrix residuals, basis-invariant state-space & algebraic symbolic canonicalization, portable stochastic moment contracts).
 4. **Historical Bug Generalization:** Systemic tests generalized from real-world divergence classes (`nargout` sensitivity, `evalin`, object linear indexing, mid-file `classdef`, dynamic CSL splatting).
 
 ---
 
-## Category Breakdown
+## Suite Breakdown
 
 ### `01_syntax` — Lexer, Parser & Grammar Ambiguities (29 cases: 16 positive + 13 negative)
 - [x] **Matrix literal whitespace & unary operators:** `matrix_whitespace_ops.m`
@@ -80,3 +102,14 @@ Every test in `suite/` is written from scratch and verified against **MATLAB R20
 - [x] **Formatted I/O & regex:** `sprintf_cyclic_and_formatting.m`, `sscanf_and_textscan_parsing.m`, `regexp_tokens_named_and_split.m`, `regexprep_backrefs_and_arrays.m`
 - [x] **Binary, line-oriented text & `.mat` / `-ascii` round-trip I/O:** `binary_file_io_fseek_ftell.m`, `text_file_io_fgetl_vs_fgets.m`, `mat_save_load_roundtrip.m`, `ascii_save_load_roundtrip.m`
 - [x] **Set algebra, complex/`NaN` sorting, grouping, binning, reductions & bit/base conversions:** `set_ops_unique_ismember_rows.m`, `sorting_complex_nan_and_sortrows.m`, `accumarray_and_group_splitapply.m`, `histcounts_and_discretize_edges.m`, `cumulative_ops_and_diff_gradient.m`, `find_k_first_last_and_nonzeros.m`, `base_conversions_swapbytes_typecast.m`
+
+### `09_workflows` — End-to-End Multi-Toolbox Engineering Workflows (`@bench: true`, 18 cases)
+- [x] **Signal Processing (`signal`):** `wf01_signal_multirate_iir_spectral.m` (elliptic IIR -> SOS -> `filtfilt` -> `resample` -> `pwelch` + `findpeaks`), `wf02_signal_stft_hilbert_ar_envelope.m` (Hilbert AM/FM demod, COLA `stft`/`istft`, Yule-Walker AR PSD, `finddelay`/`alignsignals`)
+- [x] **Statistics, ML & Splines (`stats`):** `wf03_stats_glm_ridge_hypothesis_pipeline.m` (`zscore`, OLS `regress`, `ridge`, binomial `glmfit`, `anova1`, `ttest2`, `kstest2`, Spearman `corr`), `wf04_stats_pca_clustering_spline_fit.m` (`pca`, `pdist`/`linkage`/`cophenet`, `kmeans`/`silhouette`, `knnsearch`, `csaps`/`fnder`/`fnint`)
+- [x] **Image Processing (`image`):** `wf05_image_morphology_watershed_props.m` (`medfilt2`, `imtophat`, Otsu `imbinarize`, `imfill`, `bwdist` + `imhmin` + `watershed`, `regionprops`, `psnr`/`ssim`), `wf06_image_color_edges_hough_radon.m` (`rgb2lab`/`rgb2hsv`, `imgaussfilt`, Sobel `imgradient`, Canny `edge`, `hough`/`radon`, `dct2`/`idct2`)
+- [x] **Communications (`comm`):** `wf07_comm_qam_conv_viterbi_link.m` (K=7 `convenc`, 16-QAM Gray, SRRC `rcosdesign` + `upfirdn`, hard & LLR `vitdec`, `biterr`), `wf08_comm_ofdm_hamming_huffman.m` (`huffmandict`/`huffmanenco`, (7,4) Hamming FEC, CP-OFDM over multipath channel + ZF equalization)
+- [x] **Control System (`control`):** `wf09_control_lqr_observer_closedloop.m` (`ctrb`/`obsv`, `care`/`lqr`, Luenberger `place` observer, separation principle, `step`/`stepinfo`, `margin`, `lyap`/`gram`), `wf10_control_c2d_dlqr_kalman_margins.m` (`minreal`, `allmargin`, ZOH/Tustin `c2d`/`d2c`, `dare`/`dlqr`, sampled-data `lsim`)
+- [x] **Wavelet (`wavelet`):** `wf11_wavelet_multilevel_1d_2d_denoise.m` (`wavedec`/`wenergy`/`wnoisest`/`wthresh`/`waverec`, `swt`/`iswt`, `modwt`/`imodwt`, 2D `wavedec2`/`waverec2`), `wf12_wavelet_packets_cwt_ridge.m` (`wpdec`/`besttree`/`wprec`, analytic Morlet `cwt` chirp ridge tracking, float/integer `haart`/`ihaart`)
+- [x] **Audio (`audio`):** `wf13_audio_mfcc_mel_pitch_pipeline.m` (`hz2mel`/`hz2bark`/`hz2erb`/`phon2sone`, `melSpectrogram`, `mfcc`/`gtcc`/`audioDelta`, spectral descriptors, `pitch` & `harmonicRatio`, 16-bit WAV roundtrip)
+- [x] **Optimization (`optim`):** `wf14_optim_constrained_qp_lp_nlsq.m` (convex portfolio `quadprog` + KKT check, primal-dual `linprog`, `lsqlin`, `lsqcurvefit`/`lsqnonlin`, `fsolve`), `wf15_optim_fmincon_rosenbrock_kkt.m` (gradient `fminunc` + nonlinearly constrained SQP/IP `fmincon` KKT stationarity)
+- [x] **Symbolic Math & Cross-Toolbox (`cas` + `optim` + `signal` + `comm` + `wavelet` + `stats`):** `wf16_cas_calculus_transforms_ode.m` (`partfrac`, improper `int`, `limit`, `taylor` vs `pade`, `laplace`/`ztrans`, 2nd-order `dsolve`), `wf17_cas_vector_calc_codegen_optim.m` (3D vector-calculus identities, symbolic `gradient`/`hessian` -> `matlabFunction` -> `fminunc` + energy-conserving `ode45`), `wf18_cross_toolbox_radar_sonar_chain.m` (Barker-13 LFM radar pulse compression, `modwt` clutter suppression, Rayleigh CFAR `raylfit`/`raylinv`, `findpeaks`)

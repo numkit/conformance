@@ -1,0 +1,909 @@
+{
+  "schema_version": 1,
+  "domain": "optim",
+  "reference": "MATLAB R2025b",
+  "summary": {
+    "total_cataloged": 56,
+    "in_scope": 56,
+    "out_of_scope": 0,
+    "registered_in_numkit": 9,
+    "in_scope_and_in_numkit": 9
+  },
+  "functions": {
+    "checkGradients": {
+      "in_numkit": false,
+      "section": "Solver-Based Optimization Problem Setup > Write Objective Function",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "off",
+        "on"
+      ],
+      "namevalues": [
+        "Display",
+        "IsConstraint",
+        "Tolerance"
+      ],
+      "corpus_calls": 0
+    },
+    "coneprog": {
+      "in_numkit": false,
+      "section": "Quadratic Programming and Cone Programming",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "eqnproblem": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Description",
+        "Equations"
+      ],
+      "corpus_calls": 0
+    },
+    "evaluate": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3
+    },
+    "fcn2optimexpr": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "off",
+        "on"
+      ],
+      "namevalues": [
+        "Analysis",
+        "Display",
+        "OutputSize",
+        "ReuseEvaluation"
+      ],
+      "corpus_calls": 0
+    },
+    "fgoalattain": {
+      "in_numkit": false,
+      "section": "Nonlinear Optimization > Multiobjective Optimization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "findindex": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fminbnd": {
+      "in_numkit": false,
+      "section": "Nonlinear Optimization > Solver-Based Nonlinear Optimization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 6
+    },
+    "fmincon": {
+      "in_numkit": true,
+      "section": "Nonlinear Optimization > Solver-Based Nonlinear Optimization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 9
+    },
+    "fminimax": {
+      "in_numkit": false,
+      "section": "Nonlinear Optimization > Multiobjective Optimization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fminsearch": {
+      "in_numkit": false,
+      "section": "Nonlinear Optimization > Solver-Based Nonlinear Optimization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 24
+    },
+    "fminunc": {
+      "in_numkit": true,
+      "section": "Nonlinear Optimization > Solver-Based Nonlinear Optimization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fseminf": {
+      "in_numkit": false,
+      "section": "Nonlinear Optimization > Solver-Based Nonlinear Optimization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fsolve": {
+      "in_numkit": true,
+      "section": "Systems of Nonlinear Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 4
+    },
+    "fzero": {
+      "in_numkit": false,
+      "section": "Systems of Nonlinear Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        3,
+        5
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 11
+    },
+    "infeasibility": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "integerConstraint": {
+      "in_numkit": false,
+      "section": "Linear Programming and Mixed-Integer Linear Programming",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Integer",
+        "SemiContinuous",
+        "SemiInteger"
+      ],
+      "corpus_calls": 0
+    },
+    "intlinprog": {
+      "in_numkit": false,
+      "section": "Linear Programming and Mixed-Integer Linear Programming",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "issatisfied": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "linprog": {
+      "in_numkit": true,
+      "section": "Linear Programming and Mixed-Integer Linear Programming",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "lsqcurvefit": {
+      "in_numkit": true,
+      "section": "Least Squares > Nonlinear Least Squares (Curve Fitting)",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 4
+    },
+    "lsqlin": {
+      "in_numkit": true,
+      "section": "Least Squares > Linear Least Squares",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lsqnonlin": {
+      "in_numkit": true,
+      "section": "Least Squares > Nonlinear Least Squares (Curve Fitting)",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 7
+    },
+    "lsqnonneg": {
+      "in_numkit": false,
+      "section": "Least Squares > Linear Least Squares",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mpsread": {
+      "in_numkit": false,
+      "section": "Linear Programming and Mixed-Integer Linear Programming",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "optimconstr": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "optimeq": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "optimexpr": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "optimget": {
+      "in_numkit": false,
+      "section": "Nonlinear Optimization > Solver-Based Nonlinear Optimization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 8
+    },
+    "optimineq": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "optimoptions": {
+      "in_numkit": true,
+      "section": "Solver-Based Optimization Problem Setup > Set Optimization Options",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 9
+    },
+    "optimproblem": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "max",
+        "maximize",
+        "min",
+        "minimize"
+      ],
+      "namevalues": [
+        "Constraints",
+        "Description",
+        "Objective",
+        "ObjectiveSense"
+      ],
+      "corpus_calls": 0
+    },
+    "optimset": {
+      "in_numkit": false,
+      "section": "Solver-Based Optimization Problem Setup > Set Optimization Options",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 33
+    },
+    "optimvalues": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "optimvar": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "continuous",
+        "integer",
+        "semi-continuous",
+        "semi-integer"
+      ],
+      "namevalues": [
+        "LowerBound",
+        "Type",
+        "UpperBound"
+      ],
+      "corpus_calls": 0
+    },
+    "optimwarmstart": {
+      "in_numkit": false,
+      "section": "Quadratic Programming and Cone Programming",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "MaxLinearEqualities",
+        "MaxLinearInequalities"
+      ],
+      "corpus_calls": 0
+    },
+    "paretoplot": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "prob2struct": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "quadprog": {
+      "in_numkit": true,
+      "section": "Quadratic Programming and Cone Programming",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "resetoptions": {
+      "in_numkit": false,
+      "section": "Solver-Based Optimization Problem Setup > Set Optimization Options",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "secondordercone": {
+      "in_numkit": false,
+      "section": "Quadratic Programming and Cone Programming",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "show": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 6
+    },
+    "showbounds": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "showconstr": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "showexpr": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "showproblem": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "showvar": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "solve": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 24
+    },
+    "solvers": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "varindex": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "write": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3
+    },
+    "writebounds": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "writeconstr": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "writeexpr": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "writeproblem": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "writevar": {
+      "in_numkit": false,
+      "section": "Problem-Based Optimization Setup > Get Started with Problem-Based Optimization and Equations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    }
+  }
+}

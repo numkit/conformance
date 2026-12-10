@@ -1,0 +1,4625 @@
+{
+  "schema_version": 1,
+  "domain": "comm",
+  "reference": "MATLAB R2025b",
+  "summary": {
+    "total_cataloged": 295,
+    "in_scope": 289,
+    "out_of_scope": 6,
+    "registered_in_numkit": 79,
+    "in_scope_and_in_numkit": 74
+  },
+  "functions": {
+    "add": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 21
+    },
+    "addChannelModel": {
+      "in_numkit": false,
+      "section": "System-Level Simulation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "addCustomBasemap": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "addCustomTerrain": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "addNodes": {
+      "in_numkit": false,
+      "section": "System-Level Simulation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "algdeintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        4,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "Takeshita-Costello",
+        "Welch-Costas"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "algintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        4,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "Takeshita-Costello",
+        "Welch-Costas"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "alignsignals": {
+      "in_numkit": false,
+      "section": "PHY Components > Signal Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "amdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        3,
+        7
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ammod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        3,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "angle": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 221
+    },
+    "apskdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 3,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "approxllr",
+        "bit",
+        "contourwise-gray",
+        "double",
+        "gray",
+        "int16",
+        "int32",
+        "int8",
+        "integer",
+        "llr",
+        "logical",
+        "single",
+        "uint16",
+        "uint32",
+        "uint8"
+      ],
+      "namevalues": [
+        "NoiseVariance",
+        "OutputDataType",
+        "OutputType",
+        "PlotConstellation",
+        "SymbolMapping"
+      ],
+      "corpus_calls": 0
+    },
+    "apskmod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "bit",
+        "contourwise-gray",
+        "double",
+        "gray",
+        "integer",
+        "single"
+      ],
+      "namevalues": [
+        "InputType",
+        "OutputDataType",
+        "PlotConstellation",
+        "SymbolMapping"
+      ],
+      "corpus_calls": 0
+    },
+    "arithdeco": {
+      "in_numkit": true,
+      "section": "PHY Components > Source Coding",
+      "arity": [
+        3,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "arithenco": {
+      "in_numkit": true,
+      "section": "PHY Components > Source Coding",
+      "arity": [
+        2,
+        2
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "awgn": {
+      "in_numkit": true,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        2,
+        5
+      ],
+      "syntax_count": 3,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "dB",
+        "linear",
+        "measured"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bchdec": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bchenc": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bchgenpoly": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bchnumerr": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "berawgn": {
+      "in_numkit": true,
+      "section": "Test and Measurement",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 6,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [
+        "coherent",
+        "cpfsk",
+        "diff",
+        "dpsk",
+        "fsk",
+        "msk",
+        "noncoherent",
+        "nondiff",
+        "off",
+        "on",
+        "oqpsk",
+        "pam",
+        "psk",
+        "qam"
+      ],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "bercoding": {
+      "in_numkit": false,
+      "section": "Test and Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "berconfint": {
+      "in_numkit": true,
+      "section": "Test and Measurement",
+      "arity": [
+        2,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "berfading": {
+      "in_numkit": false,
+      "section": "Test and Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "berfit": {
+      "in_numkit": false,
+      "section": "Test and Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bersync": {
+      "in_numkit": false,
+      "section": "Test and Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bi2de": {
+      "in_numkit": true,
+      "section": "PHY Components > Signal Operations",
+      "arity": [
+        1,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "left-msb",
+        "right-msb"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bit2int": {
+      "in_numkit": true,
+      "section": "PHY Components > Signal Operations",
+      "arity": [
+        2,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "IsSigned"
+      ],
+      "corpus_calls": 0
+    },
+    "biterr": {
+      "in_numkit": true,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        2,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "column-wise",
+        "overall",
+        "row-wise"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "blkdiagbfweights": {
+      "in_numkit": false,
+      "section": "PHY Components > MIMO",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bsc": {
+      "in_numkit": true,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        2,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "buildingMaterialPermittivity": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "camheading": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "camheight": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "campitch": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "campos": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "camroll": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "cancelAction": {
+      "in_numkit": false,
+      "section": "System-Level Simulation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "capture": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > ADALM-Pluto Radio > Radio I/O",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cart2sphvec": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cdma2000ForwardReferenceChannels": {
+      "in_numkit": false,
+      "section": "Standards-Compliant Systems > 3GPP/3GPP2",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cdma2000ForwardWaveformGenerator": {
+      "in_numkit": false,
+      "section": "Standards-Compliant Systems > 3GPP/3GPP2",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cdma2000ReverseReferenceChannels": {
+      "in_numkit": false,
+      "section": "Standards-Compliant Systems > 3GPP/3GPP2",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cdma2000ReverseWaveformGenerator": {
+      "in_numkit": false,
+      "section": "Standards-Compliant Systems > 3GPP/3GPP2",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "channelDelay": {
+      "in_numkit": false,
+      "section": "PHY Components > Synchronization and Receiver Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "clearMap": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "close": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 58
+    },
+    "codegen": {
+      "in_numkit": false,
+      "section": "Acceleration and Deployment > C/C++ Code Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "coeffs": {
+      "in_numkit": false,
+      "section": "PHY Components > Filtering",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "comm_links": {
+      "in_numkit": false,
+      "section": "Get Started with Communications Toolbox",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "commlib": {
+      "in_numkit": false,
+      "section": "Get Started with Communications Toolbox",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "compand": {
+      "in_numkit": true,
+      "section": "PHY Components > Source Coding",
+      "arity": [
+        3,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "configurePlutoRadio": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > ADALM-Pluto Radio > Installation and Setup",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "constellation": {
+      "in_numkit": false,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 17
+    },
+    "contour": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 23
+    },
+    "convdeintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "convenc": {
+      "in_numkit": true,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        2,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "convertSNR": {
+      "in_numkit": true,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 8,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "ebno",
+        "esno",
+        "snr",
+        "snrsc"
+      ],
+      "namevalues": [
+        "BitsPerSymbol",
+        "CodingRate",
+        "FFTLength",
+        "NumActiveSubcarriers",
+        "SamplesPerSymbol"
+      ],
+      "corpus_calls": 0
+    },
+    "convintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "convmtx": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 11
+    },
+    "cosets": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cost": {
+      "in_numkit": false,
+      "section": "PHY Components > Filtering",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 15
+    },
+    "coverage": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cranerainpl": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "crcConfig": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "crcDetect": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "crcGenerate": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cyclgen": {
+      "in_numkit": true,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        2,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cyclpoly": {
+      "in_numkit": true,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        2,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "de2bi": {
+      "in_numkit": true,
+      "section": "PHY Components > Signal Operations",
+      "arity": [
+        1,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "left-msb",
+        "right-msb"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "decode": {
+      "in_numkit": true,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        3,
+        6
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "deintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "designCustomFilter": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > ADALM-Pluto Radio > Radio Configuration",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dftmtx": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "distance": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 7
+    },
+    "distspec": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "doppler": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 7,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "Asymmetric Jakes",
+        "Bell",
+        "BiGaussian",
+        "Flat",
+        "Gaussian",
+        "Jakes",
+        "Restricted Jakes",
+        "Rounded"
+      ],
+      "namevalues": [
+        "NormalizedCenterFrequencies",
+        "NormalizedStandardDeviations",
+        "PowerGains"
+      ],
+      "corpus_calls": 0
+    },
+    "downloadImage": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > USRP Embedded Series Radio > Installation and Setup",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dpcmdeco": {
+      "in_numkit": true,
+      "section": "PHY Components > Source Coding",
+      "arity": [
+        3,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dpcmenco": {
+      "in_numkit": true,
+      "section": "PHY Components > Source Coding",
+      "arity": [
+        4,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dpcmopt": {
+      "in_numkit": true,
+      "section": "PHY Components > Source Coding",
+      "arity": [
+        2,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dpskdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dpskmod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dvbs2ldpc": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "earthSurfacePermittivity": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "elevation": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "encode": {
+      "in_numkit": true,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        3,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "evdoForwardReferenceChannels": {
+      "in_numkit": false,
+      "section": "Standards-Compliant Systems > 3GPP/3GPP2",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "evdoForwardWaveformGenerator": {
+      "in_numkit": false,
+      "section": "Standards-Compliant Systems > 3GPP/3GPP2",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "evdoReverseReferenceChannels": {
+      "in_numkit": false,
+      "section": "Standards-Compliant Systems > 3GPP/3GPP2",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "evdoReverseWaveformGenerator": {
+      "in_numkit": false,
+      "section": "Standards-Compliant Systems > 3GPP/3GPP2",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "eyediagram": {
+      "in_numkit": false,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fft": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 233
+    },
+    "findPlutoRadio": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > ADALM-Pluto Radio > Installation and Setup",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "finddelay": {
+      "in_numkit": false,
+      "section": "PHY Components > Signal Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "findsdru": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > USRP Radio > Installation and Setup",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fmdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        4,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fmmod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        4,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fogpl": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "frequencyOffset": {
+      "in_numkit": false,
+      "section": "RF Component Modeling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "freqz": {
+      "in_numkit": false,
+      "section": "PHY Components > Filtering",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 59
+    },
+    "fskdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        4,
+        6
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fskmod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        4,
+        7
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fspl": {
+      "in_numkit": false,
+      "section": "RF Component Modeling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gaspl": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gather": {
+      "in_numkit": false,
+      "section": "Acceleration and Deployment > Acceleration",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gaussdesign": {
+      "in_numkit": true,
+      "section": "PHY Components > Filtering",
+      "arity": [
+        1,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gen2par": {
+      "in_numkit": true,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        1,
+        1
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "generate": {
+      "in_numkit": false,
+      "section": "System-Level Simulation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 10
+    },
+    "genqamdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        8
+      ],
+      "syntax_count": 3,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "approxllr",
+        "bit",
+        "double",
+        "int16",
+        "int32",
+        "int64",
+        "int8",
+        "integer",
+        "single",
+        "uint16",
+        "uint32",
+        "uint64",
+        "uint8"
+      ],
+      "namevalues": [
+        "NoiseVariance",
+        "OutputDataType",
+        "OutputType"
+      ],
+      "corpus_calls": 0
+    },
+    "genqammod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        4
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "bit",
+        "integer"
+      ],
+      "namevalues": [
+        "InputType"
+      ],
+      "corpus_calls": 0
+    },
+    "getDataVariable": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getRadioTime": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > USRP Radio > Radio Management",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getSDRuDriverVersion": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > USRP Radio > Hardware Discovery",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getTurboIOIndices": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gf": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "gfadd": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfconv": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfcosets": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfdeconv": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfdiv": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gffilter": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gflineq": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfminpol": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfmul": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfpretty": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfprimck": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfprimdf": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfprimfd": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfrank": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfrepcov": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfroots": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfsub": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gftable": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gftrunc": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gftuple": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gfweight": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "global2localcoord": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gpsLockedStatus": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > USRP Radio > Radio Management",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gpuArray": {
+      "in_numkit": false,
+      "section": "Acceleration and Deployment > Acceleration",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "grpdelay": {
+      "in_numkit": false,
+      "section": "PHY Components > Filtering",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 12
+    },
+    "gsmCheckTimeMask": {
+      "in_numkit": false,
+      "section": "Standards-Compliant Systems > 3GPP/3GPP2",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gsmFrame": {
+      "in_numkit": false,
+      "section": "Standards-Compliant Systems > 3GPP/3GPP2",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gsmInfo": {
+      "in_numkit": false,
+      "section": "Standards-Compliant Systems > 3GPP/3GPP2",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hammgen": {
+      "in_numkit": true,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        1,
+        2
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hank2sys": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hasdata": {
+      "in_numkit": false,
+      "section": "Test and Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "heldeintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "helintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "helscandeintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "helscanintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hex2poly": {
+      "in_numkit": false,
+      "section": "PHY Components > Signal Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hide": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "huffmandeco": {
+      "in_numkit": true,
+      "section": "PHY Components > Source Coding",
+      "arity": [
+        2,
+        2
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "huffmandict": {
+      "in_numkit": true,
+      "section": "PHY Components > Source Coding",
+      "arity": [
+        2,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "huffmanenco": {
+      "in_numkit": true,
+      "section": "PHY Components > Source Coding",
+      "arity": [
+        2,
+        2
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ifft": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 86
+    },
+    "impz": {
+      "in_numkit": false,
+      "section": "PHY Components > Filtering",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 15
+    },
+    "info": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 90
+    },
+    "int2bit": {
+      "in_numkit": true,
+      "section": "PHY Components > Signal Operations",
+      "arity": [
+        2,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "intdump": {
+      "in_numkit": true,
+      "section": "PHY Components > Filtering",
+      "arity": [
+        2,
+        2
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "interp": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "intrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "iqcoef2imbal": {
+      "in_numkit": false,
+      "section": "PHY Components > Synchronization and Receiver Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "iqimbal": {
+      "in_numkit": false,
+      "section": "RF Component Modeling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "iqimbal2coef": {
+      "in_numkit": false,
+      "section": "PHY Components > Synchronization and Receiver Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isVisible": {
+      "in_numkit": false,
+      "section": "Test and Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "iscatastrophic": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isprimitive": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "istrellis": {
+      "in_numkit": true,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        1,
+        1
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ldpcDecode": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "early",
+        "hard",
+        "info",
+        "max",
+        "soft",
+        "whole"
+      ],
+      "namevalues": [
+        "DecisionType",
+        "MinSumOffset",
+        "MinSumScalingFactor",
+        "Multithreaded",
+        "OutputFormat",
+        "Termination"
+      ],
+      "corpus_calls": 0
+    },
+    "ldpcDecoderConfig": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "bp",
+        "layered-bp",
+        "norm-min-sum",
+        "offset-min-sum"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ldpcEncode": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "parity",
+        "whole"
+      ],
+      "namevalues": [
+        "OutputFormat"
+      ],
+      "corpus_calls": 0
+    },
+    "ldpcEncoderConfig": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ldpcPCM": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ldpcQuasiCyclicMatrix": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "link": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "lloyds": {
+      "in_numkit": true,
+      "section": "PHY Components > Source Coding",
+      "arity": [
+        2,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "local2globalcoord": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "location": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "log": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 319
+    },
+    "los": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lrwpanWaveformGenerator": {
+      "in_numkit": false,
+      "section": "Standards-Compliant Systems > UWB",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "IdleTime",
+        "NumPackets"
+      ],
+      "corpus_calls": 0
+    },
+    "marcumq": {
+      "in_numkit": true,
+      "section": "Test and Measurement",
+      "arity": [
+        2,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mask2shift": {
+      "in_numkit": false,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "matdeintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "matintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "maxstep": {
+      "in_numkit": false,
+      "section": "PHY Components > Equalization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mil188qamdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 3,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "approxllr",
+        "bit",
+        "double",
+        "int16",
+        "int32",
+        "int8",
+        "integer",
+        "llr",
+        "logical",
+        "single",
+        "uint16",
+        "uint32",
+        "uint8"
+      ],
+      "namevalues": [
+        "NoiseVariance",
+        "OutputDataType",
+        "OutputType",
+        "PlotConstellation",
+        "UnitAveragePower"
+      ],
+      "corpus_calls": 0
+    },
+    "mil188qammod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        10
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "bit",
+        "double",
+        "integer",
+        "single"
+      ],
+      "namevalues": [
+        "InputType",
+        "OutputDataType",
+        "PlotConstellation",
+        "UnitAveragePower"
+      ],
+      "corpus_calls": 0
+    },
+    "minpol": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mldivide": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 5
+    },
+    "mlseeq": {
+      "in_numkit": false,
+      "section": "PHY Components > Equalization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mmseweights": {
+      "in_numkit": false,
+      "section": "PHY Components > Equalization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "modnorm": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        3,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mskdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mskmod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "muxdeintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "muxintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "noisebw": {
+      "in_numkit": true,
+      "section": "Test and Measurement",
+      "arity": [
+        4,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "oct2dec": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "oct2poly": {
+      "in_numkit": false,
+      "section": "PHY Components > Signal Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ofdmChannelResponse": {
+      "in_numkit": false,
+      "section": "PHY Components > Synchronization and Receiver Design",
+      "arity": [
+        4,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ofdmEqualize": {
+      "in_numkit": false,
+      "section": "PHY Components > Equalization",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "2-D",
+        "3-D",
+        "mmse",
+        "zf"
+      ],
+      "namevalues": [
+        "Algorithm",
+        "DataFormat"
+      ],
+      "corpus_calls": 0
+    },
+    "ofdmPrecode": {
+      "in_numkit": false,
+      "section": "PHY Components > MIMO",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ofdmdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        3,
+        8
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "OversamplingFactor"
+      ],
+      "corpus_calls": 0
+    },
+    "ofdmmod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        3,
+        8
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "OversamplingFactor"
+      ],
+      "corpus_calls": 0
+    },
+    "order": {
+      "in_numkit": false,
+      "section": "PHY Components > Filtering",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 25
+    },
+    "pamdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 12
+    },
+    "pammod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 11
+    },
+    "pathloss": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pattern": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "plot": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3611
+    },
+    "plotPhaseNoiseFilter": {
+      "in_numkit": false,
+      "section": "RF Component Modeling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pmdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        4,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pmmod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        4,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "poly2trellis": {
+      "in_numkit": true,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        2,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "preview": {
+      "in_numkit": false,
+      "section": "Test and Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "primpoly": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "probesdru": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > USRP Radio > Hardware Discovery",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "propagationModel": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pskdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 3,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "approxllr",
+        "bin",
+        "bit",
+        "double",
+        "gray",
+        "int16",
+        "int32",
+        "int8",
+        "integer",
+        "llr",
+        "logical",
+        "single",
+        "uint16",
+        "uint32",
+        "uint8"
+      ],
+      "namevalues": [
+        "NoiseVariance",
+        "OutputDataType",
+        "OutputType",
+        "PlotConstellation"
+      ],
+      "corpus_calls": 0
+    },
+    "pskmod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        10
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "bin",
+        "bit",
+        "double",
+        "gray",
+        "integer",
+        "single"
+      ],
+      "namevalues": [
+        "InputType",
+        "OutputDataType",
+        "PlotConstellation"
+      ],
+      "corpus_calls": 4
+    },
+    "qamdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 3,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "approxllr",
+        "bin",
+        "bit",
+        "double",
+        "gray",
+        "int16",
+        "int32",
+        "int8",
+        "integer",
+        "llr",
+        "logical",
+        "single",
+        "uint16",
+        "uint32",
+        "uint8"
+      ],
+      "namevalues": [
+        "NoiseVariance",
+        "OutputDataType",
+        "OutputType",
+        "PlotConstellation"
+      ],
+      "corpus_calls": 0
+    },
+    "qammod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        2,
+        11
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "bin",
+        "bit",
+        "double",
+        "gray",
+        "integer",
+        "single"
+      ],
+      "namevalues": [
+        "InputType",
+        "OutputDataType",
+        "PlotConstellation",
+        "UnitAveragePower"
+      ],
+      "corpus_calls": 5
+    },
+    "qfunc": {
+      "in_numkit": true,
+      "section": "Test and Measurement",
+      "arity": [
+        1,
+        1
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 23
+    },
+    "qfuncinv": {
+      "in_numkit": true,
+      "section": "Test and Measurement",
+      "arity": [
+        1,
+        1
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 7
+    },
+    "quantiz": {
+      "in_numkit": true,
+      "section": "PHY Components > Source Coding",
+      "arity": [
+        2,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rainpl": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "randdeintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "randerr": {
+      "in_numkit": true,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        1,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "randi": {
+      "in_numkit": false,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 83
+    },
+    "randintrlv": {
+      "in_numkit": false,
+      "section": "PHY Components > Interleaving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "randsrc": {
+      "in_numkit": true,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        0,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "range": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 23
+    },
+    "rangeangle": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "raypl": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "raytrace": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rcosdesign": {
+      "in_numkit": true,
+      "section": "PHY Components > Filtering",
+      "arity": [
+        3,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "read": {
+      "in_numkit": false,
+      "section": "Test and Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "readall": {
+      "in_numkit": false,
+      "section": "Test and Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 5
+    },
+    "rectpulse": {
+      "in_numkit": true,
+      "section": "PHY Components > Filtering",
+      "arity": [
+        2,
+        2
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "referenceLockedStatus": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > USRP Radio > Radio Management",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "removeCustomBasemap": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "removeCustomTerrain": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "reset": {
+      "in_numkit": false,
+      "section": "Test and Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rsdec": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rsenc": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rsgenpoly": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rsgenpolycoeffs": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "run": {
+      "in_numkit": false,
+      "section": "System-Level Simulation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 18
+    },
+    "scatterplot": {
+      "in_numkit": false,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3
+    },
+    "scheduleAction": {
+      "in_numkit": false,
+      "section": "System-Level Simulation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sdrdev": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > ADALM-Pluto Radio > Installation and Setup",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sdrinfo": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > RTL-SDR Radio > Installation and Setup",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sdrrx": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > ADALM-Pluto Radio > Radio Configuration",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sdrsetup": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > RTL-SDR Radio > Installation and Setup",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sdrtx": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > ADALM-Pluto Radio > Radio Configuration",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sdruload": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > USRP Radio > Installation and Setup",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "semianalytic": {
+      "in_numkit": false,
+      "section": "Test and Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "setsdruip": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > USRP Radio > Radio Management",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "shift2mask": {
+      "in_numkit": false,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "show": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 6
+    },
+    "showProfile": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "showResourceMapping": {
+      "in_numkit": false,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "showcommblockdatatypetable": {
+      "in_numkit": false,
+      "section": "Test and Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sigstrength": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sinr": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sph2cartvec": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "srmdelay": {
+      "in_numkit": false,
+      "section": "RF Component Modeling",
+      "arity": [
+        4,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "multitasking",
+        "singletasking"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ssbdemod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        3,
+        6
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ssbmod": {
+      "in_numkit": true,
+      "section": "PHY Components > Modulation",
+      "arity": [
+        3,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "stdchan": {
+      "in_numkit": false,
+      "section": "Propagation and Channel Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symerr": {
+      "in_numkit": true,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        2,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "syndtable": {
+      "in_numkit": true,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        1,
+        1
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tdmsinfo": {
+      "in_numkit": false,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tdmsread": {
+      "in_numkit": false,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tdmsreadprop": {
+      "in_numkit": false,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tdmswrite": {
+      "in_numkit": false,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tdmswriteprop": {
+      "in_numkit": false,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "testConnection": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > USRP Embedded Series Radio > Installation and Setup",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "timingEstimate": {
+      "in_numkit": false,
+      "section": "PHY Components > Synchronization and Receiver Design",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Threshold",
+        "WindowLength"
+      ],
+      "corpus_calls": 0
+    },
+    "tpcdec": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tpcenc": {
+      "in_numkit": false,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "transmitRepeat": {
+      "in_numkit": false,
+      "section": "Supported Hardware \u2013 Software-Defined Radio > ADALM-Pluto Radio > Radio I/O",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "vec2mat": {
+      "in_numkit": true,
+      "section": "PHY Components > Signal Operations",
+      "arity": [
+        2,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "vitdec": {
+      "in_numkit": true,
+      "section": "PHY Components > Error Detection and Correction",
+      "arity": [
+        5,
+        11
+      ],
+      "syntax_count": 15,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "cont",
+        "hard",
+        "soft",
+        "term",
+        "trunc",
+        "unquant"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wgn": {
+      "in_numkit": true,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        3,
+        7
+      ],
+      "syntax_count": 4,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "complex",
+        "dBW",
+        "dBm",
+        "linear",
+        "real"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "zadoffChuSeq": {
+      "in_numkit": false,
+      "section": "PHY Components > Sources and Sinks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    }
+  }
+}

@@ -1,0 +1,3945 @@
+{
+  "schema_version": 1,
+  "reference_engine": "MATLAB R2025b",
+  "domain": "stats",
+  "module": "m06_clustering_distances_doe",
+  "probes": {
+    "pdist|A|euclidean": {
+      "fn": "pdist",
+      "axis": "A",
+      "probe_id": "euclidean",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.019803902718557,
+            3.125699921617557,
+            10.965856099730654,
+            12.637246535539298,
+            2.1840329667841556,
+            10.113851887386922,
+            11.75159563633807,
+            9.296235797353681,
+            10.761505470890214,
+            1.8027756377319937
+          ]
+        }
+      }
+    },
+    "pdist|B|sqeuclid": {
+      "fn": "pdist",
+      "axis": "B",
+      "probe_id": "sqeuclid",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.04,
+            9.770000000000001,
+            120.25,
+            159.7,
+            4.7700000000000005,
+            102.28999999999999,
+            138.09999999999997,
+            86.42000000000002,
+            115.81,
+            3.249999999999997
+          ]
+        }
+      }
+    },
+    "pdist|B|cityblock": {
+      "fn": "pdist",
+      "axis": "B",
+      "probe_id": "cityblock",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.2,
+            3.5,
+            15.5,
+            17.799999999999997,
+            2.7,
+            14.3,
+            16.599999999999998,
+            12.8,
+            15.1,
+            2.299999999999999
+          ]
+        }
+      }
+    },
+    "pdist|B|chebychev": {
+      "fn": "pdist",
+      "axis": "B",
+      "probe_id": "chebychev",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.1,
+            8.0,
+            9.7,
+            2.1,
+            7.3,
+            8.7,
+            7.9,
+            8.5,
+            1.6999999999999993
+          ]
+        }
+      }
+    },
+    "pdist|B|minkowski3": {
+      "fn": "pdist",
+      "axis": "B",
+      "probe_id": "minkowski3",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.002659586992917,
+            3.1022183220334427,
+            9.774538235611525,
+            11.303176072268547,
+            2.1162012189486816,
+            9.012398549568712,
+            10.481576157088863,
+            8.484113347976447,
+            9.660686881674394,
+            1.724557052130486
+          ]
+        }
+      }
+    },
+    "pdist|B|cosine": {
+      "fn": "pdist",
+      "axis": "B",
+      "probe_id": "cosine",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.05257903354520621,
+            0.15049802456439765,
+            0.12163039491201055,
+            0.3639860091710456,
+            0.3207636293708549,
+            0.0016469182098466373
+          ]
+        }
+      }
+    },
+    "pdist|B|seuclidean": {
+      "fn": "pdist",
+      "axis": "B",
+      "probe_id": "seuclidean",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.237599290166993,
+            0.728347262540825,
+            2.547696863908861,
+            2.937110688068721,
+            0.5087242912159193,
+            2.348928243425741,
+            2.730532516552491,
+            2.156176053869059,
+            2.497651098373109,
+            0.4198214292450669
+          ]
+        }
+      }
+    },
+    "pdist|B|mahal_dist": {
+      "fn": "pdist",
+      "axis": "B",
+      "probe_id": "mahal_dist",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            21
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.9579051507278287,
+            1.0240311316868889,
+            2.3521955459646096,
+            2.0160359898030817,
+            3.004172321694257,
+            2.8023132330749405,
+            0.8363493618981673,
+            1.3983074696214377,
+            1.8938002441322876,
+            2.125448943392704,
+            2.5930587527972793,
+            1.7942244740504625,
+            1.0999473799443682,
+            2.1817860692469253,
+            1.853995650203212,
+            2.356988465066613,
+            0.9677801388489484,
+            2.7410463826385096,
+            2.278748050605816,
+            0.7879252121203897,
+            2.372839802447466
+          ]
+        }
+      }
+    },
+    "pdist|D|single_in": {
+      "fn": "pdist",
+      "axis": "D",
+      "probe_id": "single_in",
+      "nout": 1,
+      "tol": 1e-05,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0198038816452026,
+            3.125699758529663,
+            10.965856552124023,
+            12.637247085571289,
+            2.184032917022705,
+            10.113851547241211,
+            11.751595497131348,
+            9.296236038208008,
+            10.761505126953125,
+            1.8027756214141846
+          ]
+        }
+      }
+    },
+    "pdist|E|no_args": {
+      "fn": "pdist",
+      "axis": "E",
+      "probe_id": "no_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "pdist|E|bad_metric": {
+      "fn": "pdist",
+      "axis": "E",
+      "probe_id": "bad_metric",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "pdist2|A|euclidean": {
+      "fn": "pdist2",
+      "axis": "A",
+      "probe_id": "euclidean",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.965856099730654,
+            10.113851887386922,
+            9.296235797353681,
+            12.637246535539298,
+            11.75159563633807,
+            10.761505470890214
+          ]
+        }
+      }
+    },
+    "pdist2|B|cityblock": {
+      "fn": "pdist2",
+      "axis": "B",
+      "probe_id": "cityblock",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            15.5,
+            14.3,
+            12.8,
+            17.799999999999997,
+            16.599999999999998,
+            15.1
+          ]
+        }
+      }
+    },
+    "pdist2|B|minkowski3": {
+      "fn": "pdist2",
+      "axis": "B",
+      "probe_id": "minkowski3",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            9.774538235611525,
+            9.012398549568712,
+            8.484113347976447,
+            11.303176072268547,
+            10.481576157088863,
+            9.660686881674394
+          ]
+        }
+      }
+    },
+    "pdist2|C|smallest_2": {
+      "fn": "pdist2",
+      "axis": "C",
+      "probe_id": "smallest_2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.14142135623730953,
+            0.9055385138137417,
+            0.58309518948453,
+            1.2369316876852974
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            4.0,
+            5.0
+          ]
+        }
+      }
+    },
+    "pdist2|C|largest_2": {
+      "fn": "pdist2",
+      "axis": "C",
+      "probe_id": "largest_2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            17.6,
+            15.3,
+            16.3,
+            15.1
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0,
+            4.0,
+            1.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "pdist2|E|too_few_args": {
+      "fn": "pdist2",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "pdist2|E|col_mismatch": {
+      "fn": "pdist2",
+      "axis": "E",
+      "probe_id": "col_mismatch",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "squareform|A|vec_to_mat": {
+      "fn": "squareform",
+      "axis": "A",
+      "probe_id": "vec_to_mat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            1.019803902718557,
+            3.125699921617557,
+            10.965856099730654,
+            1.019803902718557,
+            0.0,
+            2.1840329667841556,
+            10.113851887386922,
+            3.125699921617557,
+            2.1840329667841556,
+            0.0,
+            9.296235797353681,
+            10.965856099730654,
+            10.113851887386922,
+            9.296235797353681,
+            0.0
+          ]
+        }
+      }
+    },
+    "squareform|A|mat_to_vec": {
+      "fn": "squareform",
+      "axis": "A",
+      "probe_id": "mat_to_vec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            5.0,
+            3.0
+          ]
+        }
+      }
+    },
+    "squareform|B|tomatrix": {
+      "fn": "squareform",
+      "axis": "B",
+      "probe_id": "tomatrix",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            1.5,
+            2.5,
+            1.5,
+            0.0,
+            3.5,
+            2.5,
+            3.5,
+            0.0
+          ]
+        }
+      }
+    },
+    "squareform|B|tovector": {
+      "fn": "squareform",
+      "axis": "B",
+      "probe_id": "tovector",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5,
+            2.5,
+            3.5
+          ]
+        }
+      }
+    },
+    "squareform|D|logical_in": {
+      "fn": "squareform",
+      "axis": "D",
+      "probe_id": "logical_in",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            3,
+            3
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true,
+            false,
+            true,
+            false,
+            true,
+            false,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "squareform|E|no_args": {
+      "fn": "squareform",
+      "axis": "E",
+      "probe_id": "no_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "squareform|E|nonzero_dg": {
+      "fn": "squareform",
+      "axis": "E",
+      "probe_id": "nonzero_dg",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "squareform|E|bad_vec_len": {
+      "fn": "squareform",
+      "axis": "E",
+      "probe_id": "bad_vec_len",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "mahal|A|basic_2d": {
+      "fn": "mahal",
+      "axis": "A",
+      "probe_id": "basic_2d",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.1078252494230152,
+            0.1719574027295689,
+            82.97930652225284
+          ]
+        }
+      }
+    },
+    "mahal|D|single_in": {
+      "fn": "mahal",
+      "axis": "D",
+      "probe_id": "single_in",
+      "nout": 1,
+      "tol": 0.0001,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "single",
+          "size": [
+            3,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.1078248023986816,
+            0.17195746302604675,
+            82.97929382324219
+          ]
+        }
+      }
+    },
+    "mahal|E|too_few_args": {
+      "fn": "mahal",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "mahal|E|col_mismatch": {
+      "fn": "mahal",
+      "axis": "E",
+      "probe_id": "col_mismatch",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "linkage|A|from_pdist": {
+      "fn": "linkage",
+      "axis": "A",
+      "probe_id": "from_pdist",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            4.0,
+            3.0,
+            7.0,
+            2.0,
+            5.0,
+            6.0,
+            8.0,
+            1.019803902718557,
+            1.8027756377319937,
+            2.1840329667841556,
+            9.296235797353681
+          ]
+        }
+      }
+    },
+    "linkage|A|raw_single": {
+      "fn": "linkage",
+      "axis": "A",
+      "probe_id": "raw_single",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            4.0,
+            3.0,
+            7.0,
+            2.0,
+            5.0,
+            6.0,
+            8.0,
+            1.019803902718557,
+            1.8027756377319937,
+            2.1840329667841556,
+            9.296235797353681
+          ]
+        }
+      }
+    },
+    "linkage|B|complete": {
+      "fn": "linkage",
+      "axis": "B",
+      "probe_id": "complete",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            4.0,
+            3.0,
+            7.0,
+            2.0,
+            5.0,
+            6.0,
+            8.0,
+            1.2,
+            2.299999999999999,
+            3.5,
+            17.799999999999997
+          ]
+        }
+      }
+    },
+    "linkage|B|average": {
+      "fn": "linkage",
+      "axis": "B",
+      "probe_id": "average",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            4.0,
+            3.0,
+            7.0,
+            2.0,
+            5.0,
+            6.0,
+            8.0,
+            1.019803902718557,
+            1.8027756377319937,
+            2.6548664442008563,
+            10.921048571206473
+          ]
+        }
+      }
+    },
+    "linkage|B|ward_eucl": {
+      "fn": "linkage",
+      "axis": "B",
+      "probe_id": "ward_eucl",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            4.0,
+            3.0,
+            7.0,
+            2.0,
+            5.0,
+            6.0,
+            8.0,
+            1.019803902718557,
+            1.8027756377319937,
+            3.0572318634128273,
+            16.820325006768844
+          ]
+        }
+      }
+    },
+    "linkage|E|no_args": {
+      "fn": "linkage",
+      "axis": "E",
+      "probe_id": "no_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "linkage|E|bad_method": {
+      "fn": "linkage",
+      "axis": "E",
+      "probe_id": "bad_method",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cluster|A|maxclust_2": {
+      "fn": "cluster",
+      "axis": "A",
+      "probe_id": "maxclust_2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            8,
+            8
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "cluster|B|cutoff_dist": {
+      "fn": "cluster",
+      "axis": "B",
+      "probe_id": "cutoff_dist",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            8,
+            8
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "cluster|B|multi_maxcl": {
+      "fn": "cluster",
+      "axis": "B",
+      "probe_id": "multi_maxcl",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            8.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "cluster|E|too_few_args": {
+      "fn": "cluster",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cluster|E|bad_crit": {
+      "fn": "cluster",
+      "axis": "E",
+      "probe_id": "bad_crit",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "clusterdata|A|maxclust_2": {
+      "fn": "clusterdata",
+      "axis": "A",
+      "probe_id": "maxclust_2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            8,
+            8
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "clusterdata|B|cutoff_dist": {
+      "fn": "clusterdata",
+      "axis": "B",
+      "probe_id": "cutoff_dist",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            8,
+            8
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "clusterdata|E|too_few_args": {
+      "fn": "clusterdata",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "clusterdata|E|bad_linkage": {
+      "fn": "clusterdata",
+      "axis": "E",
+      "probe_id": "bad_linkage",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cophenet|A|c_only": {
+      "fn": "cophenet",
+      "axis": "A",
+      "probe_id": "c_only",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.9812220049948684
+          ]
+        }
+      }
+    },
+    "cophenet|C|nout2_c_d": {
+      "fn": "cophenet",
+      "axis": "C",
+      "probe_id": "nout2_c_d",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.9809205954673098
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.019803902718557,
+            2.1840329667841556,
+            9.296235797353681,
+            9.296235797353681,
+            2.1840329667841556,
+            9.296235797353681,
+            9.296235797353681,
+            9.296235797353681,
+            9.296235797353681,
+            1.8027756377319937
+          ]
+        }
+      }
+    },
+    "cophenet|E|too_few_args": {
+      "fn": "cophenet",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cophenet|E|len_mismatch": {
+      "fn": "cophenet",
+      "axis": "E",
+      "probe_id": "len_mismatch",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "inconsistent|A|default_d2": {
+      "fn": "inconsistent",
+      "axis": "A",
+      "probe_id": "default_d2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.019803902718557,
+            1.8027756377319937,
+            1.8373351734597065,
+            5.126230217713108,
+            0.0,
+            0.0,
+            1.1561638107462446,
+            5.036512136201487,
+            1.0,
+            1.0,
+            2.0,
+            3.0,
+            0.0,
+            0.0,
+            0.7071067811865475,
+            1.1505617770363976
+          ]
+        }
+      }
+    },
+    "inconsistent|B|depth_3": {
+      "fn": "inconsistent",
+      "axis": "B",
+      "probe_id": "depth_3",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            7,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.2828427124746193,
+            0.31622776601683794,
+            0.5385164807134504,
+            0.4680199886084,
+            0.5170545535298314,
+            0.5719990803344358,
+            5.199779372673623,
+            0.0,
+            0.0,
+            0.0,
+            0.26188021535170036,
+            0.1910023115333948,
+            0.2583129461425434,
+            11.275936917641099,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            3.0,
+            3.0,
+            6.0,
+            0.0,
+            0.0,
+            0.0,
+            0.7071067811865477,
+            0.9390716734756086,
+            0.8050629538997829,
+            2.041034713332232
+          ]
+        }
+      }
+    },
+    "inconsistent|E|no_args": {
+      "fn": "inconsistent",
+      "axis": "E",
+      "probe_id": "no_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "inconsistent|E|bad_tree": {
+      "fn": "inconsistent",
+      "axis": "E",
+      "probe_id": "bad_tree",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "silhouette|A|euclid_nout1": {
+      "fn": "silhouette",
+      "axis": "A",
+      "probe_id": "euclid_nout1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            8,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.999058065315734,
+            0.9983820217064562,
+            0.9982617627306126,
+            0.9984268297043154,
+            0.99887027083992,
+            0.9975469029649933,
+            0.9980774654321135,
+            0.9980507592819419
+          ]
+        }
+      }
+    },
+    "silhouette|B|cityblock": {
+      "fn": "silhouette",
+      "axis": "B",
+      "probe_id": "cityblock",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            8,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.9717725197177252,
+            0.9646017699115045,
+            0.9606332905434318,
+            0.9658119658119658,
+            0.9681341719077569,
+            0.9549436795994992,
+            0.9592999592999591,
+            0.9606332905434318
+          ]
+        }
+      }
+    },
+    "silhouette|B|sqeuclidean": {
+      "fn": "silhouette",
+      "axis": "B",
+      "probe_id": "sqeuclidean",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            8,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.999058065315734,
+            0.9983820217064562,
+            0.9982617627306126,
+            0.9984268297043154,
+            0.99887027083992,
+            0.9975469029649933,
+            0.9980774654321135,
+            0.9980507592819419
+          ]
+        }
+      }
+    },
+    "silhouette|B|cosine": {
+      "fn": "silhouette",
+      "axis": "B",
+      "probe_id": "cosine",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            6,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.998767959124627,
+            0.9967009468224072,
+            0.9979719671104842,
+            0.9994023755996714,
+            0.9983707025779983,
+            0.9988236510577839
+          ]
+        }
+      }
+    },
+    "silhouette|E|too_few_args": {
+      "fn": "silhouette",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "silhouette|E|len_mismatch": {
+      "fn": "silhouette",
+      "axis": "E",
+      "probe_id": "len_mismatch",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "kmeans|A|start_explicit": {
+      "fn": "kmeans",
+      "axis": "A",
+      "probe_id": "start_explicit",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            8,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "kmeans|B|cityblock": {
+      "fn": "kmeans",
+      "axis": "B",
+      "probe_id": "cityblock",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            8,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.05,
+            10.0,
+            0.0,
+            9.95
+          ]
+        }
+      }
+    },
+    "kmeans|B|cosine": {
+      "fn": "kmeans",
+      "axis": "B",
+      "probe_id": "cosine",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            6,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.997878169214138,
+            0.04673153825046399,
+            0.05426711227989028,
+            0.9985692075893065
+          ]
+        }
+      }
+    },
+    "kmeans|C|nout4_full": {
+      "fn": "kmeans",
+      "axis": "C",
+      "probe_id": "nout4_full",
+      "nout": 4,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            8,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.025,
+            10.024999999999999,
+            0.05,
+            9.950000000000001
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.43750000000000006,
+            0.557500000000001
+          ]
+        },
+        "y4": {
+          "class": "double",
+          "size": [
+            8,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.03312500000000001,
+            0.12812500000000002,
+            0.13812500000000003,
+            0.138125,
+            197.578125,
+            199.638125,
+            209.68312500000002,
+            189.708125,
+            201.57312499999998,
+            195.57812499999997,
+            189.708125,
+            209.628125,
+            0.028125000000000268,
+            0.2281249999999993,
+            0.1631250000000009,
+            0.13812500000000055
+          ]
+        }
+      }
+    },
+    "kmeans|E|too_few_args": {
+      "fn": "kmeans",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "kmeans|E|k_gt_n": {
+      "fn": "kmeans",
+      "axis": "E",
+      "probe_id": "k_gt_n",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "kmedoids|A|pam_explicit": {
+      "fn": "kmedoids",
+      "axis": "A",
+      "probe_id": "pam_explicit",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            8,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "kmedoids|B|cityblock": {
+      "fn": "kmedoids",
+      "axis": "B",
+      "probe_id": "cityblock",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            8,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.2,
+            10.1,
+            0.1,
+            9.8
+          ]
+        }
+      }
+    },
+    "kmedoids|C|nout5_full": {
+      "fn": "kmedoids",
+      "axis": "C",
+      "probe_id": "nout5_full",
+      "nout": 5,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            8,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.2,
+            10.1,
+            0.1,
+            9.8
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5700000000000002,
+            0.6700000000000003
+          ]
+        },
+        "y4": {
+          "class": "double",
+          "size": [
+            8,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            0.2900000000000001,
+            0.18000000000000005,
+            0.1,
+            200.18,
+            202.05,
+            212.36,
+            192.25999999999996,
+            200.18,
+            194.05,
+            188.35999999999999,
+            208.16000000000003,
+            0.0,
+            0.4100000000000003,
+            0.17999999999999977,
+            0.08000000000000015
+          ]
+        },
+        "y5": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            5.0
+          ]
+        }
+      }
+    },
+    "kmedoids|E|too_few_args": {
+      "fn": "kmedoids",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "kmedoids|E|k_gt_n": {
+      "fn": "kmedoids",
+      "axis": "E",
+      "probe_id": "k_gt_n",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "dbscan|A|eps_minpts": {
+      "fn": "dbscan",
+      "axis": "A",
+      "probe_id": "eps_minpts",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            9,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            -1.0
+          ]
+        }
+      }
+    },
+    "dbscan|B|cityblock": {
+      "fn": "dbscan",
+      "axis": "B",
+      "probe_id": "cityblock",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            9,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            -1.0
+          ]
+        },
+        "y2": {
+          "class": "logical",
+          "size": [
+            9,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "dbscan|B|minkowski_3": {
+      "fn": "dbscan",
+      "axis": "B",
+      "probe_id": "minkowski_3",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            9,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            -1.0
+          ]
+        },
+        "y2": {
+          "class": "logical",
+          "size": [
+            9,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "dbscan|C|nout2_core": {
+      "fn": "dbscan",
+      "axis": "C",
+      "probe_id": "nout2_core",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            9,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            -1.0
+          ]
+        },
+        "y2": {
+          "class": "logical",
+          "size": [
+            9,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        }
+      }
+    },
+    "dbscan|E|too_few_args": {
+      "fn": "dbscan",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "dbscan|E|neg_eps": {
+      "fn": "dbscan",
+      "axis": "E",
+      "probe_id": "neg_eps",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "knnsearch|A|k1_default": {
+      "fn": "knnsearch",
+      "axis": "A",
+      "probe_id": "k1_default",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            4.0
+          ]
+        }
+      }
+    },
+    "knnsearch|B|k3_cityblk": {
+      "fn": "knnsearch",
+      "axis": "B",
+      "probe_id": "k3_cityblk",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            4.0,
+            2.0,
+            5.0,
+            3.0,
+            3.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            2,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.2,
+            0.29999999999999893,
+            1.0,
+            2.0,
+            3.5,
+            13.1
+          ]
+        }
+      }
+    },
+    "knnsearch|B|kdtree_m3": {
+      "fn": "knnsearch",
+      "axis": "B",
+      "probe_id": "kdtree_m3",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5,
+            0.5104468722001464
+          ]
+        }
+      }
+    },
+    "knnsearch|B|incl_ties": {
+      "fn": "knnsearch",
+      "axis": "B",
+      "probe_id": "incl_ties",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0
+          ]
+        },
+        "y2": {
+          "class": "cell",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y2{1}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "knnsearch|C|nout2_id_d": {
+      "fn": "knnsearch",
+      "axis": "C",
+      "probe_id": "nout2_id_d",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            4.0,
+            2.0,
+            5.0
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.14142135623730953,
+            0.22360679774997816,
+            0.9055385138137417,
+            1.5811388300841898
+          ]
+        }
+      }
+    },
+    "knnsearch|E|too_few_args": {
+      "fn": "knnsearch",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "knnsearch|E|col_mismatch": {
+      "fn": "knnsearch",
+      "axis": "E",
+      "probe_id": "col_mismatch",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "rangesearch|A|euclid_r2": {
+      "fn": "rangesearch",
+      "axis": "A",
+      "probe_id": "euclid_r2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            5.0
+          ]
+        }
+      }
+    },
+    "rangesearch|B|cityblock": {
+      "fn": "rangesearch",
+      "axis": "B",
+      "probe_id": "cityblock",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            5.0
+          ]
+        },
+        "y2": {
+          "class": "cell",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y2{1}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            1.2
+          ]
+        },
+        "y2{2}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.7999999999999998,
+            1.4999999999999991
+          ]
+        }
+      }
+    },
+    "rangesearch|B|exhaustive": {
+      "fn": "rangesearch",
+      "axis": "B",
+      "probe_id": "exhaustive",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0
+          ]
+        },
+        "y2": {
+          "class": "cell",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y2{1}": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            1.019803902718557,
+            3.125699921617557
+          ]
+        }
+      }
+    },
+    "rangesearch|C|nout2_id_d": {
+      "fn": "rangesearch",
+      "axis": "C",
+      "probe_id": "nout2_id_d",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        },
+        "y2": {
+          "class": "cell",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y2{1}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            1.019803902718557
+          ]
+        },
+        "y2{2}": {
+          "class": "double",
+          "size": [
+            1,
+            0
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": []
+        }
+      }
+    },
+    "rangesearch|E|too_few_args": {
+      "fn": "rangesearch",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "rangesearch|E|neg_radius": {
+      "fn": "rangesearch",
+      "axis": "E",
+      "probe_id": "neg_radius",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "combnk|A|num_4_2": {
+      "fn": "combnk",
+      "axis": "A",
+      "probe_id": "num_4_2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            6,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            2.0,
+            2.0,
+            1.0,
+            1.0,
+            1.0,
+            4.0,
+            4.0,
+            3.0,
+            4.0,
+            3.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "combnk|A|num_5_3": {
+      "fn": "combnk",
+      "axis": "A",
+      "probe_id": "num_5_3",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            10,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0,
+            20.0,
+            20.0,
+            20.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            40.0,
+            40.0,
+            30.0,
+            30.0,
+            40.0,
+            30.0,
+            30.0,
+            20.0,
+            20.0,
+            20.0,
+            50.0,
+            50.0,
+            50.0,
+            40.0,
+            50.0,
+            50.0,
+            40.0,
+            50.0,
+            40.0,
+            30.0
+          ]
+        }
+      }
+    },
+    "combnk|D|char_3_2": {
+      "fn": "combnk",
+      "axis": "D",
+      "probe_id": "char_3_2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "char",
+          "size": [
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "aabbcc"
+        }
+      }
+    },
+    "combnk|D|cell_3_2": {
+      "fn": "combnk",
+      "axis": "D",
+      "probe_id": "cell_3_2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            3,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "p"
+        },
+        "y1{2}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "p"
+        },
+        "y1{3}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "q"
+        },
+        "y1{4}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "q"
+        },
+        "y1{5}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "r"
+        },
+        "y1{6}": {
+          "class": "char",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "r"
+        }
+      }
+    },
+    "combnk|E|too_few_args": {
+      "fn": "combnk",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "combnk|E|mat_2d_err": {
+      "fn": "combnk",
+      "axis": "E",
+      "probe_id": "mat_2d_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "randsample|A|degen_1_1": {
+      "fn": "randsample",
+      "axis": "A",
+      "probe_id": "degen_1_1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        }
+      }
+    },
+    "randsample|A|perm_sorted": {
+      "fn": "randsample",
+      "axis": "A",
+      "probe_id": "perm_sorted",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            6,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0
+          ]
+        }
+      }
+    },
+    "randsample|B|degen_wt010": {
+      "fn": "randsample",
+      "axis": "B",
+      "probe_id": "degen_wt010",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            20.0,
+            20.0,
+            20.0,
+            20.0
+          ]
+        }
+      }
+    },
+    "randsample|B|stoch_wts": {
+      "fn": "randsample",
+      "axis": "B",
+      "probe_id": "stoch_wts",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "double"
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2500.0
+          ]
+        },
+        "y1{3}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "randsample|E|too_few_args": {
+      "fn": "randsample",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "randsample|E|k_gt_n_norep": {
+      "fn": "randsample",
+      "axis": "E",
+      "probe_id": "k_gt_n_norep",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "datasample|A|degen_const": {
+      "fn": "datasample",
+      "axis": "A",
+      "probe_id": "degen_const",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            7.0,
+            7.0,
+            7.0,
+            7.0
+          ]
+        }
+      }
+    },
+    "datasample|A|norep_rows": {
+      "fn": "datasample",
+      "axis": "A",
+      "probe_id": "norep_rows",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            5,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            1.0,
+            3.1,
+            8.0,
+            9.7,
+            0.0,
+            0.2,
+            -0.4,
+            7.5,
+            8.1
+          ]
+        }
+      }
+    },
+    "datasample|B|degen_wt001": {
+      "fn": "datasample",
+      "axis": "B",
+      "probe_id": "degen_wt001",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            30.0,
+            30.0,
+            30.0,
+            30.0
+          ]
+        }
+      }
+    },
+    "datasample|C|nout2_y_idx": {
+      "fn": "datasample",
+      "axis": "C",
+      "probe_id": "nout2_y_idx",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            12.0,
+            2.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            12.0
+          ]
+        },
+        "y1{3}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "datasample|E|too_few_args": {
+      "fn": "datasample",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "datasample|E|k_gt_n_norep": {
+      "fn": "datasample",
+      "axis": "E",
+      "probe_id": "k_gt_n_norep",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "lhsdesign|A|smooth_off_1d": {
+      "fn": "lhsdesign",
+      "axis": "A",
+      "probe_id": "smooth_off_1d",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            5,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ]
+        }
+      }
+    },
+    "lhsdesign|B|strata_inv": {
+      "fn": "lhsdesign",
+      "axis": "B",
+      "probe_id": "strata_inv",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "double"
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            8.0,
+            3.0
+          ]
+        },
+        "y1{3}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "lhsdesign|B|crit_corr": {
+      "fn": "lhsdesign",
+      "axis": "B",
+      "probe_id": "crit_corr",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "double"
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0,
+            2.0
+          ]
+        },
+        "y1{3}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "lhsdesign|B|smooth_off_3d": {
+      "fn": "lhsdesign",
+      "axis": "B",
+      "probe_id": "smooth_off_3d",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0,
+            3.0
+          ]
+        },
+        "y1{2}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "lhsdesign|E|too_few_args": {
+      "fn": "lhsdesign",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "lhsdesign|E|bad_crit": {
+      "fn": "lhsdesign",
+      "axis": "E",
+      "probe_id": "bad_crit",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "lhsnorm|A|degen_sig0": {
+      "fn": "lhsnorm",
+      "axis": "A",
+      "probe_id": "degen_sig0",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            "NaN",
+            "NaN",
+            "NaN",
+            "NaN",
+            "NaN",
+            "NaN",
+            "NaN",
+            "NaN"
+          ]
+        }
+      }
+    },
+    "lhsnorm|B|stoch_2d": {
+      "fn": "lhsnorm",
+      "axis": "B",
+      "probe_id": "stoch_2d",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "double"
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2000.0,
+            2.0
+          ]
+        },
+        "y1{3}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "lhsnorm|B|smooth_off": {
+      "fn": "lhsnorm",
+      "axis": "B",
+      "probe_id": "smooth_off",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "char",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "double"
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2000.0,
+            2.0
+          ]
+        },
+        "y1{3}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "lhsnorm|E|too_few_args": {
+      "fn": "lhsnorm",
+      "axis": "E",
+      "probe_id": "too_few_args",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "lhsnorm|E|not_sym_psd": {
+      "fn": "lhsnorm",
+      "axis": "E",
+      "probe_id": "not_sym_psd",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "haltonset|A|obj_2d": {
+      "fn": "haltonset",
+      "axis": "A",
+      "probe_id": "obj_2d",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "haltonset",
+          "size": [
+            9007199254740992,
+            2
+          ],
+          "sparse": false,
+          "kind": "object"
+        }
+      }
+    },
+    "haltonset|A|unbox_2d": {
+      "fn": "haltonset",
+      "axis": "A",
+      "probe_id": "unbox_2d",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0
+          ]
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            6,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            0.5,
+            0.25,
+            0.75,
+            0.125,
+            0.625,
+            0.0,
+            0.3333333333333333,
+            0.6666666666666666,
+            0.1111111111111111,
+            0.4444444444444444,
+            0.7777777777777777
+          ]
+        }
+      }
+    },
+    "haltonset|B|skip_leap": {
+      "fn": "haltonset",
+      "axis": "B",
+      "probe_id": "skip_leap",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        },
+        "y1{4}": {
+          "class": "double",
+          "size": [
+            5,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.625,
+            0.0625,
+            0.8125,
+            0.4375,
+            0.53125,
+            0.7777777777777777,
+            0.8888888888888888,
+            0.7037037037037037,
+            0.8148148148148147,
+            0.9259259259259258,
+            0.04,
+            0.64,
+            0.28,
+            0.88,
+            0.52
+          ]
+        }
+      }
+    },
+    "haltonset|B|rr2_scrambl": {
+      "fn": "haltonset",
+      "axis": "B",
+      "probe_id": "rr2_scrambl",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0,
+            2.0
+          ]
+        },
+        "y1{2}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            6,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            0.5,
+            0.25,
+            0.75,
+            0.125,
+            0.625,
+            0.0,
+            0.6666666666666666,
+            0.3333333333333333,
+            0.2222222222222222,
+            0.8888888888888888,
+            0.5555555555555556
+          ]
+        }
+      }
+    },
+    "haltonset|E|neg_dim": {
+      "fn": "haltonset",
+      "axis": "E",
+      "probe_id": "neg_dim",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "haltonset|E|zero_dim": {
+      "fn": "haltonset",
+      "axis": "E",
+      "probe_id": "zero_dim",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    }
+  }
+}

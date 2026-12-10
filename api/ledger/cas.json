@@ -1,0 +1,5796 @@
+{
+  "schema_version": 1,
+  "domain": "cas",
+  "reference": "MATLAB R2025b",
+  "summary": {
+    "total_cataloged": 401,
+    "in_scope": 374,
+    "out_of_scope": 27,
+    "registered_in_numkit": 84,
+    "in_scope_and_in_numkit": 57
+  },
+  "functions": {
+    "abs": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1770
+    },
+    "acos": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 12
+    },
+    "acosh": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "acot": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "acoth": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "acsc": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "acsch": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "adjoint": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "airy": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "all": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 113
+    },
+    "and": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "angle": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 221
+    },
+    "animationToFrame": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "AnimationRange",
+        "Backwards",
+        "FrameRate"
+      ],
+      "corpus_calls": 0
+    },
+    "any": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 153
+    },
+    "argnames": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "asec": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "asech": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "asin": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 27
+    },
+    "asinh": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "assume": {
+      "in_numkit": true,
+      "section": "Mathematics > Assumptions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 4
+    },
+    "assumeAlso": {
+      "in_numkit": false,
+      "section": "Mathematics > Assumptions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "assumptions": {
+      "in_numkit": true,
+      "section": "Mathematics > Assumptions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "atan": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 57
+    },
+    "atan2": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 62
+    },
+    "atanh": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "baseUnits": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bernoulli": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bernstein": {
+      "in_numkit": false,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bernsteinMatrix": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "besselh": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "besseli": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "besselj": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "besselk": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bessely": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "beta": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 60
+    },
+    "cat": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 25
+    },
+    "catalan": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ccode": {
+      "in_numkit": true,
+      "section": "Code Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cell2sym": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Conversion Between Symbolic and Numeric",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "d",
+        "e",
+        "f",
+        "r"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "changeIntegrationVariable": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "charpoly": {
+      "in_numkit": true,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "chebyshevT": {
+      "in_numkit": true,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "chebyshevU": {
+      "in_numkit": true,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "checkUnits": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "children": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 15
+    },
+    "chol": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        3
+      ],
+      "flags": [
+        "lower",
+        "nocheck",
+        "real",
+        "upper",
+        "vector"
+      ],
+      "namevalues": [],
+      "corpus_calls": 81
+    },
+    "coeffs": {
+      "in_numkit": true,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "collect": {
+      "in_numkit": true,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "colon": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "colspace": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "combine": {
+      "in_numkit": false,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "atan",
+        "exp",
+        "gamma",
+        "int",
+        "log",
+        "sincos",
+        "sinhcosh"
+      ],
+      "namevalues": [
+        "IgnoreAnalyticConstraints"
+      ],
+      "corpus_calls": 0
+    },
+    "compose": {
+      "in_numkit": false,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "cond": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 52
+    },
+    "conj": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 149
+    },
+    "cos": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 991
+    },
+    "cosh": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "coshint": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cosint": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cot": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3
+    },
+    "coth": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "csc": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "csch": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ctranspose": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cumprod": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cumsum": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 51
+    },
+    "curl": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "daeFunction": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Comments",
+        "File",
+        "Optimize",
+        "Sparse"
+      ],
+      "corpus_calls": 0
+    },
+    "dawson": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dec2bin": {
+      "in_numkit": false,
+      "section": "Mathematics > Numbers and Precision",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 35
+    },
+    "dec2hex": {
+      "in_numkit": false,
+      "section": "Mathematics > Numbers and Precision",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3
+    },
+    "decic": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        7,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 7
+    },
+    "derivedUnits": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "det": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 98
+    },
+    "diag": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 535
+    },
+    "diff": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 215
+    },
+    "digits": {
+      "in_numkit": true,
+      "section": "Mathematics > Numbers and Precision",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 6
+    },
+    "dilog": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dirac": {
+      "in_numkit": true,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "displayFormula": {
+      "in_numkit": false,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "divergence": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "divisors": {
+      "in_numkit": false,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "double": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Conversion Between Symbolic and Numeric",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 181
+    },
+    "dsolve": {
+      "in_numkit": true,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "IgnoreAnalyticConstraints",
+        "MaxDegree"
+      ],
+      "corpus_calls": 36
+    },
+    "ei": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "eig": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 70
+    },
+    "eliminate": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ellipj": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ellipke": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ellipticCE": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ellipticCK": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ellipticCPi": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ellipticE": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ellipticF": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ellipticK": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ellipticNome": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ellipticPi": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "eq": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 31
+    },
+    "equationsToMatrix": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "erf": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "erfc": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 9
+    },
+    "erfcinv": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "erfi": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "erfinv": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "euler": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "eulerPhi": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "eulergamma": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "expand": {
+      "in_numkit": true,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "ArithmeticOnly",
+        "IgnoreAnalyticConstraints"
+      ],
+      "corpus_calls": 0
+    },
+    "expint": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 4
+    },
+    "expm": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 18
+    },
+    "ezcontour": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "ezcontourf": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ezmesh": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3
+    },
+    "ezmeshc": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "ezplot": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 4
+    },
+    "ezplot3": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 6
+    },
+    "ezpolar": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ezsurf": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "ezsurfc": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "factor": {
+      "in_numkit": true,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "complex",
+        "full",
+        "rational",
+        "real"
+      ],
+      "namevalues": [
+        "FactorMode"
+      ],
+      "corpus_calls": 19
+    },
+    "factorIntegerPower": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "factorial": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 54
+    },
+    "fanimator": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "AnimationRange",
+        "FrameRate"
+      ],
+      "corpus_calls": 0
+    },
+    "fcontour": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fibonacci": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fimplicit": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fimplicit3": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "findDecoupledBlocks": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "findSymType": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "symfunDependingOn",
+        "symfunOf"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "findUnits": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "finverse": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fmesh": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "fold": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "formula": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fortran": {
+      "in_numkit": false,
+      "section": "Code Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fourier": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fplot": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 12
+    },
+    "fplot3": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3
+    },
+    "fpolarplot": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fresnelc": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fresnels": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fsurf": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "functionalDerivative": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "funm": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "funtool": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gamma": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 14
+    },
+    "gammaln": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gbasis": {
+      "in_numkit": false,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gcd": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 11
+    },
+    "ge": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gegenbauerC": {
+      "in_numkit": false,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gradient": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 11
+    },
+    "gt": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 6
+    },
+    "harmonic": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "has": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hasSymType": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "symfunDependingOn",
+        "symfunOf"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "heaviside": {
+      "in_numkit": true,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hermiteForm": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hermiteH": {
+      "in_numkit": true,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hessian": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "horner": {
+      "in_numkit": false,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "horzcat": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "htrans": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hurwitzZeta": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hypergeom": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ifourier": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "igamma": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ihtrans": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ilaplace": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 17
+    },
+    "imag": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 225
+    },
+    "in": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 33
+    },
+    "incidenceMatrix": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "int": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "integrateByParts": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "inv": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 134
+    },
+    "isAlways": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "error",
+        "false",
+        "falseWithWarning",
+        "true"
+      ],
+      "namevalues": [
+        "Unknown"
+      ],
+      "corpus_calls": 0
+    },
+    "isLowIndexDAE": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isPrimitiveRoot": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isSymType": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "symfunDependingOn",
+        "symfunOf"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isUnit": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isequal": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 279
+    },
+    "isequaln": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isfinite": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 25
+    },
+    "isinf": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 49
+    },
+    "isnan": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 105
+    },
+    "isolate": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "iztrans": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiAM": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiCD": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiCN": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiCS": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiDC": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiDN": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiDS": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiNC": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiND": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiNS": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiP": {
+      "in_numkit": false,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiSC": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiSD": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiSN": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiSymbol": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobiZeta": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jacobian": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "jordan": {
+      "in_numkit": true,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "kroneckerDelta": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "kummerU": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "laguerreL": {
+      "in_numkit": true,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lambertw": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "laplace": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 24
+    },
+    "laplacian": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "latex": {
+      "in_numkit": true,
+      "section": "Code Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lcm": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "ldivide": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "le": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 15
+    },
+    "legendreP": {
+      "in_numkit": true,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lhs": {
+      "in_numkit": true,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "limit": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "linsolve": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 9
+    },
+    "log": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 319
+    },
+    "log10": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 466
+    },
+    "log2": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 429
+    },
+    "logical": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 10
+    },
+    "logint": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "logm": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lt": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 8
+    },
+    "lu": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 18
+    },
+    "mapSymType": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "symfunDependingOn",
+        "symfunOf"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "massMatrixForm": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mathml": {
+      "in_numkit": false,
+      "section": "Code Generation",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "DisplayInline",
+        "Tooltips"
+      ],
+      "corpus_calls": 0
+    },
+    "matlabFunction": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Conversion Between Symbolic and Numeric",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Comments",
+        "File",
+        "Optimize",
+        "Outputs",
+        "Sparse",
+        "Vars"
+      ],
+      "corpus_calls": 6
+    },
+    "matlabFunctionBlock": {
+      "in_numkit": false,
+      "section": "Code Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "max": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1231
+    },
+    "meijerG": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "min": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 740
+    },
+    "minpoly": {
+      "in_numkit": false,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "minus": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3
+    },
+    "mixedUnits": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mldivide": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 5
+    },
+    "mod": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 149
+    },
+    "mpower": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "mrdivide": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "mtimes": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "nchoosek": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "ne": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 8
+    },
+    "newUnit": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "newUnitSystem": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "nextprime": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "norm": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 529
+    },
+    "not": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "nthprime": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "nthroot": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "null": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "numden": {
+      "in_numkit": true,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "odeFunction": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Comments",
+        "File",
+        "Optimize",
+        "Sparse"
+      ],
+      "corpus_calls": 0
+    },
+    "odeToVectorField": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "or": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "orth": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pade": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "partfrac": {
+      "in_numkit": true,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "complex",
+        "full",
+        "rational",
+        "real"
+      ],
+      "namevalues": [
+        "FactorMode"
+      ],
+      "corpus_calls": 0
+    },
+    "pdeCoefficients": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pdeCoefficientsToDouble": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "piecewise": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pinv": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 42
+    },
+    "playAnimation": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "AnimationRange",
+        "Backwards",
+        "FrameRate",
+        "SpeedFactor"
+      ],
+      "corpus_calls": 0
+    },
+    "plus": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 4
+    },
+    "pochhammer": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "poles": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "poly2sym": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Conversion Between Symbolic and Numeric",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "polylog": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "polynomialDegree": {
+      "in_numkit": false,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "polynomialReduce": {
+      "in_numkit": false,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "potential": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "power": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 49
+    },
+    "powermod": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pretty": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 31
+    },
+    "prevprime": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "psi": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 181
+    },
+    "qr": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 21
+    },
+    "quorem": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rank": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 14
+    },
+    "rat": {
+      "in_numkit": false,
+      "section": "Mathematics > Number Theory",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 6
+    },
+    "rdivide": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "real": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 570
+    },
+    "rectangularPulse": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "reduceDAEIndex": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "reduceDAEToODE": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "reduceDifferentialOrder": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "reduceRedundancies": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "release": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rem": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 76
+    },
+    "removeUnit": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "removeUnitSystem": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "reshape": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 413
+    },
+    "resultant": {
+      "in_numkit": false,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rewindAnimation": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rewrite": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rhs": {
+      "in_numkit": true,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 212
+    },
+    "root": {
+      "in_numkit": false,
+      "section": "Mathematics > Polynomials",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rref": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 4
+    },
+    "rsums": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sec": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 5
+    },
+    "sech": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 25
+    },
+    "separateUnits": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "series": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 10
+    },
+    "sign": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 79
+    },
+    "signIm": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "simplify": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "Inf",
+        "default",
+        "preferReal"
+      ],
+      "namevalues": [
+        "All",
+        "Criterion",
+        "IgnoreAnalyticConstraints",
+        "Seconds",
+        "Steps"
+      ],
+      "corpus_calls": 67
+    },
+    "simplifyFraction": {
+      "in_numkit": false,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Expand"
+      ],
+      "corpus_calls": 0
+    },
+    "simscapeEquation": {
+      "in_numkit": false,
+      "section": "Code Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sin": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1331
+    },
+    "sinc": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 47
+    },
+    "sinh": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 6
+    },
+    "sinhint": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sinint": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "smithForm": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "solve": {
+      "in_numkit": true,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "IgnoreAnalyticConstraints",
+        "IgnoreProperties",
+        "MaxDegree",
+        "PrincipalValue",
+        "Real",
+        "ReturnConditions"
+      ],
+      "corpus_calls": 24
+    },
+    "sort": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 344
+    },
+    "sqrtm": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 13
+    },
+    "ssinint": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "str2sym": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "str2symunit": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "subexpr": {
+      "in_numkit": false,
+      "section": "Mathematics > Formula Manipulation and Simplification",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "subs": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Conversion Between Symbolic and Numeric",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 106
+    },
+    "svd": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 118
+    },
+    "sym": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 4,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "clear",
+        "d",
+        "e",
+        "f",
+        "integer",
+        "positive",
+        "r",
+        "rational",
+        "real"
+      ],
+      "namevalues": [],
+      "corpus_calls": 20
+    },
+    "sym2cell": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Conversion Between Symbolic and Numeric",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sym2poly": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Conversion Between Symbolic and Numeric",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symFunType": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symReadSSCParameters": {
+      "in_numkit": false,
+      "section": "Code Generation",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symReadSSCVariables": {
+      "in_numkit": false,
+      "section": "Code Generation",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "ReturnFunctions"
+      ],
+      "corpus_calls": 0
+    },
+    "symType": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symWriteSSC": {
+      "in_numkit": false,
+      "section": "Code Generation",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "H1Header",
+        "HelpText"
+      ],
+      "corpus_calls": 0
+    },
+    "symfalse": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symfun": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symfunmatrix": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symfunmatrix2symfun": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symmatrix": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symmatrix2sym": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sympref": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 9,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "ascend",
+        "default",
+        "descend"
+      ],
+      "namevalues": [
+        "AbbreviateOutput",
+        "FloatingPointOutput",
+        "FourierParameters",
+        "HeavisideAtOrigin",
+        "MatrixWithSquareBrackets",
+        "PolynomialDisplayStyle",
+        "TypeSetOutput"
+      ],
+      "corpus_calls": 0
+    },
+    "symprod": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "syms": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 6,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "integer",
+        "keepargs",
+        "matrix",
+        "positive",
+        "rational",
+        "real"
+      ],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "symsum": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symtrue": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symunit": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symunit2str": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symvar": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Symbolic Variables, Expressions, Functions, and Settings",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tan": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 56
+    },
+    "tanh": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 23
+    },
+    "taylor": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "taylortool": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "texlabel": {
+      "in_numkit": false,
+      "section": "Code Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "times": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "toeplitz": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 4
+    },
+    "transpose": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 108
+    },
+    "triangularPulse": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tril": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "triu": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "unitConversionFactor": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Force"
+      ],
+      "corpus_calls": 0
+    },
+    "unitConvert": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "unitInfo": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "unitSystems": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Units of Measurement",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "vectorPotential": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "vertcat": {
+      "in_numkit": false,
+      "section": "Mathematics > Linear Algebra",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "vpa": {
+      "in_numkit": true,
+      "section": "Symbolic Computations in MATLAB > Conversion Between Symbolic and Numeric",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "vpaintegral": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "vpasolve": {
+      "in_numkit": false,
+      "section": "Mathematics > Equation Solving",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "vpasum": {
+      "in_numkit": false,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "whittakerM": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "whittakerW": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wrightOmega": {
+      "in_numkit": false,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "writeAnimation": {
+      "in_numkit": false,
+      "section": "Graphics",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "AnimationRange",
+        "Backwards",
+        "FrameRate"
+      ],
+      "corpus_calls": 0
+    },
+    "xor": {
+      "in_numkit": false,
+      "section": "Symbolic Computations in MATLAB > Operators and Elementary Operations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 129
+    },
+    "zeta": {
+      "in_numkit": true,
+      "section": "Mathematics > Mathematical Functions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 46
+    },
+    "ztrans": {
+      "in_numkit": true,
+      "section": "Mathematics > Calculus",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    }
+  }
+}

@@ -1,0 +1,7631 @@
+{
+  "schema_version": 1,
+  "reference_engine": "MATLAB R2025b",
+  "domain": "wavelet",
+  "module": "m01_filters_1d_dwt_packets",
+  "probes": {
+    "wfilters|A|haar_nout4": {
+      "fn": "wfilters",
+      "axis": "A",
+      "probe_id": "haar_nout4",
+      "nout": 4,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.7071067811865476,
+            0.7071067811865476
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.7071067811865476,
+            0.7071067811865476
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.7071067811865476,
+            0.7071067811865476
+          ]
+        },
+        "y4": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.7071067811865476,
+            -0.7071067811865476
+          ]
+        }
+      }
+    },
+    "wfilters|A|db4_nout4": {
+      "fn": "wfilters",
+      "axis": "A",
+      "probe_id": "db4_nout4",
+      "nout": 4,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.010597401784997278,
+            0.032883011666982945,
+            0.030841381835986965,
+            -0.18703481171888114,
+            -0.02798376941698385,
+            0.6308807679295904,
+            0.7148465705525415,
+            0.23037781330885523
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.23037781330885523,
+            0.7148465705525415,
+            -0.6308807679295904,
+            -0.02798376941698385,
+            0.18703481171888114,
+            0.030841381835986965,
+            -0.032883011666982945,
+            -0.010597401784997278
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.23037781330885523,
+            0.7148465705525415,
+            0.6308807679295904,
+            -0.02798376941698385,
+            -0.18703481171888114,
+            0.030841381835986965,
+            0.032883011666982945,
+            -0.010597401784997278
+          ]
+        },
+        "y4": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.010597401784997278,
+            -0.032883011666982945,
+            0.030841381835986965,
+            0.18703481171888114,
+            -0.02798376941698385,
+            -0.6308807679295904,
+            0.7148465705525415,
+            -0.23037781330885523
+          ]
+        }
+      }
+    },
+    "wfilters|A|bior22_nout4": {
+      "fn": "wfilters",
+      "axis": "A",
+      "probe_id": "bior22_nout4",
+      "nout": 4,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            -0.1767766952966369,
+            0.3535533905932738,
+            1.0606601717798214,
+            0.3535533905932738,
+            -0.1767766952966369
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            "-0.0",
+            0.3535533905932738,
+            -0.7071067811865476,
+            0.3535533905932738,
+            "-0.0",
+            0.0
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            0.3535533905932738,
+            0.7071067811865476,
+            0.3535533905932738,
+            0.0,
+            0.0
+          ]
+        },
+        "y4": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            0.1767766952966369,
+            0.3535533905932738,
+            -1.0606601717798214,
+            0.3535533905932738,
+            0.1767766952966369
+          ]
+        }
+      }
+    },
+    "wfilters|B|type_d_dec": {
+      "fn": "wfilters",
+      "axis": "B",
+      "probe_id": "type_d_dec",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.12940952255092145,
+            0.22414386804185735,
+            0.836516303737469,
+            0.48296291314469025
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.48296291314469025,
+            0.836516303737469,
+            -0.22414386804185735,
+            -0.12940952255092145
+          ]
+        }
+      }
+    },
+    "wfilters|B|type_r_rec": {
+      "fn": "wfilters",
+      "axis": "B",
+      "probe_id": "type_r_rec",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.48296291314469025,
+            0.836516303737469,
+            0.22414386804185735,
+            -0.12940952255092145
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.12940952255092145,
+            -0.22414386804185735,
+            0.836516303737469,
+            -0.48296291314469025
+          ]
+        }
+      }
+    },
+    "wfilters|B|type_l_low": {
+      "fn": "wfilters",
+      "axis": "B",
+      "probe_id": "type_l_low",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.035226291882100656,
+            -0.08544127388224149,
+            -0.13501102001039084,
+            0.4598775021193313,
+            0.8068915093133388,
+            0.3326705529509569
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.3326705529509569,
+            0.8068915093133388,
+            0.4598775021193313,
+            -0.13501102001039084,
+            -0.08544127388224149,
+            0.035226291882100656
+          ]
+        }
+      }
+    },
+    "wfilters|B|type_h_high": {
+      "fn": "wfilters",
+      "axis": "B",
+      "probe_id": "type_h_high",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.3326705529509569,
+            0.8068915093133388,
+            -0.4598775021193313,
+            -0.13501102001039084,
+            0.08544127388224149,
+            0.035226291882100656
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.035226291882100656,
+            0.08544127388224149,
+            -0.13501102001039084,
+            -0.4598775021193313,
+            0.8068915093133388,
+            -0.3326705529509569
+          ]
+        }
+      }
+    },
+    "wfilters|D|string_scal": {
+      "fn": "wfilters",
+      "axis": "D",
+      "probe_id": "string_scal",
+      "nout": 4,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.01565572813546454,
+            -0.0727326195128539,
+            0.38486484686420286,
+            0.8525720202122554,
+            0.3378976624578092,
+            -0.0727326195128539
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0727326195128539,
+            0.3378976624578092,
+            -0.8525720202122554,
+            0.38486484686420286,
+            0.0727326195128539,
+            -0.01565572813546454
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.0727326195128539,
+            0.3378976624578092,
+            0.8525720202122554,
+            0.38486484686420286,
+            -0.0727326195128539,
+            -0.01565572813546454
+          ]
+        },
+        "y4": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.01565572813546454,
+            0.0727326195128539,
+            0.38486484686420286,
+            -0.8525720202122554,
+            0.3378976624578092,
+            0.0727326195128539
+          ]
+        }
+      }
+    },
+    "wfilters|E|bad_wname": {
+      "fn": "wfilters",
+      "axis": "E",
+      "probe_id": "bad_wname",
+      "nout": 4,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wfilters|E|bad_type": {
+      "fn": "wfilters",
+      "axis": "E",
+      "probe_id": "bad_type",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "dbwavf|A|db1": {
+      "fn": "dbwavf",
+      "axis": "A",
+      "probe_id": "db1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "dbwavf|A|db4": {
+      "fn": "dbwavf",
+      "axis": "A",
+      "probe_id": "db4",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.16290171402562,
+            0.50547285754565,
+            0.44610006912319,
+            -0.01978751311791,
+            -0.13225358368437,
+            0.02180815023739,
+            0.02325180053556,
+            -0.00749349466513
+          ]
+        }
+      }
+    },
+    "dbwavf|D|str_db3": {
+      "fn": "dbwavf",
+      "axis": "D",
+      "probe_id": "str_db3",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.2352336038927,
+            0.57055845791731,
+            0.32518250026371,
+            -0.09546720778426,
+            -0.06041610415535,
+            0.02490874986589
+          ]
+        }
+      }
+    },
+    "dbwavf|E|bad_name": {
+      "fn": "dbwavf",
+      "axis": "E",
+      "probe_id": "bad_name",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "dbwavf|E|too_many_out": {
+      "fn": "dbwavf",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "coifwavf|A|coif1": {
+      "fn": "coifwavf",
+      "axis": "A",
+      "probe_id": "coif1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.051429728471,
+            0.238929728471,
+            0.602859456942,
+            0.272140543058,
+            -0.051429728471,
+            -0.011070271529
+          ]
+        }
+      }
+    },
+    "coifwavf|A|coif3": {
+      "fn": "coifwavf",
+      "axis": "A",
+      "probe_id": "coif3",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            18
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.002682418671,
+            0.005503126709,
+            0.016583560479,
+            -0.046507764479,
+            -0.04322076356,
+            0.286503335274,
+            0.56128525687,
+            0.302983571773,
+            -0.050770140755,
+            -0.058196250762,
+            0.024434094321,
+            0.011229240962,
+            -0.006369601011,
+            -0.001820458916,
+            0.000790205101,
+            0.000329665174,
+            -5.0192775e-05,
+            -2.4465734e-05
+          ]
+        }
+      }
+    },
+    "coifwavf|D|str_coif2": {
+      "fn": "coifwavf",
+      "axis": "D",
+      "probe_id": "str_coif2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            12
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.011587596739,
+            -0.02932013798,
+            -0.04763959031,
+            0.273021046535,
+            0.574682393857,
+            0.294867193696,
+            -0.054085607092,
+            -0.042026480461,
+            0.016744410163,
+            0.003967883613,
+            -0.001289203356,
+            -0.000509505399
+          ]
+        }
+      }
+    },
+    "coifwavf|E|coif9_err": {
+      "fn": "coifwavf",
+      "axis": "E",
+      "probe_id": "coif9_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "coifwavf|E|too_many_out": {
+      "fn": "coifwavf",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "symwavf|A|sym2": {
+      "fn": "symwavf",
+      "axis": "A",
+      "probe_id": "sym2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.34150635094622,
+            0.59150635094587,
+            0.15849364905378,
+            -0.09150635094587
+          ]
+        }
+      }
+    },
+    "symwavf|A|sym4": {
+      "fn": "symwavf",
+      "axis": "A",
+      "probe_id": "sym4",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.022785172948,
+            -0.00891235072085,
+            -0.0701588120895,
+            0.210617267102,
+            0.568329121705,
+            0.351869534328,
+            -0.02095548256255,
+            -0.053574450709
+          ]
+        }
+      }
+    },
+    "symwavf|D|str_sym6": {
+      "fn": "symwavf",
+      "axis": "D",
+      "probe_id": "str_sym6",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            12
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.00551593375469,
+            0.00124996104639,
+            0.03162528132994,
+            -0.01489187564922,
+            -0.0513624849309,
+            0.23895218566605,
+            0.55694639196396,
+            0.34722898647835,
+            -0.03416156079324,
+            -0.08343160770584,
+            0.00246830618592,
+            0.01089235016328
+          ]
+        }
+      }
+    },
+    "symwavf|E|arg0_err": {
+      "fn": "symwavf",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "symwavf|E|too_many_out": {
+      "fn": "symwavf",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "orthfilt|A|from_db2_nout4": {
+      "fn": "orthfilt",
+      "axis": "A",
+      "probe_id": "from_db2_nout4",
+      "nout": 4,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.12940952255092145,
+            0.22414386804185735,
+            0.836516303737469,
+            0.48296291314469025
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.48296291314469025,
+            0.836516303737469,
+            -0.22414386804185735,
+            -0.12940952255092145
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.48296291314469025,
+            0.836516303737469,
+            0.22414386804185735,
+            -0.12940952255092145
+          ]
+        },
+        "y4": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.12940952255092145,
+            -0.22414386804185735,
+            0.836516303737469,
+            -0.48296291314469025
+          ]
+        }
+      }
+    },
+    "orthfilt|A|from_sym4_nout4": {
+      "fn": "orthfilt",
+      "axis": "A",
+      "probe_id": "from_sym4_nout4",
+      "nout": 4,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.07576571478927333,
+            -0.02963552764599851,
+            0.49761866763201545,
+            0.8037387518059161,
+            0.29785779560527736,
+            -0.09921954357684722,
+            -0.012603967262037833,
+            0.0322231006040427
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.0322231006040427,
+            -0.012603967262037833,
+            0.09921954357684722,
+            0.29785779560527736,
+            -0.8037387518059161,
+            0.49761866763201545,
+            0.02963552764599851,
+            -0.07576571478927333
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0322231006040427,
+            -0.012603967262037833,
+            -0.09921954357684722,
+            0.29785779560527736,
+            0.8037387518059161,
+            0.49761866763201545,
+            -0.02963552764599851,
+            -0.07576571478927333
+          ]
+        },
+        "y4": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.07576571478927333,
+            0.02963552764599851,
+            0.49761866763201545,
+            -0.8037387518059161,
+            0.29785779560527736,
+            0.09921954357684722,
+            -0.012603967262037833,
+            -0.0322231006040427
+          ]
+        }
+      }
+    },
+    "orthfilt|C|nout1_lod": {
+      "fn": "orthfilt",
+      "axis": "C",
+      "probe_id": "nout1_lod",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.035226291882100656,
+            -0.08544127388224149,
+            -0.13501102001039084,
+            0.4598775021193313,
+            0.8068915093133388,
+            0.3326705529509569
+          ]
+        }
+      }
+    },
+    "orthfilt|D|col_vec_input": {
+      "fn": "orthfilt",
+      "axis": "D",
+      "probe_id": "col_vec_input",
+      "nout": 4,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.12940952255092145,
+            0.22414386804185735,
+            0.836516303737469,
+            0.48296291314469025
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.48296291314469025,
+            0.836516303737469,
+            -0.22414386804185735,
+            -0.12940952255092145
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.48296291314469025,
+            0.836516303737469,
+            0.22414386804185735,
+            -0.12940952255092145
+          ]
+        },
+        "y4": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.12940952255092145,
+            -0.22414386804185735,
+            0.836516303737469,
+            -0.48296291314469025
+          ]
+        }
+      }
+    },
+    "orthfilt|E|arg0_err": {
+      "fn": "orthfilt",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 4,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "orthfilt|E|too_many_out": {
+      "fn": "orthfilt",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 5,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "qmf|A|default_p0": {
+      "fn": "qmf",
+      "axis": "A",
+      "probe_id": "default_p0",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            -3.0,
+            2.0,
+            -1.0
+          ]
+        }
+      }
+    },
+    "qmf|B|parity_p0": {
+      "fn": "qmf",
+      "axis": "B",
+      "probe_id": "parity_p0",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.12940952255092145,
+            -0.22414386804185735,
+            0.836516303737469,
+            -0.48296291314469025
+          ]
+        }
+      }
+    },
+    "qmf|B|parity_p1": {
+      "fn": "qmf",
+      "axis": "B",
+      "probe_id": "parity_p1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.12940952255092145,
+            0.22414386804185735,
+            -0.836516303737469,
+            0.48296291314469025
+          ]
+        }
+      }
+    },
+    "qmf|D|col_vec": {
+      "fn": "qmf",
+      "axis": "D",
+      "probe_id": "col_vec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -4.0,
+            -3.0,
+            -2.0,
+            -1.0
+          ]
+        }
+      }
+    },
+    "qmf|E|arg0_err": {
+      "fn": "qmf",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "qmf|E|too_many_out": {
+      "fn": "qmf",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wrev|A|row_vec": {
+      "fn": "wrev",
+      "axis": "A",
+      "probe_id": "row_vec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            50.0,
+            40.0,
+            30.0,
+            20.0,
+            10.0
+          ]
+        }
+      }
+    },
+    "wrev|D|col_vec": {
+      "fn": "wrev",
+      "axis": "D",
+      "probe_id": "col_vec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            3.5,
+            -2.5,
+            1.5
+          ]
+        }
+      }
+    },
+    "wrev|D|cplx_vec": {
+      "fn": "wrev",
+      "axis": "D",
+      "probe_id": "cplx_vec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            5.0,
+            3.0,
+            1.0
+          ],
+          "imag": [
+            0.0,
+            -4.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "wrev|E|arg0_err": {
+      "fn": "wrev",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wrev|E|too_many_out": {
+      "fn": "wrev",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "centfrq|A|db4_default": {
+      "fn": "centfrq",
+      "axis": "A",
+      "probe_id": "db4_default",
+      "nout": 1,
+      "tol": 1e-06,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.7142857142857143
+          ]
+        }
+      }
+    },
+    "centfrq|A|morl_default": {
+      "fn": "centfrq",
+      "axis": "A",
+      "probe_id": "morl_default",
+      "nout": 1,
+      "tol": 1e-06,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.8125
+          ]
+        }
+      }
+    },
+    "centfrq|B|iter_arg_7": {
+      "fn": "centfrq",
+      "axis": "B",
+      "probe_id": "iter_arg_7",
+      "nout": 1,
+      "tol": 1e-06,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.7142857142857143
+          ]
+        }
+      }
+    },
+    "centfrq|C|nout2_xval": {
+      "fn": "centfrq",
+      "axis": "C",
+      "probe_id": "nout2_xval",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "centfrq|E|bad_wname": {
+      "fn": "centfrq",
+      "axis": "E",
+      "probe_id": "bad_wname",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "scal2frq|A|3arg_delta": {
+      "fn": "scal2frq",
+      "axis": "A",
+      "probe_id": "3arg_delta",
+      "nout": 1,
+      "tol": 1e-06,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            81.25,
+            40.625,
+            20.3125,
+            10.15625
+          ]
+        }
+      }
+    },
+    "scal2frq|A|2arg_def1": {
+      "fn": "scal2frq",
+      "axis": "A",
+      "probe_id": "2arg_def1",
+      "nout": 1,
+      "tol": 1e-06,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.7142857142857143,
+            0.35714285714285715,
+            0.17857142857142858
+          ]
+        }
+      }
+    },
+    "scal2frq|D|col_scales": {
+      "fn": "scal2frq",
+      "axis": "D",
+      "probe_id": "col_scales",
+      "nout": 1,
+      "tol": 1e-06,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5,
+            0.25,
+            0.125,
+            0.0625
+          ]
+        }
+      }
+    },
+    "scal2frq|E|zero_sc_err": {
+      "fn": "scal2frq",
+      "axis": "E",
+      "probe_id": "zero_sc_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "scal2frq|E|bad_wname": {
+      "fn": "scal2frq",
+      "axis": "E",
+      "probe_id": "bad_wname",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "mexihat|A|psi_nout1": {
+      "fn": "mexihat",
+      "axis": "A",
+      "probe_id": "psi_nout1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            33
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -7.757327341237223e-05,
+            -0.00030798790221235,
+            -0.0010977418894404355,
+            -0.003506269763946543,
+            -0.010013251577232497,
+            -0.025489708881622785,
+            -0.0575951962570381,
+            -0.11481566949453942,
+            -0.2000649212948913,
+            -0.30004212640765093,
+            -0.3762006427395803,
+            -0.36882781838811657,
+            -0.22336332345804988,
+            0.06767863040437688,
+            0.434753805505683,
+            0.7453291886811172,
+            0.8673250705840776,
+            0.7453291886811172,
+            0.434753805505683,
+            0.06767863040437688,
+            -0.22336332345804988,
+            -0.36882781838811657,
+            -0.3762006427395803,
+            -0.30004212640765093,
+            -0.2000649212948913,
+            -0.11481566949453942,
+            -0.0575951962570381,
+            -0.025489708881622785,
+            -0.010013251577232497,
+            -0.003506269763946543,
+            -0.0010977418894404355,
+            -0.00030798790221235,
+            -7.757327341237223e-05
+          ]
+        }
+      }
+    },
+    "mexihat|C|psi_x_nout2": {
+      "fn": "mexihat",
+      "axis": "C",
+      "probe_id": "psi_x_nout2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.004364327211357994,
+            -0.021344241245400155,
+            -0.07708088965319425,
+            -0.2000649212948913,
+            -0.3521390522571337,
+            -0.3519740302085945,
+            0.0,
+            0.5740587662433105,
+            0.8673250705840776,
+            0.5740587662433105,
+            0.0,
+            -0.3519740302085945,
+            -0.3521390522571337,
+            -0.2000649212948913,
+            -0.07708088965319425,
+            -0.021344241245400155,
+            -0.004364327211357994
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -4.0,
+            -3.5,
+            -3.0,
+            -2.5,
+            -2.0,
+            -1.5,
+            -1.0,
+            -0.5,
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0
+          ]
+        }
+      }
+    },
+    "mexihat|D|asymm_bounds": {
+      "fn": "mexihat",
+      "axis": "D",
+      "probe_id": "asymm_bounds",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            9
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.3521390522571337,
+            0.0,
+            0.8673250705840776,
+            0.0,
+            -0.3521390522571337,
+            -0.07708088965319425,
+            -0.004364327211357994,
+            -7.757327341237223e-05,
+            -4.623270139976933e-07
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            9
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -2.0,
+            -1.0,
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0
+          ]
+        }
+      }
+    },
+    "mexihat|E|arg2_err": {
+      "fn": "mexihat",
+      "axis": "E",
+      "probe_id": "arg2_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "morlet|A|psi_nout1": {
+      "fn": "morlet",
+      "axis": "A",
+      "probe_id": "psi_nout1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            33
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.00013689628085579574,
+            0.0008794499535096092,
+            0.0004800229704994463,
+            -0.0043570307747072354,
+            -0.00843937039409317,
+            0.008606320717196985,
+            0.043840196761819446,
+            0.020024304909171422,
+            -0.1135559830433394,
+            -0.1688697220333947,
+            0.1125360112086869,
+            0.45758128706640666,
+            0.172049812484538,
+            -0.6193906987025497,
+            -0.707006759245593,
+            0.3056209132070882,
+            1.0,
+            0.3056209132070882,
+            -0.707006759245593,
+            -0.6193906987025497,
+            0.172049812484538,
+            0.45758128706640666,
+            0.1125360112086869,
+            -0.1688697220333947,
+            -0.1135559830433394,
+            0.020024304909171422,
+            0.043840196761819446,
+            0.008606320717196985,
+            -0.00843937039409317,
+            -0.0043570307747072354,
+            0.0004800229704994463,
+            0.0008794499535096092,
+            0.00013689628085579574
+          ]
+        }
+      }
+    },
+    "morlet|C|psi_x_nout2": {
+      "fn": "morlet",
+      "axis": "C",
+      "probe_id": "psi_x_nout2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.00013689628085579574,
+            0.0004800229704994463,
+            -0.00843937039409317,
+            0.043840196761819446,
+            -0.1135559830433394,
+            0.1125360112086869,
+            0.172049812484538,
+            -0.707006759245593,
+            1.0,
+            -0.707006759245593,
+            0.172049812484538,
+            0.1125360112086869,
+            -0.1135559830433394,
+            0.043840196761819446,
+            -0.00843937039409317,
+            0.0004800229704994463,
+            0.00013689628085579574
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -4.0,
+            -3.5,
+            -3.0,
+            -2.5,
+            -2.0,
+            -1.5,
+            -1.0,
+            -0.5,
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0
+          ]
+        }
+      }
+    },
+    "morlet|D|asymm_bounds": {
+      "fn": "morlet",
+      "axis": "D",
+      "probe_id": "asymm_bounds",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            9
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.00843937039409317,
+            -0.1135559830433394,
+            0.172049812484538,
+            1.0,
+            0.172049812484538,
+            -0.1135559830433394,
+            -0.00843937039409317,
+            0.00013689628085579574,
+            3.693869103004312e-06
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            9
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -3.0,
+            -2.0,
+            -1.0,
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0
+          ]
+        }
+      }
+    },
+    "morlet|E|arg2_err": {
+      "fn": "morlet",
+      "axis": "E",
+      "probe_id": "arg2_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "meyeraux|A|grid_0_to_1": {
+      "fn": "meyeraux",
+      "axis": "A",
+      "probe_id": "grid_0_to_1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            0.033344000000000006,
+            0.5,
+            0.966656,
+            1.0
+          ]
+        }
+      }
+    },
+    "meyeraux|D|mat_input": {
+      "fn": "meyeraux",
+      "axis": "D",
+      "probe_id": "mat_input",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            0.929443359375,
+            0.070556640625,
+            1.0
+          ]
+        }
+      }
+    },
+    "meyeraux|D|scalar_mid": {
+      "fn": "meyeraux",
+      "axis": "D",
+      "probe_id": "scalar_mid",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5
+          ]
+        }
+      }
+    },
+    "meyeraux|E|arg0_err": {
+      "fn": "meyeraux",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "meyeraux|E|too_many_out": {
+      "fn": "meyeraux",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "shanwavf|A|5arg_nout1": {
+      "fn": "shanwavf",
+      "axis": "A",
+      "probe_id": "5arg_nout1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            33
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            -4.774265959681257e-17,
+            0.02450350646319074,
+            0.03712841910636552,
+            0.02827327668829709,
+            4.774265959681257e-17,
+            -0.03341387244980557,
+            -0.051979786748911745,
+            -0.040839177438651335,
+            -4.774265959681257e-17,
+            0.05250751384969449,
+            0.0866329779148529,
+            0.07351051938957237,
+            4.774265959681257e-17,
+            -0.12251753231595376,
+            -0.2598989337445587,
+            -0.36755259694786135,
+            1.224744871391589,
+            -0.36755259694786135,
+            -0.2598989337445587,
+            -0.12251753231595376,
+            4.774265959681257e-17,
+            0.07351051938957237,
+            0.0866329779148529,
+            0.05250751384969449,
+            -4.774265959681257e-17,
+            -0.040839177438651335,
+            -0.051979786748911745,
+            -0.03341387244980557,
+            4.774265959681257e-17,
+            0.02827327668829709,
+            0.03712841910636552,
+            0.02450350646319074,
+            -4.774265959681257e-17
+          ],
+          "imag": [
+            -9.354863241282909e-32,
+            1.3206615372740374e-16,
+            6.365687946241676e-17,
+            -5.543464569797473e-17,
+            7.016147430962182e-32,
+            -1.63722132851169e-16,
+            -6.365687946241677e-17,
+            -4.5012211137049644e-17,
+            -4.6774316206414547e-32,
+            4.501221113704957e-17,
+            6.365687946241676e-17,
+            4.501221113704963e-17,
+            2.3387158103207273e-32,
+            -4.5012211137049545e-17,
+            -6.365687946241676e-17,
+            -4.501221113704957e-17,
+            0.0,
+            4.501221113704957e-17,
+            6.365687946241676e-17,
+            4.5012211137049545e-17,
+            -2.3387158103207273e-32,
+            -4.501221113704963e-17,
+            -6.365687946241676e-17,
+            -4.501221113704957e-17,
+            4.6774316206414547e-32,
+            4.5012211137049644e-17,
+            6.365687946241677e-17,
+            1.63722132851169e-16,
+            -7.016147430962182e-32,
+            5.543464569797473e-17,
+            -6.365687946241676e-17,
+            -1.3206615372740374e-16,
+            9.354863241282909e-32
+          ]
+        }
+      }
+    },
+    "shanwavf|C|5arg_nout2": {
+      "fn": "shanwavf",
+      "axis": "C",
+      "probe_id": "5arg_nout2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            -5.5128474740096825e-17,
+            0.03031522725559914,
+            -1.8907027182892758e-31,
+            0.04244131815783879,
+            5.5128474740096825e-17,
+            -0.07073553026306449,
+            3.038080955955088e-32,
+            -0.21220659078919385,
+            1.4142135623730951,
+            -0.21220659078919385,
+            3.038080955955088e-32,
+            -0.07073553026306449,
+            5.5128474740096825e-17,
+            0.04244131815783879,
+            -1.8907027182892758e-31,
+            0.03031522725559914,
+            -5.5128474740096825e-17
+          ],
+          "imag": [
+            -1.2152323823820352e-31,
+            0.030315227255599094,
+            5.5128474740096825e-17,
+            -0.04244131815783874,
+            6.076161911910176e-32,
+            -0.07073553026306473,
+            -5.5128474740096825e-17,
+            0.21220659078919374,
+            0.0,
+            -0.21220659078919374,
+            5.5128474740096825e-17,
+            0.07073553026306473,
+            -6.076161911910176e-32,
+            0.04244131815783874,
+            -5.5128474740096825e-17,
+            -0.030315227255599094,
+            1.2152323823820352e-31
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -6.0,
+            -5.25,
+            -4.5,
+            -3.75,
+            -3.0,
+            -2.25,
+            -1.5,
+            -0.75,
+            0.0,
+            0.75,
+            1.5,
+            2.25,
+            3.0,
+            3.75,
+            4.5,
+            5.25,
+            6.0
+          ]
+        }
+      }
+    },
+    "shanwavf|E|neg_fb_err": {
+      "fn": "shanwavf",
+      "axis": "E",
+      "probe_id": "neg_fb_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "shanwavf|E|arg2_err": {
+      "fn": "shanwavf",
+      "axis": "E",
+      "probe_id": "arg2_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cmorwavf|A|5arg_nout1": {
+      "fn": "cmorwavf",
+      "axis": "A",
+      "probe_id": "5arg_nout1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            33
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            1.7390491980207527e-11,
+            -2.2488744411704997e-10,
+            -2.3650351295064183e-24,
+            4.2855961048584785e-08,
+            -6.31544458013691e-07,
+            3.857770672720513e-06,
+            -1.0529359739404928e-19,
+            -0.00016403658311218603,
+            0.00114185916670342,
+            -0.0032947628468533597,
+            8.686782008581949e-18,
+            0.03125983953439323,
+            -0.10278688653584618,
+            0.1400968811818121,
+            -5.815956025901835e-17,
+            -0.29658509978928005,
+            0.46065886596178063,
+            -0.29658509978928005,
+            -5.815956025901835e-17,
+            0.1400968811818121,
+            -0.10278688653584618,
+            0.03125983953439323,
+            8.686782008581949e-18,
+            -0.0032947628468533597,
+            0.00114185916670342,
+            -0.00016403658311218603,
+            -1.0529359739404928e-19,
+            3.857770672720513e-06,
+            -6.31544458013691e-07,
+            4.2855961048584785e-08,
+            -2.3650351295064183e-24,
+            -2.2488744411704997e-10,
+            1.7390491980207527e-11
+          ],
+          "imag": [
+            2.5556652406990633e-26,
+            2.2488744411704974e-10,
+            -4.8219014403333805e-09,
+            4.2855961048584964e-08,
+            -6.960770091231451e-22,
+            -3.857770672720513e-06,
+            3.907227206151801e-05,
+            -0.00016403658311218663,
+            8.390245041482443e-19,
+            0.0032947628468533614,
+            -0.015762879576798113,
+            0.03125983953439331,
+            -3.7763289477133854e-17,
+            -0.14009688118181202,
+            0.3166058997555393,
+            -0.29658509978928005,
+            0.0,
+            0.29658509978928005,
+            -0.3166058997555393,
+            0.14009688118181202,
+            3.7763289477133854e-17,
+            -0.03125983953439331,
+            0.015762879576798113,
+            -0.0032947628468533614,
+            -8.390245041482443e-19,
+            0.00016403658311218663,
+            -3.907227206151801e-05,
+            3.857770672720513e-06,
+            6.960770091231451e-22,
+            -4.2855961048584964e-08,
+            4.8219014403333805e-09,
+            -2.2488744411704974e-10,
+            -2.5556652406990633e-26
+          ]
+        }
+      }
+    },
+    "cmorwavf|A|3arg_def": {
+      "fn": "cmorwavf",
+      "axis": "A",
+      "probe_id": "3arg_def",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            7.835433265508668e-12,
+            -1.941968799831229e-09,
+            -1.187660217552632e-21,
+            2.2895652027988564e-05,
+            -0.001089142115176355,
+            0.011860241379641796,
+            3.620685444197674e-17,
+            -0.26993784958455236,
+            0.5641895835477563,
+            -0.26993784958455236,
+            3.620685444197674e-17,
+            0.011860241379641796,
+            -0.001089142115176355,
+            2.2895652027988564e-05,
+            -1.187660217552632e-21,
+            -1.941968799831229e-09,
+            7.835433265508668e-12
+          ],
+          "imag": [
+            9.595638268537883e-27,
+            -1.9419687998312366e-09,
+            4.4071609561590197e-07,
+            -2.289565202798857e-05,
+            -6.669072025836505e-19,
+            0.011860241379641827,
+            -0.11826056122364541,
+            0.2699378495845523,
+            0.0,
+            -0.2699378495845523,
+            0.11826056122364541,
+            -0.011860241379641827,
+            6.669072025836505e-19,
+            2.289565202798857e-05,
+            -4.4071609561590197e-07,
+            1.9419687998312366e-09,
+            -9.595638268537883e-27
+          ]
+        }
+      }
+    },
+    "cmorwavf|C|5arg_nout2": {
+      "fn": "cmorwavf",
+      "axis": "C",
+      "probe_id": "5arg_nout2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            6.075882849823286e-09,
+            -2.0249229562400534e-22,
+            -1.5983741106905475e-05,
+            -9.501896322697616e-19,
+            0.0044318484119380075,
+            1.7491438361970684e-17,
+            -0.12951759566589174,
+            -5.531804885877517e-17,
+            0.3989422804014327,
+            -5.531804885877517e-17,
+            -0.12951759566589174,
+            1.7491438361970684e-17,
+            0.0044318484119380075,
+            -9.501896322697616e-19,
+            -1.5983741106905475e-05,
+            -2.0249229562400534e-22,
+            6.075882849823286e-09
+          ],
+          "imag": [
+            8.928972580836462e-24,
+            -4.1284709886299984e-07,
+            -1.7616993646474587e-20,
+            0.0003525956823674454,
+            3.2564693831916966e-18,
+            -0.03173965183566742,
+            -4.758399268964863e-17,
+            0.30113743215480443,
+            0.0,
+            -0.30113743215480443,
+            4.758399268964863e-17,
+            0.03173965183566742,
+            -3.2564693831916966e-18,
+            -0.0003525956823674454,
+            1.7616993646474587e-20,
+            4.1284709886299984e-07,
+            -8.928972580836462e-24
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -6.0,
+            -5.25,
+            -4.5,
+            -3.75,
+            -3.0,
+            -2.25,
+            -1.5,
+            -0.75,
+            0.0,
+            0.75,
+            1.5,
+            2.25,
+            3.0,
+            3.75,
+            4.5,
+            5.25,
+            6.0
+          ]
+        }
+      }
+    },
+    "cmorwavf|E|neg_fc_err": {
+      "fn": "cmorwavf",
+      "axis": "E",
+      "probe_id": "neg_fc_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "fbspwavf|A|6arg_m2": {
+      "fn": "fbspwavf",
+      "axis": "A",
+      "probe_id": "6arg_m2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            33
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            1.5195743635847466e-33,
+            3.5272325239458685e-18,
+            -0.008271117032027573,
+            -1.997366962576784e-17,
+            1.5195743635847466e-33,
+            1.6366159865078526e-18,
+            -0.016211389382774045,
+            -3.4320412138696204e-17,
+            1.5195743635847466e-33,
+            -8.113596921488147e-18,
+            -0.04503163717437235,
+            -8.737426398856099e-17,
+            1.5195743635847466e-33,
+            4.9633065293364054e-17,
+            -0.40528473456935116,
+            -1.4889919588009211e-16,
+            1.0,
+            -1.4889919588009211e-16,
+            -0.40528473456935116,
+            4.9633065293364054e-17,
+            1.5195743635847466e-33,
+            -8.737426398856099e-17,
+            -0.04503163717437235,
+            -8.113596921488147e-18,
+            1.5195743635847466e-33,
+            -3.4320412138696204e-17,
+            -0.016211389382774045,
+            1.6366159865078526e-18,
+            1.5195743635847466e-33,
+            -1.997366962576784e-17,
+            -0.008271117032027573,
+            3.5272325239458685e-18,
+            1.5195743635847466e-33
+          ],
+          "imag": [
+            4.4662605130330466e-48,
+            -0.0036025309739497976,
+            8.11359692148814e-18,
+            0.004796269048158006,
+            3.349695384774785e-48,
+            -0.006698921232551276,
+            -8.737426398856099e-17,
+            0.010007030483193851,
+            2.2331302565165233e-48,
+            -0.016542234064055156,
+            -4.9633065293364054e-17,
+            0.03242277876554809,
+            1.1165651282582617e-48,
+            -0.0900632743487447,
+            -1.4889919588009216e-16,
+            0.8105694691387021,
+            0.0,
+            -0.8105694691387021,
+            1.4889919588009216e-16,
+            0.0900632743487447,
+            -1.1165651282582617e-48,
+            -0.03242277876554809,
+            4.9633065293364054e-17,
+            0.016542234064055156,
+            -2.2331302565165233e-48,
+            -0.010007030483193851,
+            8.737426398856099e-17,
+            0.006698921232551276,
+            -3.349695384774785e-48,
+            -0.004796269048158006,
+            -8.11359692148814e-18,
+            0.0036025309739497976,
+            -4.4662605130330466e-48
+          ]
+        }
+      }
+    },
+    "fbspwavf|C|6arg_nout2": {
+      "fn": "fbspwavf",
+      "axis": "C",
+      "probe_id": "6arg_nout2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            7.254852157266966e-50,
+            -8.446433999475481e-19,
+            -0.0012260366806114368,
+            9.049914464731372e-19,
+            -0.011703674486391204,
+            -8.568026308566395e-19,
+            -0.03310299037650882,
+            -1.0850515128151672e-16,
+            1.224744871391589,
+            -1.0850515128151672e-16,
+            -0.03310299037650882,
+            -8.568026308566395e-19,
+            -0.011703674486391204,
+            9.049914464731372e-19,
+            -0.0012260366806114368,
+            -8.446433999475481e-19,
+            7.254852157266966e-50
+          ],
+          "imag": [
+            1.0661557767221112e-64,
+            -0.0017220831842887484,
+            -1.3513157068932377e-18,
+            -0.0003358235722312164,
+            -8.599720498812919e-18,
+            0.0015547387603296972,
+            -1.2161841362039148e-17,
+            0.5906745322110409,
+            0.0,
+            -0.5906745322110409,
+            1.2161841362039148e-17,
+            -0.0015547387603296972,
+            8.599720498812919e-18,
+            0.0003358235722312164,
+            1.3513157068932377e-18,
+            0.0017220831842887484,
+            -1.0661557767221112e-64
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -6.0,
+            -5.25,
+            -4.5,
+            -3.75,
+            -3.0,
+            -2.25,
+            -1.5,
+            -0.75,
+            0.0,
+            0.75,
+            1.5,
+            2.25,
+            3.0,
+            3.75,
+            4.5,
+            5.25,
+            6.0
+          ]
+        }
+      }
+    },
+    "fbspwavf|E|too_many_out": {
+      "fn": "fbspwavf",
+      "axis": "E",
+      "probe_id": "too_many_out",
+      "nout": 3,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "fbspwavf|E|arg2_err": {
+      "fn": "fbspwavf",
+      "axis": "E",
+      "probe_id": "arg2_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "gauswavf|A|order_p2": {
+      "fn": "gauswavf",
+      "axis": "A",
+      "probe_id": "order_p2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            33
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -7.018970732279222e-10,
+            -1.269848189878648e-08,
+            -1.8718112222589578e-07,
+            -2.244605274580596e-06,
+            -2.1854606644424254e-05,
+            -0.00017233674830334188,
+            -0.001096950585421233,
+            -0.0056099572259688864,
+            -0.022897956579783035,
+            -0.07383616005409585,
+            -0.18493971830725017,
+            -0.3485752565448774,
+            -0.45942349937364024,
+            -0.32456152042800224,
+            0.1526655964305481,
+            0.7527574867636536,
+            1.0314291449588224,
+            0.7527574867636536,
+            0.1526655964305481,
+            -0.32456152042800224,
+            -0.45942349937364024,
+            -0.3485752565448774,
+            -0.18493971830725017,
+            -0.07383616005409585,
+            -0.022897956579783035,
+            -0.0056099572259688864,
+            -0.001096950585421233,
+            -0.00017233674830334188,
+            -2.1854606644424254e-05,
+            -2.244605274580596e-06,
+            -1.8718112222589578e-07,
+            -1.269848189878648e-08,
+            -7.018970732279222e-10
+          ]
+        }
+      }
+    },
+    "gauswavf|A|3arg_def_p1": {
+      "fn": "gauswavf",
+      "axis": "A",
+      "probe_id": "3arg_def_p1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.2405320331782184e-10,
+            3.804611060169455e-08,
+            5.2331736065772135e-06,
+            0.00032040036211500826,
+            0.00862183134471528,
+            0.09958289796237305,
+            0.4680852018271959,
+            0.755498770244329,
+            "-0.0",
+            -0.755498770244329,
+            -0.4680852018271959,
+            -0.09958289796237305,
+            -0.00862183134471528,
+            -0.00032040036211500826,
+            -5.2331736065772135e-06,
+            -3.804611060169455e-08,
+            -1.2405320331782184e-10
+          ]
+        }
+      }
+    },
+    "gauswavf|B|wname_gaus4": {
+      "fn": "gauswavf",
+      "axis": "B",
+      "probe_id": "wname_gaus4",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.06681182783479e-08,
+            2.1026018522750176e-06,
+            0.0001703075000858472,
+            0.005348702013450831,
+            0.05671066894985617,
+            0.1062634899666518,
+            -0.43739019634839454,
+            -0.2541350966901083,
+            1.0460600763755334,
+            -0.2541350966901083,
+            -0.43739019634839454,
+            0.1062634899666518,
+            0.05671066894985617,
+            0.005348702013450831,
+            0.0001703075000858472,
+            2.1026018522750176e-06,
+            1.06681182783479e-08
+          ]
+        }
+      }
+    },
+    "gauswavf|C|nout2_psi_x": {
+      "fn": "gauswavf",
+      "axis": "C",
+      "probe_id": "nout2_psi_x",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -3.010857540426601e-09,
+            -6.931681443869282e-07,
+            -6.789778065738726e-05,
+            -0.002735162025109349,
+            -0.042296798335062405,
+            -0.20730456163924701,
+            -0.030214769854714447,
+            0.8656184375907888,
+            "-0.0",
+            -0.8656184375907888,
+            0.030214769854714447,
+            0.20730456163924701,
+            0.042296798335062405,
+            0.002735162025109349,
+            6.789778065738726e-05,
+            6.931681443869282e-07,
+            3.010857540426601e-09
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -5.0,
+            -4.375,
+            -3.75,
+            -3.125,
+            -2.5,
+            -1.875,
+            -1.25,
+            -0.625,
+            0.0,
+            0.625,
+            1.25,
+            1.875,
+            2.5,
+            3.125,
+            3.75,
+            4.375,
+            5.0
+          ]
+        }
+      }
+    },
+    "gauswavf|E|p9_err": {
+      "fn": "gauswavf",
+      "axis": "E",
+      "probe_id": "p9_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "cgauwavf|A|order_p2": {
+      "fn": "cgauwavf",
+      "axis": "A",
+      "probe_id": "order_p2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            33
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            3.2704278981798746e-11,
+            -1.6889417625152684e-09,
+            -5.6188447808180916e-08,
+            -9.807632310877244e-07,
+            -1.1532978154418376e-05,
+            -9.665681202363273e-05,
+            -0.000581170822524321,
+            -0.0024327961369145384,
+            -0.006347443511966331,
+            -0.005183055948503247,
+            0.03226390659476131,
+            0.15503466632976842,
+            0.34161717641250705,
+            0.39034009636855954,
+            0.05676182619759282,
+            -0.5376612202209343,
+            -0.8474055137433191,
+            -0.5376612202209343,
+            0.05676182619759282,
+            0.39034009636855954,
+            0.34161717641250705,
+            0.15503466632976842,
+            0.03226390659476131,
+            -0.005183055948503247,
+            -0.006347443511966331,
+            -0.0024327961369145384,
+            -0.000581170822524321,
+            -9.665681202363273e-05,
+            -1.1532978154418376e-05,
+            -9.807632310877244e-07,
+            -5.6188447808180916e-08,
+            -1.6889417625152684e-09,
+            3.2704278981798746e-11
+          ],
+          "imag": [
+            -3.871473440371342e-10,
+            -6.834352053068186e-09,
+            -8.748053782697165e-08,
+            -7.746747192004297e-07,
+            -3.9997771959298505e-06,
+            5.092145488426221e-07,
+            0.0002123109307832289,
+            0.0020631943832846184,
+            0.011548108078094978,
+            0.04300706743421996,
+            0.10749789090581428,
+            0.16505641024755557,
+            0.08926220947552357,
+            -0.21155056023967847,
+            -0.5482471104747597,
+            -0.5102447278713683,
+            0.0,
+            0.5102447278713683,
+            0.5482471104747597,
+            0.21155056023967847,
+            -0.08926220947552357,
+            -0.16505641024755557,
+            -0.10749789090581428,
+            -0.04300706743421996,
+            -0.011548108078094978,
+            -0.0020631943832846184,
+            -0.0002123109307832289,
+            -5.092145488426221e-07,
+            3.9997771959298505e-06,
+            7.746747192004297e-07,
+            8.748053782697165e-08,
+            6.834352053068186e-09,
+            3.871473440371342e-10
+          ]
+        }
+      }
+    },
+    "cgauwavf|A|3arg_def_p1": {
+      "fn": "cgauwavf",
+      "axis": "A",
+      "probe_id": "3arg_def_p1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            1.6471574465889434e-11,
+            -1.1807137487308932e-08,
+            -3.318535770096621e-06,
+            -0.00022593321415774467,
+            -0.004154650398228414,
+            -0.003176619135517045,
+            0.23001641917832946,
+            0.6833130123361489,
+            0.0,
+            -0.6833130123361489,
+            -0.23001641917832946,
+            0.003176619135517045,
+            0.004154650398228414,
+            0.00022593321415774467,
+            3.318535770096621e-06,
+            1.1807137487308932e-08,
+            -1.6471574465889434e-11
+          ],
+          "imag": [
+            -8.660728464395078e-11,
+            -2.4369110136790557e-08,
+            -1.7102231594509332e-06,
+            4.000470512005081e-05,
+            0.0046256374231625945,
+            0.07280992164864872,
+            0.2723642260237771,
+            -0.034016691956998045,
+            -0.6316427490757732,
+            -0.034016691956998045,
+            0.2723642260237771,
+            0.07280992164864872,
+            0.0046256374231625945,
+            4.000470512005081e-05,
+            -1.7102231594509332e-06,
+            -2.4369110136790557e-08,
+            -8.660728464395078e-11
+          ]
+        }
+      }
+    },
+    "cgauwavf|B|wname_cgau3": {
+      "fn": "cgauwavf",
+      "axis": "B",
+      "probe_id": "wname_cgau3",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            -3.250809533106397e-11,
+            -2.0252402055590332e-07,
+            -3.06905903573189e-05,
+            -0.0010945776331155377,
+            -0.004630149533113433,
+            0.08498969657463766,
+            0.1930316328611597,
+            -0.6168520455025739,
+            0.0,
+            0.6168520455025739,
+            -0.1930316328611597,
+            -0.08498969657463766,
+            0.004630149533113433,
+            0.0010945776331155377,
+            3.06905903573189e-05,
+            2.0252402055590332e-07,
+            3.250809533106397e-11
+          ],
+          "imag": [
+            -1.3607564453647872e-09,
+            -2.416004049436367e-07,
+            -5.591506016257543e-06,
+            0.0006665597652901699,
+            0.02025704963364203,
+            0.0873277390577876,
+            -0.2198196169886318,
+            -0.24724303668147507,
+            0.7176346524813216,
+            -0.24724303668147507,
+            -0.2198196169886318,
+            0.0873277390577876,
+            0.02025704963364203,
+            0.0006665597652901699,
+            -5.591506016257543e-06,
+            -2.416004049436367e-07,
+            -1.3607564453647872e-09
+          ]
+        }
+      }
+    },
+    "cgauwavf|C|nout2_psi_x": {
+      "fn": "cgauwavf",
+      "axis": "C",
+      "probe_id": "nout2_psi_x",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": true,
+          "real": [
+            -5.53133055485735e-10,
+            -5.954026703372004e-07,
+            -6.63160133898244e-05,
+            -0.0015453765500313668,
+            0.00344044940032889,
+            0.10570577860118274,
+            -0.1514726315696238,
+            -0.35948262291105143,
+            0.8068438109210316,
+            -0.35948262291105143,
+            -0.1514726315696238,
+            0.10570577860118274,
+            0.00344044940032889,
+            -0.0015453765500313668,
+            -6.63160133898244e-05,
+            -5.954026703372004e-07,
+            -5.53133055485735e-10
+          ],
+          "imag": [
+            -4.008116327999703e-09,
+            -5.417756323791621e-07,
+            -7.982304161852485e-07,
+            0.0015105182123907703,
+            0.025426235787676707,
+            0.002643543036760108,
+            -0.294961961403386,
+            0.4727404732659539,
+            0.0,
+            -0.4727404732659539,
+            0.294961961403386,
+            -0.002643543036760108,
+            -0.025426235787676707,
+            -0.0015105182123907703,
+            7.982304161852485e-07,
+            5.417756323791621e-07,
+            4.008116327999703e-09
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -5.0,
+            -4.375,
+            -3.75,
+            -3.125,
+            -2.5,
+            -1.875,
+            -1.25,
+            -0.625,
+            0.0,
+            0.625,
+            1.25,
+            1.875,
+            2.5,
+            3.125,
+            3.75,
+            4.375,
+            5.0
+          ]
+        }
+      }
+    },
+    "cgauwavf|E|p0_err": {
+      "fn": "cgauwavf",
+      "axis": "E",
+      "probe_id": "p0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "dyaddown|A|vec_def_even": {
+      "fn": "dyaddown",
+      "axis": "A",
+      "probe_id": "vec_def_even",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            4.0,
+            6.0,
+            8.0
+          ]
+        }
+      }
+    },
+    "dyaddown|B|vec_odd_p1": {
+      "fn": "dyaddown",
+      "axis": "B",
+      "probe_id": "vec_odd_p1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            3.0,
+            5.0,
+            7.0,
+            9.0
+          ]
+        }
+      }
+    },
+    "dyaddown|B|mat_cols_c": {
+      "fn": "dyaddown",
+      "axis": "B",
+      "probe_id": "mat_cols_c",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            6,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.03760491124421042,
+            -0.6858483475133492,
+            -1.0552826002138032,
+            -0.9762024082686818,
+            -0.7039412359490238,
+            -0.5309993002638522,
+            0.6289611455427134,
+            0.11213023732336547,
+            -0.15892636527696044,
+            -0.278845599192758,
+            -0.5029409251496114,
+            -0.8912668581571511,
+            0.7133900148192565,
+            0.7254742478115794,
+            0.8077648445655391,
+            0.6834201473144645,
+            0.16679644024032614,
+            -0.5696609570637352,
+            0.18445541546089794,
+            0.7265418800271274,
+            1.2018395577255458,
+            1.244523369555477,
+            0.786166464711213,
+            0.13485446671237758
+          ]
+        }
+      }
+    },
+    "dyaddown|B|mat_rows_r": {
+      "fn": "dyaddown",
+      "axis": "B",
+      "probe_id": "mat_rows_r",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6067765744508797,
+            0.8816477698846693,
+            0.7124496578213886,
+            -0.6858483475133492,
+            -0.9762024082686818,
+            -0.5309993002638522,
+            -0.26907197458180454,
+            0.8883909903249262,
+            1.144286354389417,
+            0.11213023732336547,
+            -0.278845599192758,
+            -0.8912668581571511,
+            -1.0462149296060594,
+            0.2784946043034084,
+            0.7998014023847031,
+            0.7254742478115794,
+            0.6834201473144645,
+            -0.5696609570637352,
+            -1.1562940935109536,
+            -0.4510342541773688,
+            -0.1303935662955434,
+            0.7265418800271274,
+            1.244523369555477,
+            0.13485446671237758
+          ]
+        }
+      }
+    },
+    "dyaddown|B|mat_both_m": {
+      "fn": "dyaddown",
+      "axis": "B",
+      "probe_id": "mat_both_m",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5710443705389034,
+            0.6794794268539996,
+            0.9906741291752992,
+            -0.4683983487897744,
+            0.23932495652980357,
+            1.275918985494444,
+            -1.1822740881451617,
+            -0.447830204197656,
+            0.7305273321626577,
+            -1.1057928976110805,
+            -0.8226489601101915,
+            -0.25768459230700336
+          ]
+        }
+      }
+    },
+    "dyaddown|D|col_vec": {
+      "fn": "dyaddown",
+      "axis": "D",
+      "probe_id": "col_vec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            4.0,
+            6.0,
+            8.0
+          ]
+        }
+      }
+    },
+    "dyaddown|E|bad_flag": {
+      "fn": "dyaddown",
+      "axis": "E",
+      "probe_id": "bad_flag",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "dyadup|A|vec_def_odd": {
+      "fn": "dyadup",
+      "axis": "A",
+      "probe_id": "vec_def_odd",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            9
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            10.0,
+            0.0,
+            20.0,
+            0.0,
+            30.0,
+            0.0,
+            40.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "dyadup|B|vec_even_p0": {
+      "fn": "dyadup",
+      "axis": "B",
+      "probe_id": "vec_even_p0",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            7
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            0.0,
+            20.0,
+            0.0,
+            30.0,
+            0.0,
+            40.0
+          ]
+        }
+      }
+    },
+    "dyadup|B|mat_cols_c": {
+      "fn": "dyadup",
+      "axis": "B",
+      "probe_id": "mat_cols_c",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            9
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.5710443705389034,
+            0.6067765744508797,
+            0.6794794268539996,
+            0.0,
+            0.0,
+            0.0,
+            0.03760491124421042,
+            -0.6858483475133492,
+            -1.0552826002138032,
+            0.0,
+            0.0,
+            0.0,
+            -0.4683983487897744,
+            -0.26907197458180454,
+            0.23932495652980357,
+            0.0,
+            0.0,
+            0.0,
+            0.6289611455427134,
+            0.11213023732336547,
+            -0.15892636527696044,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "dyadup|B|mat_rows_r": {
+      "fn": "dyadup",
+      "axis": "B",
+      "probe_id": "mat_rows_r",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            7,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            0.5710443705389034,
+            0.0,
+            0.6067765744508797,
+            0.0,
+            0.6794794268539996,
+            0.0,
+            0.0,
+            0.03760491124421042,
+            0.0,
+            -0.6858483475133492,
+            0.0,
+            -1.0552826002138032,
+            0.0,
+            0.0,
+            -0.4683983487897744,
+            0.0,
+            -0.26907197458180454,
+            0.0,
+            0.23932495652980357,
+            0.0,
+            0.0,
+            0.6289611455427134,
+            0.0,
+            0.11213023732336547,
+            0.0,
+            -0.15892636527696044,
+            0.0
+          ]
+        }
+      }
+    },
+    "dyadup|B|mat_both_m": {
+      "fn": "dyadup",
+      "axis": "B",
+      "probe_id": "mat_both_m",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            5,
+            7
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5710443705389034,
+            0.0,
+            0.6067765744508797,
+            0.0,
+            0.6794794268539996,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.03760491124421042,
+            0.0,
+            -0.6858483475133492,
+            0.0,
+            -1.0552826002138032,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.4683983487897744,
+            0.0,
+            -0.26907197458180454,
+            0.0,
+            0.23932495652980357,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.6289611455427134,
+            0.0,
+            0.11213023732336547,
+            0.0,
+            -0.15892636527696044
+          ]
+        }
+      }
+    },
+    "dyadup|D|col_vec": {
+      "fn": "dyadup",
+      "axis": "D",
+      "probe_id": "col_vec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            7,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            1.0,
+            0.0,
+            2.0,
+            0.0,
+            3.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "dyadup|E|bad_flag": {
+      "fn": "dyadup",
+      "axis": "E",
+      "probe_id": "bad_flag",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wkeep|A|vec_center_def": {
+      "fn": "wkeep",
+      "axis": "A",
+      "probe_id": "vec_center_def",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            5.0,
+            6.0,
+            7.0
+          ]
+        }
+      }
+    },
+    "wkeep|B|vec_left_l": {
+      "fn": "wkeep",
+      "axis": "B",
+      "probe_id": "vec_left_l",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0,
+            4.0
+          ]
+        }
+      }
+    },
+    "wkeep|B|vec_right_r": {
+      "fn": "wkeep",
+      "axis": "B",
+      "probe_id": "vec_right_r",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            7.0,
+            8.0,
+            9.0,
+            10.0
+          ]
+        }
+      }
+    },
+    "wkeep|A|vec_first_idx": {
+      "fn": "wkeep",
+      "axis": "A",
+      "probe_id": "vec_first_idx",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            4.0,
+            5.0,
+            6.0
+          ]
+        }
+      }
+    },
+    "wkeep|D|mat_center": {
+      "fn": "wkeep",
+      "axis": "D",
+      "probe_id": "mat_center",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.26907197458180454,
+            0.23932495652980357,
+            0.8883909903249262,
+            0.11213023732336547,
+            -0.15892636527696044,
+            -0.278845599192758,
+            -1.0462149296060594,
+            -0.447830204197656,
+            0.2784946043034084,
+            0.7254742478115794,
+            0.8077648445655391,
+            0.6834201473144645
+          ]
+        }
+      }
+    },
+    "wkeep|D|mat_first_rc": {
+      "fn": "wkeep",
+      "axis": "D",
+      "probe_id": "mat_first_rc",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            3,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.26907197458180454,
+            0.23932495652980357,
+            0.8883909903249262,
+            0.11213023732336547,
+            -0.15892636527696044,
+            -0.278845599192758,
+            -1.0462149296060594,
+            -0.447830204197656,
+            0.2784946043034084,
+            0.7254742478115794,
+            0.8077648445655391,
+            0.6834201473144645
+          ]
+        }
+      }
+    },
+    "wkeep|E|arg0_err": {
+      "fn": "wkeep",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wextend|A|1d_sym_both": {
+      "fn": "wextend",
+      "axis": "A",
+      "probe_id": "1d_sym_both",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            12
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            2.0,
+            1.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            6.0,
+            5.0,
+            4.0
+          ]
+        }
+      }
+    },
+    "wextend|B|1d_zpd_left": {
+      "fn": "wextend",
+      "axis": "B",
+      "probe_id": "1d_zpd_left",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0,
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0
+          ]
+        }
+      }
+    },
+    "wextend|B|1d_zpd_right": {
+      "fn": "wextend",
+      "axis": "B",
+      "probe_id": "1d_zpd_right",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "wextend|B|1d_ppd_both": {
+      "fn": "wextend",
+      "axis": "B",
+      "probe_id": "1d_ppd_both",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0,
+            6.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            1.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "wextend|B|1d_sp0_both": {
+      "fn": "wextend",
+      "axis": "B",
+      "probe_id": "1d_sp0_both",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0,
+            1.0,
+            1.0,
+            3.0,
+            6.0,
+            10.0,
+            10.0,
+            10.0
+          ]
+        }
+      }
+    },
+    "wextend|D|2d_sym_mat": {
+      "fn": "wextend",
+      "axis": "D",
+      "probe_id": "2d_sym_mat",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            8,
+            6
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6067765744508797,
+            0.5710443705389034,
+            0.5710443705389034,
+            0.6067765744508797,
+            0.6794794268539996,
+            0.8816477698846693,
+            0.8816477698846693,
+            0.6794794268539996,
+            0.6067765744508797,
+            0.5710443705389034,
+            0.5710443705389034,
+            0.6067765744508797,
+            0.6794794268539996,
+            0.8816477698846693,
+            0.8816477698846693,
+            0.6794794268539996,
+            -0.6858483475133492,
+            0.03760491124421042,
+            0.03760491124421042,
+            -0.6858483475133492,
+            -1.0552826002138032,
+            -0.9762024082686818,
+            -0.9762024082686818,
+            -1.0552826002138032,
+            -0.26907197458180454,
+            -0.4683983487897744,
+            -0.4683983487897744,
+            -0.26907197458180454,
+            0.23932495652980357,
+            0.8883909903249262,
+            0.8883909903249262,
+            0.23932495652980357,
+            0.11213023732336547,
+            0.6289611455427134,
+            0.6289611455427134,
+            0.11213023732336547,
+            -0.15892636527696044,
+            -0.278845599192758,
+            -0.278845599192758,
+            -0.15892636527696044,
+            0.11213023732336547,
+            0.6289611455427134,
+            0.6289611455427134,
+            0.11213023732336547,
+            -0.15892636527696044,
+            -0.278845599192758,
+            -0.278845599192758,
+            -0.15892636527696044
+          ]
+        }
+      }
+    },
+    "wextend|E|bad_mode": {
+      "fn": "wextend",
+      "axis": "E",
+      "probe_id": "bad_mode",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wmaxlev|A|1d_len64_db4": {
+      "fn": "wmaxlev",
+      "axis": "A",
+      "probe_id": "1d_len64_db4",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0
+          ]
+        }
+      }
+    },
+    "wmaxlev|A|1d_len32_haar": {
+      "fn": "wmaxlev",
+      "axis": "A",
+      "probe_id": "1d_len32_haar",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0
+          ]
+        }
+      }
+    },
+    "wmaxlev|D|2d_sz_sym4": {
+      "fn": "wmaxlev",
+      "axis": "D",
+      "probe_id": "2d_sz_sym4",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0
+          ]
+        }
+      }
+    },
+    "wmaxlev|D|short_sig_0": {
+      "fn": "wmaxlev",
+      "axis": "D",
+      "probe_id": "short_sig_0",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0
+          ]
+        }
+      }
+    },
+    "wmaxlev|E|bad_wname": {
+      "fn": "wmaxlev",
+      "axis": "E",
+      "probe_id": "bad_wname",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "dwt|A|wname_db2": {
+      "fn": "dwt",
+      "axis": "A",
+      "probe_id": "wname_db2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            17,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.8247281366933998,
+            0.8183350969722473,
+            0.5915444736231639,
+            1.5328818745943913,
+            1.170429488332056,
+            -0.9864429980036398,
+            -1.0508238003948729,
+            -0.9054946467912895,
+            -1.3385373893634491,
+            0.5271636712319313,
+            1.6782110281979747,
+            0.7373867457598968,
+            0.8792580625917393,
+            0.10022355657116978,
+            -1.8463189292293678,
+            -1.196666072531606,
+            -0.2846660149866483
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            17,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.041222810485258235,
+            0.11256366435298097,
+            0.04770433702883922,
+            0.4854481845130504,
+            0.06057241818489969,
+            -0.10355478908818981,
+            0.32352672309372676,
+            -0.017159982476550255,
+            -0.05156354292010929,
+            0.47478584921075584,
+            0.1447614789427726,
+            0.026168857741342103,
+            0.4227946030426753,
+            -0.0064976471742566695,
+            -0.13575260367798261,
+            0.34506220238122365,
+            -0.07689967974870142
+          ]
+        }
+      }
+    },
+    "dwt|A|explicit_filters": {
+      "fn": "dwt",
+      "axis": "A",
+      "probe_id": "explicit_filters",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            17,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.8247281366933998,
+            0.8183350969722473,
+            0.5915444736231639,
+            1.5328818745943913,
+            1.170429488332056,
+            -0.9864429980036398,
+            -1.0508238003948729,
+            -0.9054946467912895,
+            -1.3385373893634491,
+            0.5271636712319313,
+            1.6782110281979747,
+            0.7373867457598968,
+            0.8792580625917393,
+            0.10022355657116978,
+            -1.8463189292293678,
+            -1.196666072531606,
+            -0.2846660149866483
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            17,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.041222810485258235,
+            0.11256366435298097,
+            0.04770433702883922,
+            0.4854481845130504,
+            0.06057241818489969,
+            -0.10355478908818981,
+            0.32352672309372676,
+            -0.017159982476550255,
+            -0.05156354292010929,
+            0.47478584921075584,
+            0.1447614789427726,
+            0.026168857741342103,
+            0.4227946030426753,
+            -0.0064976471742566695,
+            -0.13575260367798261,
+            0.34506220238122365,
+            -0.07689967974870142
+          ]
+        }
+      }
+    },
+    "dwt|B|mode_per": {
+      "fn": "dwt",
+      "axis": "B",
+      "probe_id": "mode_per",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            16,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.4368351163158247,
+            0.6858927646925912,
+            0.9390121084580784,
+            1.750869273931223,
+            0.022444210455884718,
+            -1.3132799924956926,
+            -0.7709042074266856,
+            -1.291589947159514,
+            -0.6498314382589868,
+            1.481387893527086,
+            1.2301835341983944,
+            0.6642027193564123,
+            0.8179393392903787,
+            -1.0221085667553775,
+            -1.8575707620014967,
+            -0.5931519602382114
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            16,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.072161592992478,
+            -0.3333943442810793,
+            0.03459825486074855,
+            0.08609260541754983,
+            -0.4433926531150442,
+            -0.1348938577554206,
+            -0.04360713012553962,
+            -0.4573236655401161,
+            -0.024895548921454975,
+            0.12588498249062985,
+            -0.32762392999702655,
+            -0.010964536496384588,
+            0.015886673656664248,
+            -0.4971160426131948,
+            -0.14066427203947254,
+            -0.3602665236269245
+          ]
+        }
+      }
+    },
+    "dwt|B|mode_zpd": {
+      "fn": "dwt",
+      "axis": "B",
+      "probe_id": "mode_zpd",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.02407621256085901,
+            0.1198705320491869,
+            2.0030240779312942,
+            1.925178396952401,
+            0.8919262663579621,
+            1.7923778459971762,
+            4.305568064939957,
+            5.3268673641467155,
+            5.035733654828627,
+            0.9548656986677007
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            10
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.22737127625379297,
+            0.053719541182163544,
+            -0.15680122412872619,
+            -0.07552168006263052,
+            0.13112881575129562,
+            0.12009686038753385,
+            -0.0903037752964441,
+            0.8541444054514254,
+            0.005935412414977137,
+            0.10111017494966906
+          ]
+        }
+      }
+    },
+    "dwt|D|row_odd_len": {
+      "fn": "dwt",
+      "axis": "D",
+      "probe_id": "row_odd_len",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.6826789676892888,
+            2.0846904564099997,
+            1.08020531024562,
+            1.5105786044920961,
+            3.835206112789521,
+            5.368897134054052,
+            4.739467511434567,
+            4.059223184385064
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            8
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.4180641866838436,
+            0.19673210885214865,
+            0.19147924466907917,
+            -0.42510267950139147,
+            -0.6294471513486986,
+            -0.08232891927291819,
+            0.307999798043491,
+            0.0
+          ]
+        }
+      }
+    },
+    "dwt|E|bad_wname": {
+      "fn": "dwt",
+      "axis": "E",
+      "probe_id": "bad_wname",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "dwt|E|bad_mode": {
+      "fn": "dwt",
+      "axis": "E",
+      "probe_id": "bad_mode",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "idwt|A|wname_roundtrip": {
+      "fn": "idwt",
+      "axis": "A",
+      "probe_id": "wname_roundtrip",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5999999999999684,
+            0.5326834323650493,
+            0.5571067811866439,
+            0.323879532511562,
+            0.8500000000000469,
+            1.0738795325109163,
+            1.3071067811859982,
+            0.5326834323648107,
+            -0.14999999999978417,
+            -0.9826834323645949,
+            -0.8571067811862133,
+            -0.773879532511347,
+            -0.4000000000002625,
+            -0.7738795325113467,
+            -0.8571067811862132,
+            -0.9826834323645955,
+            -0.14999999999978572,
+            0.5326834323648107,
+            1.3071067811859982,
+            1.073879532510917,
+            0.8500000000000469,
+            0.3238795325115621,
+            0.5571067811866439,
+            0.5326834323648095,
+            0.5999999999995699,
+            -0.23268343236524136,
+            -0.857106781186214,
+            -1.523879532510701,
+            -1.1499999999996176,
+            -0.7738795325113467,
+            -0.10710678118688383,
+            -0.23268343236520894
+          ]
+        }
+      }
+    },
+    "idwt|A|explicit_len_odd": {
+      "fn": "idwt",
+      "axis": "A",
+      "probe_id": "explicit_len_odd",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            15
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.8942176872380674,
+            1.4854497299882474,
+            1.613209366648463,
+            1.334988150155746,
+            0.8992167723105474,
+            0.6284242275868276,
+            0.7675473873761357,
+            1.368733362127979,
+            2.266813900484342,
+            3.1569865987184764,
+            3.7381682338765305,
+            3.854598908087875,
+            3.5690983623492003,
+            3.1335208707482045,
+            2.870304240028606
+          ]
+        }
+      }
+    },
+    "idwt|A|explicit_filters": {
+      "fn": "idwt",
+      "axis": "A",
+      "probe_id": "explicit_filters",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5999999999999684,
+            0.5326834323650493,
+            0.5571067811866439,
+            0.323879532511562,
+            0.8500000000000469,
+            1.0738795325109163,
+            1.3071067811859982,
+            0.5326834323648107,
+            -0.14999999999978417,
+            -0.9826834323645949,
+            -0.8571067811862133,
+            -0.773879532511347,
+            -0.4000000000002625,
+            -0.7738795325113467,
+            -0.8571067811862132,
+            -0.9826834323645955,
+            -0.14999999999978572,
+            0.5326834323648107,
+            1.3071067811859982,
+            1.073879532510917,
+            0.8500000000000469,
+            0.3238795325115621,
+            0.5571067811866439,
+            0.5326834323648095,
+            0.5999999999995699,
+            -0.23268343236524136,
+            -0.857106781186214,
+            -1.523879532510701,
+            -1.1499999999996176,
+            -0.7738795325113467,
+            -0.10710678118688383,
+            -0.23268343236520894
+          ]
+        }
+      }
+    },
+    "idwt|B|mode_per_roundtrip": {
+      "fn": "idwt",
+      "axis": "B",
+      "probe_id": "mode_per_roundtrip",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5999999999997848,
+            0.5326834323648103,
+            0.557106781186644,
+            0.32387953251156204,
+            0.8500000000000469,
+            1.073879532510916,
+            1.3071067811859984,
+            0.5326834323648106,
+            -0.14999999999978422,
+            -0.9826834323645949,
+            -0.8571067811862131,
+            -0.773879532511347,
+            -0.4000000000002624,
+            -0.7738795325113467,
+            -0.8571067811862132,
+            -0.9826834323645957,
+            -0.14999999999978567,
+            0.5326834323648106,
+            1.3071067811859982,
+            1.0738795325109167,
+            0.850000000000047,
+            0.323879532511562,
+            0.5571067811866439,
+            0.5326834323648095,
+            0.5999999999995698,
+            -0.23268343236524136,
+            -0.8571067811862139,
+            -1.523879532510701,
+            -1.1499999999996178,
+            -0.7738795325113468,
+            -0.10710678118664477,
+            -0.23268343236502523
+          ]
+        }
+      }
+    },
+    "idwt|D|approx_only_empty_d": {
+      "fn": "idwt",
+      "axis": "D",
+      "probe_id": "approx_only_empty_d",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5800832570036715,
+            0.5778229761340636,
+            0.46911883622545353,
+            0.3889362423857352,
+            0.8729161620974814,
+            1.205729191902653,
+            0.9088601079381392,
+            0.780713837846647,
+            -0.21407079118202071,
+            -0.9766403718022829,
+            -0.7286140730158243,
+            -0.7513761239903284,
+            -0.672856043702195,
+            -0.6214744286936693,
+            -0.8494249895430549,
+            -1.0025287194510377,
+            -0.04542444560834986,
+            0.6142004901976903,
+            0.9286741914111108,
+            1.3356308871993121,
+            0.7322911620972794,
+            0.3996595470892788,
+            0.5899297527526838,
+            0.640088837846444,
+            0.2454845640036358,
+            -0.02994572698870713,
+            -0.8692390730160268,
+            -1.5574457688037027,
+            -0.9917863988876504,
+            -0.762099428693872,
+            -0.4057084901229337,
+            -0.0832677775571045
+          ]
+        }
+      }
+    },
+    "idwt|D|detail_only_empty_a": {
+      "fn": "idwt",
+      "axis": "D",
+      "probe_id": "detail_only_empty_a",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.019916742996296956,
+            -0.04513954376901429,
+            0.08798794496119042,
+            -0.06505670987417324,
+            -0.022916162097434415,
+            -0.1318496593917367,
+            0.3982466732478591,
+            -0.24803040548183627,
+            0.06407079118223655,
+            -0.00604306056231198,
+            -0.12849270817038907,
+            -0.022503408521018675,
+            0.2728560437019325,
+            -0.15240510381767736,
+            -0.007681791643158269,
+            0.019845287086442173,
+            -0.10457555439143586,
+            -0.08151705783287959,
+            0.3784325897748873,
+            -0.2617513546883952,
+            0.11770883790276752,
+            -0.07578001457771671,
+            -0.032822971566039826,
+            -0.10740540548163444,
+            0.3545154359959341,
+            -0.20273770537653424,
+            0.012132291829812791,
+            0.033566236293001664,
+            -0.15821360111196714,
+            -0.011780103817474597,
+            0.29860170893604987,
+            -0.14941565480810443
+          ]
+        }
+      }
+    },
+    "idwt|E|len_mismatch_ad": {
+      "fn": "idwt",
+      "axis": "E",
+      "probe_id": "len_mismatch_ad",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wavedec|A|lev3_db2": {
+      "fn": "wavedec",
+      "axis": "A",
+      "probe_id": "lev3_db2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            39,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5942887746309726,
+            1.9008347150056075,
+            0.2533967529555444,
+            -0.3969215425715054,
+            0.6091009721217446,
+            -1.1081837232650822,
+            0.09001637596550374,
+            1.4419453158802467,
+            -1.571151665338381,
+            1.4219963286825847,
+            -1.6747714965958969,
+            0.927619864419825,
+            0.00391492130554096,
+            -0.5356409674827971,
+            1.0353611728098384,
+            -0.372070481023664,
+            -1.0353611728096968,
+            1.102779415466154,
+            0.3046522383670643,
+            -1.102779415466012,
+            0.40651197857492877,
+            -0.008682476362308088,
+            0.041222810485258235,
+            0.11256366435298097,
+            0.04770433702883922,
+            0.4854481845130504,
+            0.06057241818489969,
+            -0.10355478908818981,
+            0.32352672309372676,
+            -0.017159982476550255,
+            -0.05156354292010929,
+            0.47478584921075584,
+            0.1447614789427726,
+            0.026168857741342103,
+            0.4227946030426753,
+            -0.0064976471742566695,
+            -0.13575260367798261,
+            0.34506220238122365,
+            -0.07689967974870142
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            5,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0,
+            6.0,
+            10.0,
+            17.0,
+            32.0
+          ]
+        }
+      }
+    },
+    "wavedec|A|explicit_flt": {
+      "fn": "wavedec",
+      "axis": "A",
+      "probe_id": "explicit_flt",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            37,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.1640814353128839,
+            1.0170853089061629,
+            1.9579744322178978,
+            -0.37825769655968855,
+            -1.6332149057992853,
+            0.07525293335018021,
+            1.611460142590181,
+            0.2495065930684316,
+            -1.9197018970702469,
+            -0.4049050016709387,
+            0.00391492130554096,
+            -0.5356409674827971,
+            1.0353611728098384,
+            -0.372070481023664,
+            -1.0353611728096968,
+            1.102779415466154,
+            0.3046522383670643,
+            -1.102779415466012,
+            0.40651197857492877,
+            -0.008682476362308088,
+            0.041222810485258235,
+            0.11256366435298097,
+            0.04770433702883922,
+            0.4854481845130504,
+            0.06057241818489969,
+            -0.10355478908818981,
+            0.32352672309372676,
+            -0.017159982476550255,
+            -0.05156354292010929,
+            0.47478584921075584,
+            0.1447614789427726,
+            0.026168857741342103,
+            0.4227946030426753,
+            -0.0064976471742566695,
+            -0.13575260367798261,
+            0.34506220238122365,
+            -0.07689967974870142
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            10.0,
+            17.0,
+            32.0
+          ]
+        }
+      }
+    },
+    "wavedec|D|row_odd_sym3": {
+      "fn": "wavedec",
+      "axis": "D",
+      "probe_id": "row_odd_sym3",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            24
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.4143817989048864,
+            3.054111534299971,
+            2.4856771038279226,
+            2.2112775930755846,
+            2.747199699882005,
+            7.154212536324673,
+            5.6867069965522905,
+            0.4069552649151307,
+            0.295397416928164,
+            -0.8377862075874736,
+            0.9587527088701557,
+            -0.5983830501363671,
+            -0.09272798489185186,
+            0.8340029160365803,
+            -0.19955005776212223,
+            0.18244952527254477,
+            -0.15680122412872619,
+            -0.07552168006263052,
+            0.13112881575129562,
+            0.12009686038753385,
+            -0.0903037752964441,
+            -0.10072129321627535,
+            0.027024527311869717,
+            0.14860937432566432
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            7.0,
+            7.0,
+            10.0,
+            15.0
+          ]
+        }
+      }
+    },
+    "wavedec|E|neg_lev": {
+      "fn": "wavedec",
+      "axis": "E",
+      "probe_id": "neg_lev",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wavedec|E|bad_wname": {
+      "fn": "wavedec",
+      "axis": "E",
+      "probe_id": "bad_wname",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "waverec|A|wname_rec": {
+      "fn": "waverec",
+      "axis": "A",
+      "probe_id": "wname_rec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5999999999998672,
+            0.5326834323649776,
+            0.5571067811863981,
+            0.32387953251119667,
+            0.849999999999011,
+            1.0738795325093573,
+            1.3071067811851644,
+            0.5326834323643674,
+            -0.14999999999931665,
+            -0.9826834323633558,
+            -0.8571067811851271,
+            -0.7738795325101657,
+            -0.3999999999989523,
+            -0.7738795325099167,
+            -0.8571067811851222,
+            -0.9826834323637205,
+            -0.14999999999980762,
+            0.5326834323640743,
+            1.3071067811848567,
+            1.0738795325092871,
+            0.8499999999986889,
+            0.32387953251027213,
+            0.5571067811856942,
+            0.5326834323641271,
+            0.5999999999992566,
+            -0.2326834323652128,
+            -0.8571067811853385,
+            -1.5238795325091141,
+            -1.149999999998291,
+            -0.7738795325100203,
+            -0.10710678118670713,
+            -0.23268343236587385
+          ]
+        }
+      }
+    },
+    "waverec|A|explicit_flt": {
+      "fn": "waverec",
+      "axis": "A",
+      "probe_id": "explicit_flt",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5999999999998672,
+            0.5326834323649776,
+            0.5571067811863981,
+            0.32387953251119667,
+            0.849999999999011,
+            1.0738795325093573,
+            1.3071067811851644,
+            0.5326834323643674,
+            -0.14999999999931665,
+            -0.9826834323633558,
+            -0.8571067811851271,
+            -0.7738795325101657,
+            -0.3999999999989523,
+            -0.7738795325099167,
+            -0.8571067811851222,
+            -0.9826834323637205,
+            -0.14999999999980762,
+            0.5326834323640743,
+            1.3071067811848567,
+            1.0738795325092871,
+            0.8499999999986889,
+            0.32387953251027213,
+            0.5571067811856942,
+            0.5326834323641271,
+            0.5999999999992566,
+            -0.2326834323652128,
+            -0.8571067811853385,
+            -1.5238795325091141,
+            -1.149999999998291,
+            -0.7738795325100203,
+            -0.10710678118670713,
+            -0.23268343236587385
+          ]
+        }
+      }
+    },
+    "waverec|D|row_odd_rec": {
+      "fn": "waverec",
+      "axis": "D",
+      "probe_id": "row_odd_rec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            15
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.8942176872338289,
+            1.4854497299863754,
+            1.6132093666447256,
+            1.3349881501478114,
+            0.8992167722975452,
+            0.6284242275686713,
+            0.7675473873595724,
+            1.3687333621196984,
+            2.266813900486074,
+            3.1569865987304375,
+            3.738168233893839,
+            3.854598908105185,
+            3.5690983623609855,
+            3.133520870751949,
+            2.8703042400283145
+          ]
+        }
+      }
+    },
+    "waverec|E|bad_wname": {
+      "fn": "waverec",
+      "axis": "E",
+      "probe_id": "bad_wname",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "appcoef|A|deepest_def": {
+      "fn": "appcoef",
+      "axis": "A",
+      "probe_id": "deepest_def",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            6,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.5942887746309726,
+            1.9008347150056075,
+            0.2533967529555444,
+            -0.3969215425715054,
+            0.6091009721217446,
+            -1.1081837232650822
+          ]
+        }
+      }
+    },
+    "appcoef|A|level_2": {
+      "fn": "appcoef",
+      "axis": "A",
+      "probe_id": "level_2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            10,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.1640814353130697,
+            1.0170853089058047,
+            1.95797443221664,
+            -0.37825769655915786,
+            -1.6332149057973235,
+            0.07525293335010019,
+            1.6114601425882367,
+            0.24950659306819378,
+            -1.919701897068799,
+            -0.4049050016711857
+          ]
+        }
+      }
+    },
+    "appcoef|A|level_0_full": {
+      "fn": "appcoef",
+      "axis": "A",
+      "probe_id": "level_0_full",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5999999999998672,
+            0.5326834323649776,
+            0.5571067811863981,
+            0.32387953251119667,
+            0.849999999999011,
+            1.0738795325093573,
+            1.3071067811851644,
+            0.5326834323643674,
+            -0.14999999999931665,
+            -0.9826834323633558,
+            -0.8571067811851271,
+            -0.7738795325101657,
+            -0.3999999999989523,
+            -0.7738795325099167,
+            -0.8571067811851222,
+            -0.9826834323637205,
+            -0.14999999999980762,
+            0.5326834323640743,
+            1.3071067811848567,
+            1.0738795325092871,
+            0.8499999999986889,
+            0.32387953251027213,
+            0.5571067811856942,
+            0.5326834323641271,
+            0.5999999999992566,
+            -0.2326834323652128,
+            -0.8571067811853385,
+            -1.5238795325091141,
+            -1.149999999998291,
+            -0.7738795325100203,
+            -0.10710678118670713,
+            -0.23268343236587385
+          ]
+        }
+      }
+    },
+    "appcoef|A|explicit_flt": {
+      "fn": "appcoef",
+      "axis": "A",
+      "probe_id": "explicit_flt",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            17,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.8247281366931998,
+            0.8183350969721306,
+            0.5915444736227091,
+            1.5328818745924573,
+            1.170429488331227,
+            -0.9864429980022869,
+            -1.0508238003932515,
+            -0.9054946467893293,
+            -1.3385373893620998,
+            0.5271636712312597,
+            1.6782110281959228,
+            0.7373867457580373,
+            0.8792580625906359,
+            0.10022355657103321,
+            -1.8463189292274917,
+            -1.1966660725297302,
+            -0.284666014987153
+          ]
+        }
+      }
+    },
+    "appcoef|E|lev_gt_max": {
+      "fn": "appcoef",
+      "axis": "E",
+      "probe_id": "lev_gt_max",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "detcoef|A|deepest_def": {
+      "fn": "detcoef",
+      "axis": "A",
+      "probe_id": "deepest_def",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            6,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.09001637596550374,
+            1.4419453158802467,
+            -1.571151665338381,
+            1.4219963286825847,
+            -1.6747714965958969,
+            0.927619864419825
+          ]
+        }
+      }
+    },
+    "detcoef|A|single_lev2": {
+      "fn": "detcoef",
+      "axis": "A",
+      "probe_id": "single_lev2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            10,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.00391492130554096,
+            -0.5356409674827971,
+            1.0353611728098384,
+            -0.372070481023664,
+            -1.0353611728096968,
+            1.102779415466154,
+            0.3046522383670643,
+            -1.102779415466012,
+            0.40651197857492877,
+            -0.008682476362308088
+          ]
+        }
+      }
+    },
+    "detcoef|B|cells_flag": {
+      "fn": "detcoef",
+      "axis": "B",
+      "probe_id": "cells_flag",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            17,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.041222810485258235,
+            0.11256366435298097,
+            0.04770433702883922,
+            0.4854481845130504,
+            0.06057241818489969,
+            -0.10355478908818981,
+            0.32352672309372676,
+            -0.017159982476550255,
+            -0.05156354292010929,
+            0.47478584921075584,
+            0.1447614789427726,
+            0.026168857741342103,
+            0.4227946030426753,
+            -0.0064976471742566695,
+            -0.13575260367798261,
+            0.34506220238122365,
+            -0.07689967974870142
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            10,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.00391492130554096,
+            -0.5356409674827971,
+            1.0353611728098384,
+            -0.372070481023664,
+            -1.0353611728096968,
+            1.102779415466154,
+            0.3046522383670643,
+            -1.102779415466012,
+            0.40651197857492877,
+            -0.008682476362308088
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            6,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.09001637596550374,
+            1.4419453158802467,
+            -1.571151665338381,
+            1.4219963286825847,
+            -1.6747714965958969,
+            0.927619864419825
+          ]
+        }
+      }
+    },
+    "detcoef|C|nout3_levels": {
+      "fn": "detcoef",
+      "axis": "C",
+      "probe_id": "nout3_levels",
+      "nout": 3,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            17,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.041222810485258235,
+            0.11256366435298097,
+            0.04770433702883922,
+            0.4854481845130504,
+            0.06057241818489969,
+            -0.10355478908818981,
+            0.32352672309372676,
+            -0.017159982476550255,
+            -0.05156354292010929,
+            0.47478584921075584,
+            0.1447614789427726,
+            0.026168857741342103,
+            0.4227946030426753,
+            -0.0064976471742566695,
+            -0.13575260367798261,
+            0.34506220238122365,
+            -0.07689967974870142
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            10,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.00391492130554096,
+            -0.5356409674827971,
+            1.0353611728098384,
+            -0.372070481023664,
+            -1.0353611728096968,
+            1.102779415466154,
+            0.3046522383670643,
+            -1.102779415466012,
+            0.40651197857492877,
+            -0.008682476362308088
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            6,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.09001637596550374,
+            1.4419453158802467,
+            -1.571151665338381,
+            1.4219963286825847,
+            -1.6747714965958969,
+            0.927619864419825
+          ]
+        }
+      }
+    },
+    "detcoef|E|lev_gt_max": {
+      "fn": "detcoef",
+      "axis": "E",
+      "probe_id": "lev_gt_max",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "upcoef|A|approx_1step": {
+      "fn": "upcoef",
+      "axis": "A",
+      "probe_id": "approx_1step",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            36,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.39831310344983667,
+            0.689898532495053,
+            0.5800832570036715,
+            0.5778229761340636,
+            0.46911883622545353,
+            0.3889362423857352,
+            0.8729161620974814,
+            1.205729191902653,
+            0.9088601079381392,
+            0.780713837846647,
+            -0.21407079118202071,
+            -0.9766403718022829,
+            -0.7286140730158243,
+            -0.7513761239903284,
+            -0.672856043702195,
+            -0.6214744286936693,
+            -0.8494249895430549,
+            -1.0025287194510377,
+            -0.04542444560834986,
+            0.6142004901976903,
+            0.9286741914111108,
+            1.3356308871993121,
+            0.7322911620972794,
+            0.3996595470892788,
+            0.5899297527526838,
+            0.640088837846444,
+            0.2454845640036358,
+            -0.02994572698870713,
+            -0.8692390730160268,
+            -1.5574457688037027,
+            -0.9917863988876504,
+            -0.762099428693872,
+            -0.4057084901229337,
+            -0.0832677775571045,
+            -0.06380614169916868,
+            0.0368384930858956
+          ]
+        }
+      }
+    },
+    "upcoef|A|detail_2step": {
+      "fn": "upcoef",
+      "axis": "A",
+      "probe_id": "detail_2step",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            74,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.0025764256553227247,
+            -0.004462500136939649,
+            -0.005658223444867885,
+            -0.007038925792276887,
+            0.007547994696736162,
+            0.01785640354166786,
+            -0.01733650974271982,
+            -0.040337380507971726,
+            0.03237716227803961,
+            0.07944483729970542,
+            -0.011698019795784373,
+            -0.06580747642492871,
+            -0.025649718997946942,
+            -0.010750785450043944,
+            -0.06881501281016147,
+            -0.10732882012769135,
+            0.16278508080590234,
+            0.3502024365514289,
+            -0.030524937403389588,
+            -0.2590183898506696,
+            -0.024650678519830986,
+            0.08569375776881562,
+            0.011442500830604642,
+            -0.013346489181199907,
+            -0.06341172762506946,
+            -0.10670421571379606,
+            -0.0396691643594808,
+            -0.002196288101891871,
+            0.12673534870539302,
+            0.23116068448244323,
+            -0.012447003863955183,
+            -0.16279952445688914,
+            -0.0378706899491653,
+            0.013296727767953109,
+            0.007862711171071705,
+            0.0175950031890363,
+            -0.0460579149826526,
+            -0.09004732534756302,
+            -0.0628096849858698,
+            -0.0546572753456203,
+            0.16449735733251566,
+            0.32711411474619545,
+            -0.04159285231463575,
+            -0.2679320564826885,
+            -0.0018209578486563245,
+            0.1323384798369381,
+            -0.01021522236836286,
+            -0.07862386220474406,
+            -0.03283790355331769,
+            -0.017650295346699492,
+            -0.05922989532633692,
+            -0.08559876771585724,
+            0.14714354469009866,
+            0.3104572243799625,
+            -0.018452331688246733,
+            -0.21547106923896,
+            -0.039582966475778934,
+            0.03638504957318597,
+            0.018930626082317974,
+            0.02650866982105572,
+            -0.06888763565382729,
+            -0.13669204741568583,
+            -0.04115196178690223,
+            0.010620097677924104,
+            0.14157311318215415,
+            0.2513096554594957,
+            -0.0052324778707085046,
+            -0.16363053586689252,
+            -0.06455856181889022,
+            -0.03447547493234303,
+            0.0035184045413915333,
+            0.039392593529827484,
+            0.008324634525654791,
+            -0.004806229984282804
+          ]
+        }
+      }
+    },
+    "upcoef|A|approx_len_32": {
+      "fn": "upcoef",
+      "axis": "A",
+      "probe_id": "approx_len_32",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5800832570036715,
+            0.5778229761340636,
+            0.46911883622545353,
+            0.3889362423857352,
+            0.8729161620974814,
+            1.205729191902653,
+            0.9088601079381392,
+            0.780713837846647,
+            -0.21407079118202071,
+            -0.9766403718022829,
+            -0.7286140730158243,
+            -0.7513761239903284,
+            -0.672856043702195,
+            -0.6214744286936693,
+            -0.8494249895430549,
+            -1.0025287194510377,
+            -0.04542444560834986,
+            0.6142004901976903,
+            0.9286741914111108,
+            1.3356308871993121,
+            0.7322911620972794,
+            0.3996595470892788,
+            0.5899297527526838,
+            0.640088837846444,
+            0.2454845640036358,
+            -0.02994572698870713,
+            -0.8692390730160268,
+            -1.5574457688037027,
+            -0.9917863988876504,
+            -0.762099428693872,
+            -0.4057084901229337,
+            -0.0832677775571045
+          ]
+        }
+      }
+    },
+    "upcoef|A|explicit_flt": {
+      "fn": "upcoef",
+      "axis": "A",
+      "probe_id": "explicit_flt",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5800832570036715,
+            0.5778229761340636,
+            0.46911883622545353,
+            0.3889362423857352,
+            0.8729161620974814,
+            1.205729191902653,
+            0.9088601079381392,
+            0.780713837846647,
+            -0.21407079118202071,
+            -0.9766403718022829,
+            -0.7286140730158243,
+            -0.7513761239903284,
+            -0.672856043702195,
+            -0.6214744286936693,
+            -0.8494249895430549,
+            -1.0025287194510377,
+            -0.04542444560834986,
+            0.6142004901976903,
+            0.9286741914111108,
+            1.3356308871993121,
+            0.7322911620972794,
+            0.3996595470892788,
+            0.5899297527526838,
+            0.640088837846444,
+            0.2454845640036358,
+            -0.02994572698870713,
+            -0.8692390730160268,
+            -1.5574457688037027,
+            -0.9917863988876504,
+            -0.762099428693872,
+            -0.4057084901229337,
+            -0.0832677775571045
+          ]
+        }
+      }
+    },
+    "upcoef|E|bad_type": {
+      "fn": "upcoef",
+      "axis": "E",
+      "probe_id": "bad_type",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wrcoef|A|approx_lev3": {
+      "fn": "wrcoef",
+      "axis": "A",
+      "probe_id": "approx_lev3",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6932102321844832,
+            0.7067577767584332,
+            0.500183889637043,
+            0.3525913623754516,
+            0.26398019497324576,
+            0.15956501982845622,
+            0.11413120454277385,
+            0.05289338151449391,
+            -0.024148449256555057,
+            -0.09695560891560838,
+            -0.057434612599201296,
+            -0.04801185496368847,
+            -0.06868733600904352,
+            -0.08129801830624218,
+            -0.12400693928441865,
+            -0.15865106151436412,
+            -0.1852303849961756,
+            -0.21397066478960824,
+            -0.05611979095670568,
+            0.051734133947052355,
+            0.10959110992196784,
+            0.18084472798622875,
+            0.20210139712181724,
+            0.23675470834678053,
+            0.2848046616612158,
+            0.3292649955464003,
+            0.06693760140342157,
+            -0.11318626876633607,
+            -0.21110661496337696,
+            -0.3310533290236342,
+            -0.368796519111465,
+            -0.42856607706255767
+          ]
+        }
+      }
+    },
+    "wrcoef|A|detail_lev1": {
+      "fn": "wrcoef",
+      "axis": "A",
+      "probe_id": "detail_lev1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.019916742996296956,
+            -0.04513954376901429,
+            0.08798794496119042,
+            -0.06505670987417324,
+            -0.022916162097434415,
+            -0.1318496593917367,
+            0.3982466732478591,
+            -0.24803040548183627,
+            0.06407079118223655,
+            -0.00604306056231198,
+            -0.12849270817038907,
+            -0.022503408521018675,
+            0.2728560437019325,
+            -0.15240510381767736,
+            -0.007681791643158269,
+            0.019845287086442173,
+            -0.10457555439143586,
+            -0.08151705783287959,
+            0.3784325897748873,
+            -0.2617513546883952,
+            0.11770883790276752,
+            -0.07578001457771671,
+            -0.032822971566039826,
+            -0.10740540548163444,
+            0.3545154359959341,
+            -0.20273770537653424,
+            0.012132291829812791,
+            0.033566236293001664,
+            -0.15821360111196714,
+            -0.011780103817474597,
+            0.29860170893604987,
+            -0.14941565480810443
+          ]
+        }
+      }
+    },
+    "wrcoef|A|explicit_flt": {
+      "fn": "wrcoef",
+      "axis": "A",
+      "probe_id": "explicit_flt",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.5067405515577086,
+            0.4883660357568519,
+            0.7237442090030816,
+            0.8911295541416362,
+            0.9905220711729846,
+            1.1081332115865095,
+            0.4613454135408793,
+            0.01937769375131031,
+            -0.21776994778343495,
+            -0.509798963879592,
+            -0.5496171714359962,
+            -0.6570150614627472,
+            -0.8319926339601458,
+            -0.988862285114477,
+            -0.45450363345707134,
+            -0.10535904732415646,
+            0.058571473285245174,
+            0.2721299531780752,
+            0.4455080941369642,
+            0.6296525244644243,
+            0.8245632441609713,
+            1.0165891453152005,
+            0.532609846458522,
+            0.22976559502446492,
+            0.10805639101218126,
+            -0.06218780267734743,
+            -0.4207267746833416,
+            -0.728812312899855,
+            -0.9864444173277506,
+            -1.2575954785941152,
+            -0.6694405852259387,
+            -0.3115360284538706
+          ]
+        }
+      }
+    },
+    "wrcoef|D|sum_branches_eq_x": {
+      "fn": "wrcoef",
+      "axis": "D",
+      "probe_id": "sum_branches_eq_x",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "wrcoef|E|bad_type": {
+      "fn": "wrcoef",
+      "axis": "E",
+      "probe_id": "bad_type",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wrcoef|E|lev_gt_max": {
+      "fn": "wrcoef",
+      "axis": "E",
+      "probe_id": "lev_gt_max",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wenergy|A|lev3_nout2": {
+      "fn": "wenergy",
+      "axis": "A",
+      "probe_id": "lev3_nout2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            32.65771932768474
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.863647602394218,
+            21.536452868829702,
+            41.94218020109131
+          ]
+        }
+      }
+    },
+    "wenergy|D|sum_100_pct": {
+      "fn": "wenergy",
+      "axis": "D",
+      "probe_id": "sum_100_pct",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "wenergy|E|arg1_err": {
+      "fn": "wenergy",
+      "axis": "E",
+      "probe_id": "arg1_err",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "haart|A|lev1_vec_nout2": {
+      "fn": "haart",
+      "axis": "A",
+      "probe_id": "lev1_vec_nout2",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            16,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.8009281359630093,
+            0.6229513965482777,
+            1.3603882636247357,
+            1.3009281359630096,
+            -0.8009281359630087,
+            -1.1532814824381885,
+            -0.830058177734825,
+            -1.3009281359630094,
+            0.2705980500730981,
+            1.6836115683280994,
+            0.830058177734825,
+            0.7705980500730981,
+            0.259732035816812,
+            -1.6836115683280992,
+            -1.3603882636247364,
+            -0.24026796418318838
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            16,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.047600001460847814,
+            -0.16491656909575814,
+            0.15830673560760508,
+            -0.5476000014608475,
+            -0.5887961016070451,
+            0.05885055191777575,
+            -0.264372752785587,
+            -0.08879610160704549,
+            0.48273008442906373,
+            -0.16491656909575772,
+            -0.37202335028230543,
+            -0.017269915570937676,
+            -0.5887961016070454,
+            -0.4714795339721342,
+            0.26595733310432407,
+            -0.08879610160704407
+          ]
+        }
+      }
+    },
+    "haart|A|full_default": {
+      "fn": "haart",
+      "axis": "A",
+      "probe_id": "full_default",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0
+          ]
+        },
+        "y2": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y2{1}": {
+          "class": "double",
+          "size": [
+            8,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.047600001460847814,
+            -0.16491656909575814,
+            0.15830673560760508,
+            -0.5476000014608475,
+            -0.5887961016070451,
+            0.05885055191777575,
+            -0.264372752785587,
+            -0.08879610160704549
+          ]
+        },
+        "y2{2}": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.1258485593336278,
+            -0.04204465947982437,
+            -0.2491514406663727,
+            -0.3329553405201755
+          ]
+        },
+        "y2{3}": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6187184335382292,
+            -0.08838834764831859
+          ]
+        },
+        "y2{4}": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -2.8886697460629245
+          ]
+        }
+      }
+    },
+    "haart|B|integer_flag": {
+      "fn": "haart",
+      "axis": "B",
+      "probe_id": "integer_flag",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            8.0,
+            6.0
+          ]
+        },
+        "y2": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y2{1}": {
+          "class": "double",
+          "size": [
+            4,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            2.0,
+            -2.0,
+            0.0
+          ]
+        },
+        "y2{2}": {
+          "class": "double",
+          "size": [
+            2,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            6.0,
+            -2.0
+          ]
+        }
+      }
+    },
+    "haart|D|matrix_cols": {
+      "fn": "haart",
+      "axis": "D",
+      "probe_id": "matrix_cols",
+      "nout": 2,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0068348730314622,
+            1.8818348730314625,
+            -2.763669746062924,
+            -3.0136697460629245
+          ]
+        },
+        "y2": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y2{1}": {
+          "class": "double",
+          "size": [
+            4,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.047600001460847814,
+            -0.16491656909575814,
+            0.15830673560760508,
+            -0.5476000014608475,
+            -1.1775922032140902,
+            0.1177011038355515,
+            -0.528745505571174,
+            -0.17759220321409097
+          ]
+        },
+        "y2{2}": {
+          "class": "double",
+          "size": [
+            2,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.1258485593336278,
+            -0.04204465947982437,
+            -0.4983028813327454,
+            -0.665910681040351
+          ]
+        }
+      }
+    },
+    "haart|E|lev_too_high": {
+      "fn": "haart",
+      "axis": "E",
+      "probe_id": "lev_too_high",
+      "nout": 2,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "ihaart|A|lev1_roundtrip": {
+      "fn": "ihaart",
+      "axis": "A",
+      "probe_id": "lev1_roundtrip",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6,
+            0.5326834323650899,
+            0.5571067811865476,
+            0.32387953251128676,
+            0.8499999999999999,
+            1.0738795325112869,
+            1.3071067811865476,
+            0.5326834323650903,
+            -0.14999999999999952,
+            -0.9826834323650897,
+            -0.8571067811865474,
+            -0.7738795325112869,
+            -0.39999999999999997,
+            -0.7738795325112866,
+            -0.8571067811865472,
+            -0.9826834323650903,
+            -0.150000000000001,
+            0.5326834323650902,
+            1.3071067811865476,
+            1.0738795325112873,
+            0.8499999999999998,
+            0.32387953251128676,
+            0.5571067811865476,
+            0.5326834323650892,
+            0.6000000000000003,
+            -0.23268343236509026,
+            -0.8571067811865478,
+            -1.5238795325112866,
+            -1.1500000000000008,
+            -0.7738795325112868,
+            -0.10710678118654846,
+            -0.23268343236508957
+          ]
+        }
+      }
+    },
+    "ihaart|A|full_roundtrip": {
+      "fn": "ihaart",
+      "axis": "A",
+      "probe_id": "full_roundtrip",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            16,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6,
+            0.5326834323650899,
+            0.5571067811865476,
+            0.32387953251128676,
+            0.8499999999999999,
+            1.0738795325112869,
+            1.3071067811865476,
+            0.5326834323650903,
+            -0.14999999999999963,
+            -0.9826834323650897,
+            -0.8571067811865476,
+            -0.7738795325112872,
+            -0.4000000000000001,
+            -0.7738795325112866,
+            -0.8571067811865474,
+            -0.9826834323650905
+          ]
+        }
+      }
+    },
+    "ihaart|A|partial_level": {
+      "fn": "ihaart",
+      "axis": "A",
+      "probe_id": "partial_level",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            16,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.503417436515731,
+            0.503417436515731,
+            0.503417436515731,
+            0.503417436515731,
+            0.9409174365157311,
+            0.9409174365157311,
+            0.9409174365157311,
+            0.9409174365157311,
+            -0.690917436515731,
+            -0.690917436515731,
+            -0.690917436515731,
+            -0.690917436515731,
+            -0.7534174365157311,
+            -0.7534174365157311,
+            -0.7534174365157311,
+            -0.7534174365157311
+          ]
+        }
+      }
+    },
+    "ihaart|B|integer_flag": {
+      "fn": "ihaart",
+      "axis": "B",
+      "probe_id": "integer_flag",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            8,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0,
+            6.0,
+            10.0,
+            12.0,
+            8.0,
+            6.0,
+            5.0,
+            5.0
+          ]
+        }
+      }
+    },
+    "ihaart|E|arg1_err": {
+      "fn": "ihaart",
+      "axis": "E",
+      "probe_id": "arg1_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wpdec|A|lev2_db2_unbox": {
+      "fn": "wpdec",
+      "axis": "A",
+      "probe_id": "lev2_db2_unbox",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            17,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.8247281366933312,
+            0.8183350969724541,
+            0.591544473623397,
+            1.5328818745934631,
+            1.1704294883312525,
+            -0.9864429980028935,
+            -1.050823800394318,
+            -0.9054946467909019,
+            -1.338537389362501,
+            0.5271636712315806,
+            1.6782110281968798,
+            0.7373867457596538,
+            0.8792580625911866,
+            0.1002235565709805,
+            -1.8463189292281377,
+            -1.1966660725309721,
+            -0.2846660149873583
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            17,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.04122281048528058,
+            0.11256366435306753,
+            0.047704337028841054,
+            0.4854481845127744,
+            0.060572418184971465,
+            -0.10355478908799597,
+            0.3235267230935437,
+            -0.017159982476433848,
+            -0.05156354291994533,
+            0.4747858492104859,
+            0.14476147894279606,
+            0.02616885774146148,
+            0.4227946030424352,
+            -0.006497647174146387,
+            -0.1357526036778054,
+            0.3450622023810017,
+            -0.07689967974859721
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6000000000000604,
+            0.532683432365201,
+            0.5571067811868751,
+            0.32387953251168805,
+            0.8499999999996883,
+            1.0738795325101704,
+            1.307106781185162,
+            0.5326834323643758,
+            -0.14999999999956892,
+            -0.9826834323639447,
+            -0.8571067811855921,
+            -0.773879532511032,
+            -0.40000000000011904,
+            -0.7738795325110317,
+            -0.8571067811855922,
+            -0.9826834323639455,
+            -0.14999999999957053,
+            0.5326834323643759,
+            1.307106781185162,
+            1.0738795325101713,
+            0.8499999999996883,
+            0.32387953251146245,
+            0.5571067811864535,
+            0.5326834323643748,
+            0.5999999999991394,
+            -0.23268343236523692,
+            -0.857106781185593,
+            -1.5238795325097405,
+            -1.1499999999988586,
+            -0.7738795325110115,
+            -0.10710678118728378,
+            -0.23268343236580105
+          ]
+        },
+        "y1{4}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "wpdec|B|logenergy_ent": {
+      "fn": "wpdec",
+      "axis": "B",
+      "probe_id": "logenergy_ent",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            8,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0068348730314622,
+            1.8818348730314625,
+            -1.3818348730314618,
+            -1.5068348730314622,
+            1.3818348730314622,
+            1.1318348730314616,
+            -1.0068348730314625,
+            -1.131834873031463
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            8,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.08295534052017534,
+            -0.4991514406663722,
+            0.45795534052017534,
+            0.12415144066637172,
+            -0.4579553405201757,
+            0.2508485593336273,
+            0.08295534052017602,
+            -0.25084855933362765
+          ]
+        },
+        "y1{3}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "wpdec|B|threshold_ent": {
+      "fn": "wpdec",
+      "axis": "B",
+      "probe_id": "threshold_ent",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            10,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.1640814353128839,
+            1.0170853089061629,
+            1.9579744322178978,
+            -0.37825769655968855,
+            -1.6332149057992853,
+            0.07525293335018021,
+            1.611460142590181,
+            0.2495065930684316,
+            -1.9197018970702469,
+            -0.4049050016709387
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            10,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            -0.04368717244758207,
+            -0.22511309304175972,
+            -0.014300691312574039,
+            0.29429553695246946,
+            -0.31045883510603933,
+            0.008709226257038485,
+            0.3322135983151436,
+            -0.33346875267565185,
+            -0.0869640396404097,
+            0.38140177354539906
+          ]
+        },
+        "y1{3}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "wpdec|D|row_input_rec": {
+      "fn": "wpdec",
+      "axis": "D",
+      "probe_id": "row_input_rec",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.8247281366933312,
+            0.8183350969724541,
+            0.591544473623397,
+            1.5328818745934631,
+            1.1704294883312525,
+            -0.9864429980028935,
+            -1.050823800394318,
+            -0.9054946467909019,
+            -1.338537389362501,
+            0.5271636712315806,
+            1.6782110281968798,
+            0.7373867457596538,
+            0.8792580625911866,
+            0.1002235565709805,
+            -1.8463189292281377,
+            -1.1966660725309721,
+            -0.2846660149873583
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.04122281048528058,
+            0.11256366435306753,
+            0.047704337028841054,
+            0.4854481845127744,
+            0.060572418184971465,
+            -0.10355478908799597,
+            0.3235267230935437,
+            -0.017159982476433848,
+            -0.05156354291994533,
+            0.4747858492104859,
+            0.14476147894279606,
+            0.02616885774146148,
+            0.4227946030424352,
+            -0.006497647174146387,
+            -0.1357526036778054,
+            0.3450622023810017,
+            -0.07689967974859721
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            1,
+            32
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6000000000000604,
+            0.532683432365201,
+            0.5571067811868751,
+            0.32387953251168805,
+            0.8499999999996883,
+            1.0738795325101704,
+            1.307106781185162,
+            0.5326834323643758,
+            -0.14999999999956892,
+            -0.9826834323639447,
+            -0.8571067811855921,
+            -0.773879532511032,
+            -0.40000000000011904,
+            -0.7738795325110317,
+            -0.8571067811855922,
+            -0.9826834323639455,
+            -0.14999999999957053,
+            0.5326834323643759,
+            1.307106781185162,
+            1.0738795325101713,
+            0.8499999999996883,
+            0.32387953251146245,
+            0.5571067811864535,
+            0.5326834323643748,
+            0.5999999999991394,
+            -0.23268343236523692,
+            -0.857106781185593,
+            -1.5238795325097405,
+            -1.1499999999988586,
+            -0.7738795325110115,
+            -0.10710678118728378,
+            -0.23268343236580105
+          ]
+        },
+        "y1{4}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "wpdec|E|bad_wname": {
+      "fn": "wpdec",
+      "axis": "E",
+      "probe_id": "bad_wname",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wpdec|E|neg_lev_err": {
+      "fn": "wpdec",
+      "axis": "E",
+      "probe_id": "neg_lev_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wpcoef|A|root_def_node0": {
+      "fn": "wpcoef",
+      "axis": "A",
+      "probe_id": "root_def_node0",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6000000000000604,
+            0.532683432365201,
+            0.5571067811868751,
+            0.32387953251168805,
+            0.8499999999996883,
+            1.0738795325101704,
+            1.307106781185162,
+            0.5326834323643758,
+            -0.14999999999956892,
+            -0.9826834323639447,
+            -0.8571067811855921,
+            -0.773879532511032,
+            -0.40000000000011904,
+            -0.7738795325110317,
+            -0.8571067811855922,
+            -0.9826834323639455,
+            -0.14999999999957053,
+            0.5326834323643759,
+            1.307106781185162,
+            1.0738795325101713,
+            0.8499999999996883,
+            0.32387953251146245,
+            0.5571067811864535,
+            0.5326834323643748,
+            0.5999999999991394,
+            -0.23268343236523692,
+            -0.857106781185593,
+            -1.5238795325097405,
+            -1.1499999999988586,
+            -0.7738795325110115,
+            -0.10710678118728378,
+            -0.23268343236580105
+          ]
+        }
+      }
+    },
+    "wpcoef|A|linear_node_1": {
+      "fn": "wpcoef",
+      "axis": "A",
+      "probe_id": "linear_node_1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            17,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.8247281366933312,
+            0.8183350969724541,
+            0.591544473623397,
+            1.5328818745934631,
+            1.1704294883312525,
+            -0.9864429980028935,
+            -1.050823800394318,
+            -0.9054946467909019,
+            -1.338537389362501,
+            0.5271636712315806,
+            1.6782110281968798,
+            0.7373867457596538,
+            0.8792580625911866,
+            0.1002235565709805,
+            -1.8463189292281377,
+            -1.1966660725309721,
+            -0.2846660149873583
+          ]
+        }
+      }
+    },
+    "wpcoef|A|dep_pos_2_1": {
+      "fn": "wpcoef",
+      "axis": "A",
+      "probe_id": "dep_pos_2_1",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            10,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.00391492130554096,
+            -0.5356409674827971,
+            1.0353611728098384,
+            -0.372070481023664,
+            -1.0353611728096968,
+            1.102779415466154,
+            0.3046522383670643,
+            -1.102779415466012,
+            0.40651197857492877,
+            -0.008682476362308088
+          ]
+        }
+      }
+    },
+    "wpcoef|E|arg0_err": {
+      "fn": "wpcoef",
+      "axis": "E",
+      "probe_id": "arg0_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wprec|A|rec_lev2_db2": {
+      "fn": "wprec",
+      "axis": "A",
+      "probe_id": "rec_lev2_db2",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6000000000000604,
+            0.532683432365201,
+            0.5571067811868751,
+            0.32387953251168805,
+            0.8499999999996883,
+            1.0738795325101704,
+            1.307106781185162,
+            0.5326834323643758,
+            -0.14999999999956892,
+            -0.9826834323639447,
+            -0.8571067811855921,
+            -0.773879532511032,
+            -0.40000000000011904,
+            -0.7738795325110317,
+            -0.8571067811855922,
+            -0.9826834323639455,
+            -0.14999999999957053,
+            0.5326834323643759,
+            1.307106781185162,
+            1.0738795325101713,
+            0.8499999999996883,
+            0.32387953251146245,
+            0.5571067811864535,
+            0.5326834323643748,
+            0.5999999999991394,
+            -0.23268343236523692,
+            -0.857106781185593,
+            -1.5238795325097405,
+            -1.1499999999988586,
+            -0.7738795325110115,
+            -0.10710678118728378,
+            -0.23268343236580105
+          ]
+        }
+      }
+    },
+    "wprec|D|exact_err_lt_tol": {
+      "fn": "wprec",
+      "axis": "D",
+      "probe_id": "exact_err_lt_tol",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "wprec|E|non_tree_err": {
+      "fn": "wprec",
+      "axis": "E",
+      "probe_id": "non_tree_err",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "wpsplt|A|split_node_1_0": {
+      "fn": "wpsplt",
+      "axis": "A",
+      "probe_id": "split_node_1_0",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            10,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.1640814353128839,
+            1.0170853089061629,
+            1.9579744322178978,
+            -0.37825769655968855,
+            -1.6332149057992853,
+            0.07525293335018021,
+            1.611460142590181,
+            0.2495065930684316,
+            -1.9197018970702469,
+            -0.4049050016709387
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            10,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.00391492130554096,
+            -0.5356409674827971,
+            1.0353611728098384,
+            -0.372070481023664,
+            -1.0353611728096968,
+            1.102779415466154,
+            0.3046522383670643,
+            -1.102779415466012,
+            0.40651197857492877,
+            -0.008682476362308088
+          ]
+        },
+        "y1{3}": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6000000000000529,
+            0.5326834323652312,
+            0.5571067811868029,
+            0.3238795325117303,
+            0.849999999999651,
+            1.0738795325101096,
+            1.3071067811854022,
+            0.5326834323642585,
+            -0.14999999999960387,
+            -0.9826834323638666,
+            -0.857106781185778,
+            -0.7738795325109795,
+            -0.39999999999995084,
+            -0.7738795325110941,
+            -0.8571067811856684,
+            -0.9826834323638526,
+            -0.14999999999974262,
+            0.5326834323643946,
+            1.3071067811853907,
+            1.0738795325100463,
+            0.8499999999996842,
+            0.32387953251150053,
+            0.5571067811863225,
+            0.5326834323643785,
+            0.5999999999993546,
+            -0.23268343236532815,
+            -0.8571067811856623,
+            -1.5238795325096477,
+            -1.1499999999990358,
+            -0.7738795325109756,
+            -0.10710678118708467,
+            -0.23268343236588487
+          ]
+        },
+        "y1{4}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "wpsplt|C|nout3_ca_cd": {
+      "fn": "wpsplt",
+      "axis": "C",
+      "probe_id": "nout3_ca_cd",
+      "nout": 3,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "double",
+          "size": [
+            10,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.1640814353128839,
+            1.0170853089061629,
+            1.9579744322178978,
+            -0.37825769655968855,
+            -1.6332149057992853,
+            0.07525293335018021,
+            1.611460142590181,
+            0.2495065930684316,
+            -1.9197018970702469,
+            -0.4049050016709387
+          ]
+        },
+        "y2": {
+          "class": "double",
+          "size": [
+            10,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.00391492130554096,
+            -0.5356409674827971,
+            1.0353611728098384,
+            -0.372070481023664,
+            -1.0353611728096968,
+            1.102779415466154,
+            0.3046522383670643,
+            -1.102779415466012,
+            0.40651197857492877,
+            -0.008682476362308088
+          ]
+        },
+        "y3": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6000000000000529,
+            0.5326834323652312,
+            0.5571067811868029,
+            0.3238795325117303,
+            0.849999999999651,
+            1.0738795325101096,
+            1.3071067811854022,
+            0.5326834323642585,
+            -0.14999999999960387,
+            -0.9826834323638666,
+            -0.857106781185778,
+            -0.7738795325109795,
+            -0.39999999999995084,
+            -0.7738795325110941,
+            -0.8571067811856684,
+            -0.9826834323638526,
+            -0.14999999999974262,
+            0.5326834323643946,
+            1.3071067811853907,
+            1.0738795325100463,
+            0.8499999999996842,
+            0.32387953251150053,
+            0.5571067811863225,
+            0.5326834323643785,
+            0.5999999999993546,
+            -0.23268343236532815,
+            -0.8571067811856623,
+            -1.5238795325096477,
+            -1.1499999999990358,
+            -0.7738795325109756,
+            -0.10710678118708467,
+            -0.23268343236588487
+          ]
+        }
+      }
+    },
+    "wpsplt|E|bad_node": {
+      "fn": "wpsplt",
+      "axis": "E",
+      "probe_id": "bad_node",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    },
+    "besttree|A|lev2_shannon": {
+      "fn": "besttree",
+      "axis": "A",
+      "probe_id": "lev2_shannon",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6000000000000604,
+            0.532683432365201,
+            0.5571067811868751,
+            0.32387953251168805,
+            0.8499999999996883,
+            1.0738795325101704,
+            1.307106781185162,
+            0.5326834323643758,
+            -0.14999999999956892,
+            -0.9826834323639447,
+            -0.8571067811855921,
+            -0.773879532511032,
+            -0.40000000000011904,
+            -0.7738795325110317,
+            -0.8571067811855922,
+            -0.9826834323639455,
+            -0.14999999999957053,
+            0.5326834323643759,
+            1.307106781185162,
+            1.0738795325101713,
+            0.8499999999996883,
+            0.32387953251146245,
+            0.5571067811864535,
+            0.5326834323643748,
+            0.5999999999991394,
+            -0.23268343236523692,
+            -0.857106781185593,
+            -1.5238795325097405,
+            -1.1499999999988586,
+            -0.7738795325110115,
+            -0.10710678118728378,
+            -0.23268343236580105
+          ]
+        },
+        "y1{2}": {
+          "class": "double",
+          "size": [
+            32,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.6000000000000604,
+            0.532683432365201,
+            0.5571067811868751,
+            0.32387953251168805,
+            0.8499999999996883,
+            1.0738795325101704,
+            1.307106781185162,
+            0.5326834323643758,
+            -0.14999999999956892,
+            -0.9826834323639447,
+            -0.8571067811855921,
+            -0.773879532511032,
+            -0.40000000000011904,
+            -0.7738795325110317,
+            -0.8571067811855922,
+            -0.9826834323639455,
+            -0.14999999999957053,
+            0.5326834323643759,
+            1.307106781185162,
+            1.0738795325101713,
+            0.8499999999996883,
+            0.32387953251146245,
+            0.5571067811864535,
+            0.5326834323643748,
+            0.5999999999991394,
+            -0.23268343236523692,
+            -0.857106781185593,
+            -1.5238795325097405,
+            -1.1499999999988586,
+            -0.7738795325110115,
+            -0.10710678118728378,
+            -0.23268343236580105
+          ]
+        },
+        "y1{3}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "besttree|C|nout2_ent": {
+      "fn": "besttree",
+      "axis": "C",
+      "probe_id": "nout2_ent",
+      "nout": 1,
+      "tol": 1e-11,
+      "expect": "ok",
+      "vars": {
+        "y1": {
+          "class": "cell",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "cell"
+        },
+        "y1{1}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "y1{2}": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        }
+      }
+    },
+    "besttree|E|non_tree": {
+      "fn": "besttree",
+      "axis": "E",
+      "probe_id": "non_tree",
+      "nout": 1,
+      "tol": 0.0,
+      "expect": "error",
+      "vars": {}
+    }
+  }
+}

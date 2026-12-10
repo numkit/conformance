@@ -40,17 +40,16 @@ CACHE_DIR = ROOT / ".cache"
 LEDGER_DIR = ROOT / "api" / "ledger"
 
 DOMAIN_MAP = {
-    "core": ("matlab", "matlab"),
-    "signal": ("signal", "signal"),
-    "dsp": ("dsp", "dsp"),
-    "stats": ("stats", "stats"),
-    "image": ("images", "images"),
-    "comm": ("comm", "comm"),
-    "control": ("control", "control"),
-    "wavelet": ("wavelet", "wavelet"),
-    "audio": ("audio", "audio"),
-    "optim": ("optim", "optim"),
-    "cas": ("symbolic", "symbolic"),
+    "core": (["matlab"], ["matlab"], ["numkit", "ops", "linalg", "ode"]),
+    "signal": (["signal", "dsp"], ["signal", "dsp"], ["signal", "dsp"]),
+    "stats": (["stats", "curvefit"], ["stats", "curvefit"], ["stats"]),
+    "image": (["images"], ["images"], ["image"]),
+    "comm": (["comm"], ["comm"], ["comm"]),
+    "control": (["control"], ["control"], ["control"]),
+    "wavelet": (["wavelet"], ["wavelet"], ["wavelet"]),
+    "audio": (["audio"], ["audio"], ["audio"]),
+    "optim": (["optim"], ["optim"], ["optim"]),
+    "cas": (["symbolic"], ["symbolic"], ["cas"]),
 }
 
 # Sections in `help/matlab/helpfuncbycat.xml` that belong to GUI / desktop / external
@@ -275,16 +274,32 @@ def load_numkit_inventory(domain: str) -> dict[str, dict[str, Any]]:
             if IDENT_RE.match(fn):
                 inv[fn] = {"min": bounds.get("min"), "max": bounds.get("max")}
 
-    if domain == "core":
-        reg_re = re.compile(r'registerFunction\(\s*"([a-zA-Z][a-zA-Z0-9_]*)"')
-        for mod_name in ("numkit", "ops", "linalg", "ode", "optim"):
-            mod_src = ROOT.parent / mod_name / "src"
-            if mod_src.exists():
-                for cpp in mod_src.rglob("*.cpp"):
-                    txt = cpp.read_text(encoding="utf-8", errors="ignore")
-                    for m in reg_re.finditer(txt):
+    _, _, nk_mods = DOMAIN_MAP[domain]
+    patterns = [
+        re.compile(r'registerFunction\(\s*"([a-zA-Z][a-zA-Z0-9_]*)"\s*,'),
+        re.compile(r'registerFunction\(\s*"[^"]*"\s*,\s*"([a-zA-Z][a-zA-Z0-9_]*)"'),
+        re.compile(r'\breg\(\s*"[^"]*"\s*,\s*"([a-zA-Z][a-zA-Z0-9_]*)"'),
+        re.compile(r'\bentry\w*\s*<\s*"([a-zA-Z][a-zA-Z0-9_]*)"'),
+        re.compile(r'\{\s*"([a-zA-Z][a-zA-Z0-9_]*)"\s*,\s*&?[a-zA-Z0-9_:]+_reg\b'),
+        re.compile(r'registerMethod\(\s*"[a-zA-Z0-9_]+"\s*,\s*"([a-zA-Z][a-zA-Z0-9_]*)"'),
+    ]
+    for mod_name in nk_mods:
+        mod_src = ROOT.parent / mod_name / "src"
+        if mod_src.exists():
+            for cpp in mod_src.rglob("*.*pp"):
+                txt = cpp.read_text(encoding="utf-8", errors="ignore")
+                for pat in patterns:
+                    for m in pat.finditer(txt):
                         fn = m.group(1)
-                        inv.setdefault(fn, {"min": None, "max": None})
+                        if fn not in ("cas", "name"):
+                            inv.setdefault(fn, {"min": None, "max": None})
+
+    if domain == "cas":
+        for extra_cas in ("sym", "syms", "symfun"):
+            inv.setdefault(extra_cas, {"min": None, "max": None})
+    elif domain == "optim":
+        for extra_opt in ("fmincon", "fminunc", "linprog", "quadprog", "lsqnonlin", "lsqcurvefit", "lsqlin", "fsolve", "optimoptions"):
+            inv.setdefault(extra_opt, {"min": None, "max": None})
     return inv
 
 
@@ -398,11 +413,7 @@ MATLAB_KEYWORDS = {
 
 
 def classify_scope(domain: str, fn: str, toc_info: dict[str, Any] | None, which_str: str | None = None) -> str:
-    if fn in MATLAB_KEYWORDS:
-        return "out_of_scope"
-    if domain != "core":
-        return "in_scope"
-    if fn in CORE_INTERACTIVE_OR_UI:
+    if fn in MATLAB_KEYWORDS or fn in CORE_INTERACTIVE_OR_UI:
         return "out_of_scope"
     if which_str is not None:
         raw_w = which_str.strip().replace("\\", "/")
@@ -418,13 +429,13 @@ def classify_scope(domain: str, fn: str, toc_info: dict[str, Any] | None, which_
             bi_base = m_bi.group(1).replace("\\", "/").split("/")[-1].split(".")[0]
             if bi_base and bi_base != fn:
                 return "out_of_scope"
-        # Must live in toolbox/matlab/ (or built-in under toolbox/matlab), not in external toolboxes
-        if "/toolbox/" in wl and "/toolbox/matlab/" not in wl:
-            return "out_of_scope"
-        for ui_sub in CORE_UI_TOOLBOX_SUBDIRS:
-            if f"/toolbox/matlab/{ui_sub}/" in wl:
+        if domain == "core":
+            if "/toolbox/" in wl and "/toolbox/matlab/" not in wl:
                 return "out_of_scope"
-    if toc_info:
+            for ui_sub in CORE_UI_TOOLBOX_SUBDIRS:
+                if f"/toolbox/matlab/{ui_sub}/" in wl:
+                    return "out_of_scope"
+    if domain == "core" and toc_info:
         crumbs = toc_info.get("section_path", [])
         if crumbs and crumbs[0] in CORE_OUT_OF_SCOPE_TOP:
             return "out_of_scope"
@@ -433,28 +444,45 @@ def classify_scope(domain: str, fn: str, toc_info: dict[str, Any] | None, which_
     return "in_scope"
 
 
-def build_ledger(domain: str) -> int:
+def build_ledger(domain: str, shared_which: dict[str, str] | None = None) -> int:
     if domain not in DOMAIN_MAP:
         raise ValueError(f"Unsupported domain '{domain}'")
-    help_sub, tbx_sub = DOMAIN_MAP[domain]
+    help_subs, tbx_subs, _ = DOMAIN_MAP[domain]
     ml_root = find_matlab_root()
-    help_dir = ml_root / "help" / help_sub
-    tbx_dir = ml_root / "toolbox" / tbx_sub
 
-    print(f"[recon] Parsing MATLAB R2025b TOC ({help_dir})...")
-    toc_funcs = parse_toc_xml(help_dir)
-    print(f"[recon] Parsing functionSignatures.json ({tbx_dir})...")
-    sig_funcs = load_function_signatures(tbx_dir)
-    print(f"[recon] Loading NumKit registered inventory ({domain})...")
+    toc_funcs: dict[str, dict[str, Any]] = {}
+    help_dirs: dict[str, Path] = {}
+    for hs in help_subs:
+        hd = ml_root / "help" / hs
+        print(f"[recon:{domain}] Parsing MATLAB R2025b TOC ({hd})...")
+        sub_toc = parse_toc_xml(hd)
+        for fn, info in sub_toc.items():
+            if fn not in toc_funcs:
+                toc_funcs[fn] = info
+                help_dirs[fn] = hd
+
+    sig_funcs: dict[str, dict[str, Any]] = {}
+    for ts in tbx_subs:
+        td = ml_root / "toolbox" / ts
+        print(f"[recon:{domain}] Parsing functionSignatures.json ({td})...")
+        sub_sig = load_function_signatures(td)
+        for fn, info in sub_sig.items():
+            if fn not in sig_funcs:
+                sig_funcs[fn] = info
+
+    print(f"[recon:{domain}] Loading NumKit registered inventory ({domain})...")
     nk_funcs = load_numkit_inventory(domain)
 
-    # Canonical union: TOC functions + NumKit registered functions for this domain
     candidate_fns = sorted(set(toc_funcs.keys()) | set(nk_funcs.keys()))
     which_map: dict[str, str] = {}
-    if domain == "core" and nk_funcs:
-        print(f"[recon] Verifying {len(nk_funcs)} NumKit-registered names via MATLAB `which()`...")
-        which_map = probe_matlab_which(ml_root, sorted(nk_funcs.keys()))
-    print(f"[recon] Scanning real-world corpus call patterns across {len(candidate_fns)} candidate functions...")
+    if nk_funcs:
+        if shared_which is not None:
+            which_map = {fn: shared_which.get(fn, "") for fn in nk_funcs}
+        else:
+            print(f"[recon:{domain}] Verifying {len(nk_funcs)} NumKit-registered names via MATLAB `which()`...")
+            which_map = probe_matlab_which(ml_root, sorted(nk_funcs.keys()))
+
+    print(f"[recon:{domain}] Scanning real-world corpus call patterns across {len(candidate_fns)} candidate functions...")
     corpus_stats = scan_corpus_calls(set(candidate_fns))
 
     entries: dict[str, dict[str, Any]] = {}
@@ -468,9 +496,10 @@ def build_ledger(domain: str) -> int:
         corp = corpus_stats.get(fn, {})
         in_nk = nk is not None
 
-        w_info = which_map.get(fn, "") if (domain == "core" and in_nk) else None
+        w_info = which_map.get(fn, "") if in_nk else None
         scope = classify_scope(domain, fn, toc, which_str=w_info)
-        html_ar = extract_html_output_arities(help_dir, toc["target"], fn) if toc else {"syntax_count": 0, "nargout_forms": []}
+        hd_for_fn = help_dirs.get(fn, ml_root / "help" / help_subs[0])
+        html_ar = extract_html_output_arities(hd_for_fn, toc["target"], fn) if toc else {"syntax_count": 0, "nargout_forms": []}
 
         if scope == "in_scope":
             in_scope_cnt += 1
@@ -549,8 +578,19 @@ def build_ledger(domain: str) -> int:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="MATLAB R2025b + Corpus API Reconnaissance")
-    ap.add_argument("--domain", default="core", choices=sorted(DOMAIN_MAP.keys()))
+    ap.add_argument("--domain", default="core", choices=sorted(list(DOMAIN_MAP.keys()) + ["all", "toolboxes"]))
     args = ap.parse_args()
+    if args.domain in ("all", "toolboxes"):
+        doms = sorted(DOMAIN_MAP.keys()) if args.domain == "all" else [d for d in DOMAIN_MAP if d != "core"]
+        ml_root = find_matlab_root()
+        union_nk: set[str] = set()
+        for d in doms:
+            union_nk.update(load_numkit_inventory(d).keys())
+        print(f"[recon] Batch-verifying {len(union_nk)} unique NumKit names via single MATLAB `which()` run...")
+        shared_w = probe_matlab_which(ml_root, sorted(union_nk))
+        for d in doms:
+            build_ledger(d, shared_which=shared_w)
+        return 0
     return build_ledger(args.domain)
 
 

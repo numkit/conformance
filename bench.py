@@ -44,7 +44,13 @@ if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
 ROOT = Path(__file__).resolve().parent
 BENCH_DIR = ROOT / "bench"
 BENCHMARKS_DIR = ROOT / "benchmarks"
-DEFAULT_BASELINE = BENCHMARKS_DIR / "matlab_r2025b.json"
+DEFAULT_BASELINE_CORE = BENCHMARKS_DIR / "matlab_r2025b.json"
+DEFAULT_BASELINE_TOOLBOXES = BENCHMARKS_DIR / "matlab_r2025b_toolboxes.json"
+
+SUITE_SCRIPTS = {
+    "core": ("core_perf", DEFAULT_BASELINE_CORE),
+    "toolboxes": ("toolbox_perf", DEFAULT_BASELINE_TOOLBOXES),
+}
 
 TIERS = ("S", "M", "L")
 CHK_TOL = 1e-6
@@ -65,13 +71,14 @@ def run_perf_script(
     exe: str,
     filter_sub: str,
     tier_mask: list[bool],
-    timeout_s: int = 360,
+    suite: str = "core",
+    timeout_s: int = 480,
 ) -> tuple[dict[str, dict[str, Any]], float]:
     mask_lit = "[" + ", ".join("true" if b else "false" for b in tier_mask) + "]"
-    driver_lines = [
-        f"addpath({m_quote(str(BENCH_DIR))});",
-        f"core_perf({m_quote(filter_sub)}, {mask_lit});",
-    ]
+    script_names = ["core_perf", "toolbox_perf"] if suite == "all" else [SUITE_SCRIPTS[suite][0]]
+    driver_lines = [f"addpath({m_quote(str(BENCH_DIR))});"]
+    for sname in script_names:
+        driver_lines.append(f"{sname}({m_quote(filter_sub)}, {mask_lit});")
     driver_src = "\n".join(driver_lines) + "\n"
 
     with tempfile.TemporaryDirectory(prefix="nk_perf_") as td:
@@ -320,12 +327,35 @@ def render_comparison(
     return 0
 
 
+def load_suite_baseline(suite: str, explicit_baseline: str | None) -> tuple[dict[str, Any] | None, Path]:
+    if explicit_baseline:
+        p = Path(explicit_baseline)
+        return (json.loads(p.read_text(encoding="utf-8")) if p.exists() else None), p
+    if suite in SUITE_SCRIPTS:
+        p = SUITE_SCRIPTS[suite][1]
+        return (json.loads(p.read_text(encoding="utf-8")) if p.exists() else None), p
+    # suite == "all": merge core + toolboxes baselines
+    merged_ops: dict[str, Any] = {}
+    meta: dict[str, Any] | None = None
+    for _, p in SUITE_SCRIPTS.values():
+        if p.exists():
+            d = json.loads(p.read_text(encoding="utf-8"))
+            if meta is None:
+                meta = dict(d)
+            merged_ops.update(d.get("operations", {}))
+    if meta is None:
+        return None, DEFAULT_BASELINE_CORE
+    meta["operations"] = merged_ops
+    return meta, DEFAULT_BASELINE_CORE
+
+
 def main() -> int:
-    ap = argparse.ArgumentParser(description="NumKit Multi-Size Atomic Core Performance Benchmark")
+    ap = argparse.ArgumentParser(description="NumKit Multi-Size Atomic Core & Toolbox Performance Benchmark")
+    ap.add_argument("--suite", choices=("core", "toolboxes", "all"), default="core", help="Benchmark suite (default: core)")
     ap.add_argument("--record-baseline", action="store_true", help="Record MATLAB R2025b baseline JSON")
     ap.add_argument("--engine", choices=("nk", "matlab"), default="nk", help="Target engine to benchmark")
     ap.add_argument("--exe", help="Explicit engine executable path")
-    ap.add_argument("--baseline", default=str(DEFAULT_BASELINE), help="Baseline JSON path")
+    ap.add_argument("--baseline", default=None, help="Explicit baseline JSON path override")
     ap.add_argument("--filter", default="", help="Substring filter on 'category/op'")
     ap.add_argument("--tiers", default="S,M,L", help="Comma-separated size tiers (S,M,L)")
     ap.add_argument("--metric", choices=("median", "min"), default="median", help="Statistic to compare (median or min)")
@@ -343,29 +373,31 @@ def main() -> int:
 
     if args.record_baseline:
         matlab_exe = find_matlab_exe(args.exe)
-        print(f"[bench] Recording multi-size atomic baseline on MATLAB ({matlab_exe})...")
-        ops, wall_s = run_perf_script("matlab", matlab_exe, args.filter, tier_mask)
+        suites_to_rec = ["core", "toolboxes"] if (args.suite == "all" and not args.baseline) else [args.suite]
         BENCHMARKS_DIR.mkdir(parents=True, exist_ok=True)
-        out_path = Path(args.baseline)
-        if out_path.exists() and (args.filter or len(active_tiers) < 3):
-            doc = json.loads(out_path.read_text(encoding="utf-8"))
-            for k, v in ops.items():
-                existing = doc.setdefault("operations", {}).setdefault(
-                    k, {"category": v["category"], "op": v["op"], "tiers": {}}
-                )
-                existing["tiers"].update(v["tiers"])
-            doc["recorded_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        else:
-            doc = build_report_doc("MATLAB R2025b", ops, wall_s)
-        out_path.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8")
-        n_pts = sum(len(v["tiers"]) for v in ops.values())
-        print(f"[bench] Recorded {len(ops)} atomic operation(s) ({n_pts} size points) in {wall_s:.2f}s -> {out_path}")
+        for st in suites_to_rec:
+            print(f"[bench:{st}] Recording multi-size atomic baseline on MATLAB ({matlab_exe})...")
+            ops, wall_s = run_perf_script("matlab", matlab_exe, args.filter, tier_mask, suite=st)
+            out_path = Path(args.baseline) if args.baseline else SUITE_SCRIPTS[st][1]
+            if out_path.exists() and (args.filter or len(active_tiers) < 3):
+                doc = json.loads(out_path.read_text(encoding="utf-8"))
+                for k, v in ops.items():
+                    existing = doc.setdefault("operations", {}).setdefault(
+                        k, {"category": v["category"], "op": v["op"], "tiers": {}}
+                    )
+                    existing["tiers"].update(v["tiers"])
+                doc["recorded_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            else:
+                doc = build_report_doc("MATLAB R2025b", ops, wall_s)
+            out_path.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8")
+            n_pts = sum(len(v["tiers"]) for v in ops.values())
+            print(f"[bench:{st}] Recorded {len(ops)} atomic operation(s) ({n_pts} size points) in {wall_s:.2f}s -> {out_path}")
         return 0
 
     exe = find_matlab_exe(args.exe) if args.engine == "matlab" else find_numkit_exe(args.exe)
     label = "MATLAB" if args.engine == "matlab" else "numkit"
-    print(f"[bench] Running multi-size atomic benchmark on {label} ({exe})...")
-    ops, wall_s = run_perf_script(args.engine, exe, args.filter, tier_mask)
+    print(f"[bench:{args.suite}] Running multi-size atomic benchmark on {label} ({exe})...")
+    ops, wall_s = run_perf_script(args.engine, exe, args.filter, tier_mask, suite=args.suite)
     cur_doc = build_report_doc(label, ops, wall_s)
 
     if args.save:
@@ -374,9 +406,8 @@ def main() -> int:
         save_path.write_text(json.dumps(cur_doc, indent=2) + "\n", encoding="utf-8")
         print(f"[bench] Saved run ({wall_s:.2f}s) -> {save_path}")
 
-    base_path = Path(args.baseline)
-    if base_path.exists():
-        ref_doc = json.loads(base_path.read_text(encoding="utf-8"))
+    ref_doc, base_path = load_suite_baseline(args.suite, args.baseline)
+    if ref_doc is not None:
         return render_comparison(ref_doc, cur_doc, active_tiers, metric=args.metric, markdown_out=args.markdown)
 
     print(f"[bench] Completed in {wall_s:.2f}s (no baseline at {base_path}; run `--record-baseline` first).")

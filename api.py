@@ -59,6 +59,20 @@ API_SUITES = API_ROOT / "suites"
 API_SNAPSHOTS = API_ROOT / "snapshots"
 API_LEDGER = API_ROOT / "ledger"
 
+ALL_DOMAINS = (
+    "core",
+    "signal",
+    "stats",
+    "image",
+    "comm",
+    "control",
+    "wavelet",
+    "audio",
+    "optim",
+    "cas",
+)
+TOOLBOX_DOMAINS = ALL_DOMAINS[1:]
+
 AXIS_NAMES = {
     "A": "Overloads & Dims",
     "B": "Flags, String & NV",
@@ -66,6 +80,14 @@ AXIS_NAMES = {
     "D": "Type & Shape Polymorphism",
     "E": "Negative Error Parity",
 }
+
+
+def resolve_domains(domain_arg: str) -> list[str]:
+    if domain_arg == "all":
+        return list(ALL_DOMAINS)
+    if domain_arg == "toolboxes":
+        return list(TOOLBOX_DOMAINS)
+    return [domain_arg]
 
 
 @dataclass
@@ -318,7 +340,7 @@ def load_ledger(domain: str) -> dict[str, Any]:
     return json.loads(p.read_text(encoding="utf-8"))
 
 
-def print_ledger_coverage(domain: str, snaps: dict[str, dict[str, Any]]) -> None:
+def print_ledger_coverage(domain: str, snaps: dict[str, dict[str, Any]]) -> dict[str, int]:
     ledger = load_ledger(domain)
     lfns: dict[str, Any] = ledger.get("functions", {})
     tested_fns: Counter[str] = Counter()
@@ -352,6 +374,15 @@ def print_ledger_coverage(domain: str, snaps: dict[str, dict[str, Any]]) -> None
     print("  Probes by 5-Axis Dimension:")
     for ax in ("A", "B", "C", "D", "E"):
         print(f"    Axis {ax} ({AXIS_NAMES[ax]:<25}): {axis_counts[ax]:5d}")
+    return {
+        "modules": len(snaps),
+        "distinct_fns": len(tested_fns),
+        "probes": total_probes,
+        "multi_out_fns": len(multi_out_fns),
+        "covered_nk": covered_nk,
+        "total_nk": len(nk_core_fns),
+        **{f"ax_{ax}": axis_counts[ax] for ax in ("A", "B", "C", "D", "E")},
+    }
 
 
 def cmd_record(domain: str, mod_filter: str | None, exe: str | None) -> int:
@@ -598,7 +629,11 @@ def main() -> int:
     mode.add_argument("--record", action="store_true", help="Record ground-truth API snapshots in MATLAB R2025b")
     mode.add_argument("--verify", action="store_true", help="Verify engine against recorded API snapshots")
     mode.add_argument("--coverage", action="store_true", help="Show Ledger coverage scorecard offline")
-    ap.add_argument("--domain", default="core", help="API domain (default: core)")
+    ap.add_argument(
+        "--domain",
+        default="core",
+        help="API domain: core, signal, stats, image, comm, control, wavelet, audio, optim, cas, toolboxes, or all (default: core)",
+    )
     ap.add_argument("--module", help="Substring filter on API module name")
     ap.add_argument("--fn", help="Exact function name filter during --verify")
     ap.add_argument("--engine", choices=("nk", "matlab"), default="nk", help="Target engine for --verify")
@@ -606,13 +641,49 @@ def main() -> int:
     ap.add_argument("--markdown", help="Export detailed API conformance report to Markdown")
     args = ap.parse_args()
 
+    domains = resolve_domains(args.domain)
+
     if args.coverage:
-        snaps = load_domain_snapshots(args.domain, args.module)
-        print_ledger_coverage(args.domain, snaps)
+        agg: Counter[str] = Counter()
+        for dom in domains:
+            snaps = load_domain_snapshots(dom, args.module)
+            if not snaps and len(domains) > 1:
+                continue
+            stats = print_ledger_coverage(dom, snaps)
+            for k, v in stats.items():
+                agg[k] += v
+        if len(domains) > 1:
+            print(f"\n=== AGGREGATE API Ledger Coverage ({args.domain}: {len(domains)} domains) ===")
+            print(f"  Total modules snapshotted    : {agg['modules']}")
+            print(f"  Sum of domain functions      : {agg['distinct_fns']}")
+            print(f"  Total isolated API probes    : {agg['probes']}")
+            if agg["total_nk"]:
+                print(
+                    f"  Aggregate NumKit coverage    : {agg['covered_nk']}/{agg['total_nk']} "
+                    f"({100.0 * agg['covered_nk'] / agg['total_nk']:.1f}%)"
+                )
+            for ax in ("A", "B", "C", "D", "E"):
+                print(f"    Axis {ax} ({AXIS_NAMES[ax]:<25}): {agg[f'ax_{ax}']:5d}")
         return 0
-    if args.record:
-        return cmd_record(args.domain, args.module, args.exe)
-    return cmd_verify(args.domain, args.module, args.fn, args.engine, args.exe, args.markdown)
+
+    rc = 0
+    for dom in domains:
+        if len(domains) > 1:
+            print(f"\n{'=' * 74}\n  DOMAIN: {dom}\n{'=' * 74}")
+        if args.record:
+            sub_rc = cmd_record(dom, args.module, args.exe)
+        else:
+            md_out = None
+            if args.markdown:
+                if len(domains) == 1:
+                    md_out = args.markdown
+                else:
+                    p = Path(args.markdown)
+                    md_out = str(p.with_name(f"{p.stem}_{dom}{p.suffix}"))
+            sub_rc = cmd_verify(dom, args.module, args.fn, args.engine, args.exe, md_out)
+        if sub_rc != 0:
+            rc = sub_rc
+    return rc
 
 
 if __name__ == "__main__":

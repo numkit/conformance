@@ -1,0 +1,5514 @@
+{
+  "schema_version": 1,
+  "domain": "wavelet",
+  "reference": "MATLAB R2025b",
+  "summary": {
+    "total_cataloged": 353,
+    "in_scope": 352,
+    "out_of_scope": 1,
+    "registered_in_numkit": 54,
+    "in_scope_and_in_numkit": 54
+  },
+  "functions": {
+    "addLabelDefinitions": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "addMembers": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "addlift": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "allnodes": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "appcoef": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "appcoef2": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 4
+    },
+    "array2cwtfilters": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "audioDatastore": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "augmentedImageDatastore": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "basisPursuit": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Compression",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bestlevt": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "besttree": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "biorfilt": {
+      "in_numkit": false,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "biorwavf": {
+      "in_numkit": false,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "blscalf": {
+      "in_numkit": false,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bswfun": {
+      "in_numkit": false,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "centerFrequencies": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "centerPeriods": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "centfrq": {
+      "in_numkit": true,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cfs2wpt": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cgauwavf": {
+      "in_numkit": true,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "chgwdeccfs": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Multisignal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cmddenoise": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cmorwavf": {
+      "in_numkit": true,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "codegen": {
+      "in_numkit": false,
+      "section": "Code Generation and GPU Support > C/C++ Code Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "coefficientSize": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Images",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "coifwavf": {
+      "in_numkit": true,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "concatenate": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "countLabelValues": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cqt": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Constant-Q, Data-Adaptive, and Quadratic Time-Frequency\n                        Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "createDatastores": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ctranspose": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cwt": {
+      "in_numkit": true,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cwtLayer": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "Morse",
+        "amor",
+        "bump",
+        "mag",
+        "realimag",
+        "squaremag"
+      ],
+      "namevalues": [
+        "FrequencyLimits",
+        "IncludeLowpass",
+        "Name",
+        "SignalLength",
+        "Threshold",
+        "TimeBandwidth",
+        "TransformMode",
+        "VoicesPerOctave",
+        "Wavelet",
+        "WeightLearnRateFactor"
+      ],
+      "corpus_calls": 0
+    },
+    "cwtfilterbank": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Boundary",
+        "FrequencyLimits",
+        "PeriodLimits",
+        "SamplingFrequency",
+        "SamplingPeriod",
+        "SignalLength",
+        "TimeBandwidth",
+        "VoicesPerOctave",
+        "Wavelet",
+        "WaveletParameters"
+      ],
+      "corpus_calls": 0
+    },
+    "cwtfilters2array": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cwtfreqbounds": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cwtft2": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cwtftinfo2": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cwtmag2sig": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dbaux": {
+      "in_numkit": false,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dbwavf": {
+      "in_numkit": true,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dddtree": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dddtree2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dddtreecfs": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ddencmp": {
+      "in_numkit": true,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "degree": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "deletelift": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "depo2ind": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "det": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 98
+    },
+    "detcoef": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "detcoef2": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 4
+    },
+    "dgt": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Constant-Q, Data-Adaptive, and Quadratic Time-Frequency\n                        Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dispMat": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "displs": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dlcwt": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "BCT",
+        "BTC",
+        "CBT",
+        "CTB",
+        "TBC",
+        "TCB"
+      ],
+      "namevalues": [
+        "DataFormat"
+      ],
+      "corpus_calls": 0
+    },
+    "dldwt": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "CBT",
+        "SSCB",
+        "periodic",
+        "reflection",
+        "zeropad"
+      ],
+      "namevalues": [
+        "DataFormat",
+        "FullTree",
+        "HighpassFilter",
+        "Level",
+        "LowpassFilter",
+        "PaddingMode",
+        "Wavelet"
+      ],
+      "corpus_calls": 0
+    },
+    "dlicwt": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dlidwt": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "CBT",
+        "SSCB",
+        "periodic",
+        "reflection",
+        "zeropad"
+      ],
+      "namevalues": [
+        "DataFormat",
+        "DetailGain",
+        "ExpectedOutputSize",
+        "HighpassFilter",
+        "Level",
+        "LowpassFilter",
+        "LowpassGain",
+        "PaddingMode",
+        "Wavelet"
+      ],
+      "corpus_calls": 0
+    },
+    "dlistft": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dlmodwt": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "BCT",
+        "BTC",
+        "CBT",
+        "CTB",
+        "TBC",
+        "TCB",
+        "periodic",
+        "reflection"
+      ],
+      "namevalues": [
+        "Boundary",
+        "DataFormat"
+      ],
+      "corpus_calls": 0
+    },
+    "dlstft": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dtfilters": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dtree": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dualtree": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "antonini",
+        "legall",
+        "nearsym13_19",
+        "nearsym5_7"
+      ],
+      "namevalues": [
+        "FilterLength",
+        "Level",
+        "LevelOneFilter"
+      ],
+      "corpus_calls": 0
+    },
+    "dualtree2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "antonini",
+        "legall",
+        "nearsym13_19",
+        "nearsym5_7"
+      ],
+      "namevalues": [
+        "FilterLength",
+        "Level",
+        "LevelOneFilter"
+      ],
+      "corpus_calls": 0
+    },
+    "dualtree3": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > 3-D Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dwpt": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Boundary",
+        "FullTree",
+        "Level"
+      ],
+      "corpus_calls": 0
+    },
+    "dwt": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dwt2": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        4
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "dwt3": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > 3-D Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dwtfilterbank": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "CustomScalingFilter",
+        "CustomWaveletFilter",
+        "FilterType",
+        "Level",
+        "SamplingFrequency",
+        "SignalLength",
+        "Wavelet"
+      ],
+      "corpus_calls": 0
+    },
+    "dwtleader": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dwtmode": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dwtpassbands": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dyaddown": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dyadup": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "editLabelDefinition": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "emd": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Constant-Q, Data-Adaptive, and Quadratic Time-Frequency\n                        Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "entrupd": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "eq": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 31
+    },
+    "euclid": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ewt": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Constant-Q, Data-Adaptive, and Quadratic Time-Frequency\n                        Transforms",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "FrequencyResolution",
+        "LogSpectrum",
+        "MaxNumPeaks",
+        "PeakThresholdPercent",
+        "SegmentMethod"
+      ],
+      "corpus_calls": 0
+    },
+    "fbspwavf": {
+      "in_numkit": true,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "featureMatrix": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fejerkorovkin": {
+      "in_numkit": false,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "filt2ls": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "filterbank": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "filterpadding": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "filters": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "filters2lp": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "framebounds": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "freqz": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 59
+    },
+    "gather": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gauswavf": {
+      "in_numkit": true,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "get": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1463
+    },
+    "getLabelDefinitions": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getLabelNames": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getLabelValues": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getLabeledSignal": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getMemberNames": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getSignal": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gpuArray": {
+      "in_numkit": false,
+      "section": "Code Generation and GPU Support > GPU Acceleration",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "haart": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "haart2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hanscalf": {
+      "in_numkit": false,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "head": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "hht": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Constant-Q, Data-Adaptive, and Quadratic Time-Frequency\n                        Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "horzcat": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Compression",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "icqt": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Constant-Q, Data-Adaptive, and Quadratic Time-Frequency\n                        Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "icwt": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "icwtLayer": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "idddtree": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "idddtree2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "idualtree": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "idualtree2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "idualtree3": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > 3-D Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "idwpt": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Boundary"
+      ],
+      "corpus_calls": 0
+    },
+    "idwt": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "idwt2": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "idwt3": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > 3-D Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ihaart": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ihaart2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ilwt": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Extension",
+        "Int2Int",
+        "Level",
+        "LiftingScheme",
+        "Wavelet"
+      ],
+      "corpus_calls": 0
+    },
+    "ilwt2": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        4,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Extension",
+        "Int2Int",
+        "Level",
+        "LiftingScheme",
+        "Wavelet"
+      ],
+      "corpus_calls": 0
+    },
+    "imageDataAugmenter": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Images",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "imageDatastore": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3
+    },
+    "imlpt": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "imodwpt": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "imodwt": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ind2depo": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "intwave": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "inverse": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isBiorthogonal": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isOrthogonal": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isbiorthwfb": {
+      "in_numkit": false,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isheart2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isnode": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isorthwfb": {
+      "in_numkit": false,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "istftLayer": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "istnode": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "iswt": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "iswt2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "itqwt": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Level",
+        "QualityFactor"
+      ],
+      "corpus_calls": 0
+    },
+    "iwsst": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "labelDefinitionsHierarchy": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "labelDefinitionsSummary": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "labeledSignalSet": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "laurentMatrix": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Elements"
+      ],
+      "corpus_calls": 0
+    },
+    "laurentPolynomial": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Coefficients",
+        "MaxOrder"
+      ],
+      "corpus_calls": 0
+    },
+    "laurmat": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "laurpoly": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "leaves": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "liftfilt": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "liftingScheme": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 3,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "CustomLowpassFilter",
+        "LiftingSteps",
+        "NormalizationFactors",
+        "Wavelet"
+      ],
+      "corpus_calls": 0
+    },
+    "liftingStep": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Coefficients",
+        "MaxOrder",
+        "Type"
+      ],
+      "corpus_calls": 0
+    },
+    "liftwave": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "littlewoodPaleySum": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "log": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 319
+    },
+    "lp2LS": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lp2filters": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ls2filt": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lsinfo": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lwt": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Extension",
+        "Int2Int",
+        "Level",
+        "LiftingScheme",
+        "Wavelet"
+      ],
+      "corpus_calls": 0
+    },
+    "lwt2": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Extension",
+        "Int2Int",
+        "Level",
+        "LiftingScheme",
+        "Wavelet"
+      ],
+      "corpus_calls": 0
+    },
+    "lwtcoef": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lwtcoef2": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "matchingPursuit": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Compression",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mbscalf": {
+      "in_numkit": false,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mdwtcluster": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Multisignal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mdwtdec": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Multisignal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mdwtrec": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Multisignal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "measerr": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "melSpectrogram": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "merge": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "mexihat": {
+      "in_numkit": true,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "meyer": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "meyeraux": {
+      "in_numkit": true,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "minus": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3
+    },
+    "mlpt": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mlptdenoise": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mlptrecon": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "modwpt": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "modwptdetails": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "modwt": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "modwtLayer": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "modwtcorr": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "modwtmra": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "modwtvar": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "modwtxcorr": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "morlet": {
+      "in_numkit": true,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mpower": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "mswcmp": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Multisignal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mswcmpscr": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Multisignal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mswcmptp": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Multisignal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mswden": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Multisignal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mswthresh": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Multisignal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mtimes": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "ne": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 8
+    },
+    "nodeasc": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "nodedesc": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "nodejoin": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "nodepar": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "nodesplt": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "noleaves": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ntnode": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ntree": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "numCoefficients": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "numFirst2SecondFilterBank": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "numfilterbanks": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "numorders": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "numshears": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "orthfilt": {
+      "in_numkit": true,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "otnodes": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pat2cwav": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "paths": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "plot": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3611
+    },
+    "plotdt": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "plus": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 4
+    },
+    "polyphase": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "powerbw": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "qbiorthfilt": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "qfactor": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "qmf": {
+      "in_numkit": true,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "qorthwavf": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rbiowavf": {
+      "in_numkit": false,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "read": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "reflect": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "removeHarmonics": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "removeLabelDefinition": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "removeMembers": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "removePointValue": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "removeRegionValue": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rescale": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "resetLabelValues": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "scal2frq": {
+      "in_numkit": true,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "scaleSpectrum": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "scales": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "scalingfunctions": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "scattergram": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "scatteringFeatures": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "scatteringTransform": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sensingDictionary": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Compression",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "CustomDictionary",
+        "Level",
+        "Name",
+        "Size",
+        "Type"
+      ],
+      "corpus_calls": 0
+    },
+    "set": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3327
+    },
+    "setLabelValue": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "setMemberNames": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "shanwavf": {
+      "in_numkit": true,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "shearletSystem": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sheart2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "signalDatastore": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "signalLabelDefinition": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "stftLayer": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "subdict": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Compression",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "subset": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "swt": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "swt2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symaux": {
+      "in_numkit": false,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "symwavf": {
+      "in_numkit": true,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tffilt": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Constant-Q, Data-Adaptive, and Quadratic Time-Frequency\n                        Transforms",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "centered",
+        "gm",
+        "igm",
+        "onesided",
+        "rigm",
+        "twosided"
+      ],
+      "namevalues": [
+        "FrequencyRange",
+        "HopLength",
+        "Method",
+        "NumFrequencyBins",
+        "WindowLength"
+      ],
+      "corpus_calls": 0
+    },
+    "thselect": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "timeFrequencyScattering": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "EnergyCorrectFilters",
+        "FilterDataType",
+        "FrequencyInvarianceScale",
+        "FrequencyMaxPaddingFactor",
+        "FrequencyQualityFactor",
+        "NumFrequencyOctaves",
+        "NumTimeOctaves",
+        "SignalLength",
+        "TimeInvarianceScale",
+        "TimeMaxPaddingFactor",
+        "TimeQualityFactors"
+      ],
+      "corpus_calls": 0
+    },
+    "timeSpectrum": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tnodes": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tqwt": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Level",
+        "QualityFactor"
+      ],
+      "corpus_calls": 0
+    },
+    "tqwtmra": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "QualityFactor"
+      ],
+      "corpus_calls": 0
+    },
+    "treedpth": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "treeord": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "uminus": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "upcoef": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "upcoef2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "upwlev": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "upwlev2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "vertcat": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "vmd": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Constant-Q, Data-Adaptive, and Quadratic Time-Frequency\n                        Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wave2lp": {
+      "in_numkit": false,
+      "section": "Filter Banks > Lifting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wavedec": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wavedec2": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 9
+    },
+    "wavedec3": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > 3-D Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wavefun": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wavefun2": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "waveinfo": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "waveletScattering": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Signals",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "Boundary",
+        "InvarianceScale",
+        "OptimizePath",
+        "OversamplingFactor",
+        "Precision",
+        "QualityFactors",
+        "SamplingFrequency",
+        "SignalLength"
+      ],
+      "corpus_calls": 0
+    },
+    "waveletScattering2": {
+      "in_numkit": false,
+      "section": "AI for Signals and Images > Working with Images",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "waveletfamilies": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wavelets": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "waveletsupport": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wavemngr": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wavenames": {
+      "in_numkit": false,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "waverec": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "waverec2": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 5
+    },
+    "waverec3": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > 3-D Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wavsupport": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wbmpen": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wcodemat": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 18
+    },
+    "wcoherence": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wcompress": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Compression",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wdcbm": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wdcbm2": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wdecenergy": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Multisignal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wden": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wdencmp": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wdenoise": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Multisignal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wdenoise2": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wenergy": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wenergy2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wentropy": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "global",
+        "scale"
+      ],
+      "namevalues": [
+        "Distribution",
+        "EnergyThreshold",
+        "Entropy",
+        "Exponent",
+        "Level",
+        "Scaled",
+        "Transform",
+        "Wavelet"
+      ],
+      "corpus_calls": 0
+    },
+    "wextend": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wfbm": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wfbmesti": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wfilters": {
+      "in_numkit": true,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wfusimg": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wfusmat": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wkeep": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wmaxlev": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wmpalg": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Compression",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wmpdictionary": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Compression",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wmspca": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Multisignal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wmulden": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wnoise": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wnoisest": {
+      "in_numkit": true,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wp2wtree": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wpbmpen": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wpcoef": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wpcutree": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wpdec": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wpdec2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wpdencmp": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wpfun": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wpjoin": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wprcoef": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wprec": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wprec2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wpspectrum": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wpsplt": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wpthcoef": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wptree": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wpviewcf": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wrcoef": {
+      "in_numkit": true,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wrcoef2": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Image Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wrev": {
+      "in_numkit": true,
+      "section": "Filter Banks > Orthogonal and Biorthogonal Filter Banks",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "write": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3
+    },
+    "wsst": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wsstridge": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wt": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wthcoef": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wthcoef2": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wthresh": {
+      "in_numkit": true,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wthrmngr": {
+      "in_numkit": false,
+      "section": "Denoising and Compression > Denoising",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wtmm": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Continuous Wavelet Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wvarchg": {
+      "in_numkit": false,
+      "section": "Discrete Multiresolution Analysis > Signal Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wvd": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Constant-Q, Data-Adaptive, and Quadratic Time-Frequency\n                        Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "xwvd": {
+      "in_numkit": false,
+      "section": "Time-Frequency Analysis > Constant-Q, Data-Adaptive, and Quadratic Time-Frequency\n                        Transforms",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    }
+  }
+}

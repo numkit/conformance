@@ -1,0 +1,3372 @@
+{
+  "schema_version": 1,
+  "domain": "audio",
+  "reference": "MATLAB R2025b",
+  "summary": {
+    "total_cataloged": 185,
+    "in_scope": 183,
+    "out_of_scope": 2,
+    "registered_in_numkit": 32,
+    "in_scope_and_in_numkit": 30
+  },
+  "functions": {
+    "FreeFieldDirectivityTF": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "FreeFieldHRIR": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "FreeFieldHRTF": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "GeneralFIR": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "GeneralFIRE": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "GeneralSOS": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "GeneralTF": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "GeneralTFE": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "SimpleFreeFieldHRIR": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "SimpleFreeFieldHRSOS": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "SimpleFreeFieldHRTF": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "SimpleHeadphoneIR": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "SingleRoomMIMOSRIR": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "SingleRoomSRIR": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "acousticFluctuation": {
+      "in_numkit": false,
+      "section": "Psychoacoustics",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "diffuse",
+        "free"
+      ],
+      "namevalues": [
+        "ModulationFrequency",
+        "PressureReference",
+        "SoundField"
+      ],
+      "corpus_calls": 0
+    },
+    "acousticLoudness": {
+      "in_numkit": false,
+      "section": "Psychoacoustics",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "ISO 532-1",
+        "ISO 532-2",
+        "diffuse",
+        "eardrum",
+        "earphones",
+        "free",
+        "high",
+        "standard"
+      ],
+      "namevalues": [
+        "EarphoneResponse",
+        "Method",
+        "Percentiles",
+        "PressureReference",
+        "SoundField",
+        "TimeResolution",
+        "TimeVarying"
+      ],
+      "corpus_calls": 0
+    },
+    "acousticProminenceRatio": {
+      "in_numkit": false,
+      "section": "Psychoacoustics",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "FFTLength",
+        "FrequencyRange",
+        "OverlapLength",
+        "TimeVarying",
+        "Window"
+      ],
+      "corpus_calls": 0
+    },
+    "acousticRoomResponse": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "auto",
+        "hybrid",
+        "image-source",
+        "specify",
+        "stochastic ray tracing"
+      ],
+      "namevalues": [
+        "AirAbsorption",
+        "Algorithm",
+        "BandCenterFrequencies",
+        "ImageSourceOrder",
+        "Material",
+        "MaterialAbsorption",
+        "MaterialScattering",
+        "MaxNumRayReflections",
+        "NumStochasticRays",
+        "ReceiverRadius",
+        "SampleRate",
+        "SoundSpeed"
+      ],
+      "corpus_calls": 0
+    },
+    "acousticRoughness": {
+      "in_numkit": false,
+      "section": "Psychoacoustics",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "diffuse",
+        "free"
+      ],
+      "namevalues": [
+        "ModulationFrequency",
+        "PressureReference",
+        "SoundField"
+      ],
+      "corpus_calls": 0
+    },
+    "acousticSharpness": {
+      "in_numkit": false,
+      "section": "Psychoacoustics",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "Aures",
+        "DIN 45692",
+        "diffuse",
+        "free",
+        "von Bismarck"
+      ],
+      "namevalues": [
+        "PressureReference",
+        "SoundField",
+        "TimeVarying",
+        "Weighting"
+      ],
+      "corpus_calls": 0
+    },
+    "acousticToneToNoiseRatio": {
+      "in_numkit": false,
+      "section": "Psychoacoustics",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "CombineProximalTones",
+        "FFTLength",
+        "FrequencyRange",
+        "OverlapLength",
+        "ReturnProminentOnly",
+        "TimeVarying",
+        "Window"
+      ],
+      "corpus_calls": 0
+    },
+    "ambisonicDecoderMatrix": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "3d",
+        "acn",
+        "allrad",
+        "double",
+        "epad",
+        "fuma",
+        "maxn",
+        "mmd",
+        "n3d",
+        "sad",
+        "single",
+        "sn3d"
+      ],
+      "namevalues": [
+        "ApplyMaxREWeighting",
+        "ChannelOrder",
+        "Decoder",
+        "Normalization",
+        "OutputDatatype"
+      ],
+      "corpus_calls": 0
+    },
+    "ambisonicEncoderMatrix": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "3d",
+        "acn",
+        "double",
+        "fuma",
+        "maxn",
+        "n3d",
+        "single",
+        "sn3d"
+      ],
+      "namevalues": [
+        "ChannelOrder",
+        "Normalization",
+        "OutputDatatype"
+      ],
+      "corpus_calls": 0
+    },
+    "asiosettings": {
+      "in_numkit": false,
+      "section": "Audio I/O and Waveform Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "audioDatastore": {
+      "in_numkit": false,
+      "section": "Audio I/O and Waveform Generation",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "cpu",
+        "double",
+        "foldernames",
+        "gpu",
+        "native",
+        "none",
+        "single"
+      ],
+      "namevalues": [
+        "AlternateFileSystemRoots",
+        "FileExtensions",
+        "IncludeSubfolders",
+        "LabelSource",
+        "Labels",
+        "OutputDataType",
+        "OutputEnvironment"
+      ],
+      "corpus_calls": 0
+    },
+    "audioDelta": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "audioDeviceReader": {
+      "in_numkit": false,
+      "section": "Audio I/O and Waveform Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "audioDeviceWriter": {
+      "in_numkit": false,
+      "section": "Audio I/O and Waveform Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "audioEnvelope": {
+      "in_numkit": false,
+      "section": "Audio I/O and Waveform Generation",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "NumPoints",
+        "Range",
+        "SampleRate"
+      ],
+      "corpus_calls": 0
+    },
+    "audioLevelMeter": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "sample-peak",
+        "true-peak"
+      ],
+      "namevalues": [
+        "DecayRate",
+        "Method",
+        "SampleRate",
+        "WindowLength"
+      ],
+      "corpus_calls": 0
+    },
+    "audioOscillator": {
+      "in_numkit": false,
+      "section": "Audio I/O and Waveform Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "sawtooth",
+        "sine",
+        "square"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "audioPlayerRecorder": {
+      "in_numkit": false,
+      "section": "Audio I/O and Waveform Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "audioPluginGridLayout": {
+      "in_numkit": false,
+      "section": "Audio Plugin Creation and Hosting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "audioPluginInterface": {
+      "in_numkit": false,
+      "section": "Audio Plugin Creation and Hosting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "audioPluginParameter": {
+      "in_numkit": false,
+      "section": "Audio Plugin Creation and Hosting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "audioPretrainedNetwork": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "audioTimeScaler": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "audioinfo": {
+      "in_numkit": true,
+      "section": "Core / Builtin",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "audioread": {
+      "in_numkit": true,
+      "section": "Core / Builtin",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "audioresample": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "auto",
+        "custom",
+        "high",
+        "medium",
+        "ultra"
+      ],
+      "namevalues": [
+        "InputRate",
+        "OutputRate",
+        "Quality",
+        "Resampler",
+        "ResamplerSource"
+      ],
+      "corpus_calls": 0
+    },
+    "audiostreamer": {
+      "in_numkit": false,
+      "section": "Audio I/O and Waveform Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "audiowrite": {
+      "in_numkit": true,
+      "section": "Core / Builtin",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "bark2hz": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "calibrateMicrophone": {
+      "in_numkit": false,
+      "section": "Psychoacoustics",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "A-weighting",
+        "C-weighting",
+        "Z-weighting"
+      ],
+      "namevalues": [
+        "FrequencyWeighting",
+        "PressureReference"
+      ],
+      "corpus_calls": 0
+    },
+    "cepstralCoefficients": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "cubic-root",
+        "log",
+        "none"
+      ],
+      "namevalues": [
+        "NumCoeffs",
+        "Rectification"
+      ],
+      "corpus_calls": 0
+    },
+    "classifySound": {
+      "in_numkit": false,
+      "section": "AI for Audio > Dataset Management and Labeling",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "high",
+        "low",
+        "none"
+      ],
+      "namevalues": [
+        "ExcludedSounds",
+        "IncludedSounds",
+        "MinimumSoundDuration",
+        "MinimumSoundSeparation",
+        "SpecificityLevel",
+        "Threshold"
+      ],
+      "corpus_calls": 0
+    },
+    "codegen": {
+      "in_numkit": false,
+      "section": "AI for Audio > Code Generation and GPU Support",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "coeffs": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "compressor": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "configureMIDI": {
+      "in_numkit": false,
+      "section": "Simulation, Tuning, and Visualization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "cost": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 15
+    },
+    "createAudioPluginClass": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "crepe": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "full",
+        "large",
+        "medium",
+        "small",
+        "tiny"
+      ],
+      "namevalues": [
+        "ModelCapacity"
+      ],
+      "corpus_calls": 0
+    },
+    "crepePostprocess": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "ConfidenceThreshold"
+      ],
+      "corpus_calls": 0
+    },
+    "crepePreprocess": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "OverlapPercentage"
+      ],
+      "corpus_calls": 0
+    },
+    "crossoverFilter": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "designAudioResampler": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "auto",
+        "double",
+        "high",
+        "medium",
+        "multistage",
+        "single",
+        "singlestage",
+        "ultra"
+      ],
+      "namevalues": [
+        "DataType",
+        "DesignMethod",
+        "InputRate",
+        "OutputRate",
+        "Quality"
+      ],
+      "corpus_calls": 0
+    },
+    "designAuditoryFilterBank": {
+      "in_numkit": false,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "area",
+        "bandwidth",
+        "bark",
+        "erb",
+        "linear",
+        "mel",
+        "none",
+        "oshaughnessy",
+        "slaney",
+        "warped"
+      ],
+      "namevalues": [
+        "FFTLength",
+        "FilterBankDesignDomain",
+        "FrequencyRange",
+        "FrequencyScale",
+        "MelStyle",
+        "Normalization",
+        "NumBands",
+        "OneSided"
+      ],
+      "corpus_calls": 0
+    },
+    "designParamEQ": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        4,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "column",
+        "fos",
+        "row",
+        "sos"
+      ],
+      "namevalues": [
+        "Orientation"
+      ],
+      "corpus_calls": 0
+    },
+    "designShelvingEQ": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "column",
+        "hi",
+        "lo",
+        "row"
+      ],
+      "namevalues": [
+        "Orientation"
+      ],
+      "corpus_calls": 0
+    },
+    "designVarSlopeFilter": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "column",
+        "hi",
+        "lo",
+        "row"
+      ],
+      "namevalues": [
+        "Orientation"
+      ],
+      "corpus_calls": 0
+    },
+    "detectSpeech": {
+      "in_numkit": false,
+      "section": "AI for Audio > Dataset Management and Labeling",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "MergeDistance",
+        "OverlapLength",
+        "Thresholds",
+        "Window"
+      ],
+      "corpus_calls": 0
+    },
+    "detectspeechnn": {
+      "in_numkit": false,
+      "section": "AI for Audio > Dataset Management and Labeling",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "ActivationThreshold",
+        "ApplyEnergyVAD",
+        "DeactivationThreshold",
+        "LengthThreshold",
+        "MergeThreshold"
+      ],
+      "corpus_calls": 0
+    },
+    "disconnectMIDI": {
+      "in_numkit": false,
+      "section": "Simulation, Tuning, and Visualization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "enhanceSpeech": {
+      "in_numkit": false,
+      "section": "AI for Audio > Applications > Speech Enhancement",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "erb2hz": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "expander": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "freqz": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 59
+    },
+    "fvtool": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "gammatoneFilterBank": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gather": {
+      "in_numkit": false,
+      "section": "AI for Audio > Code Generation and GPU Support",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "generateAudioPlugin": {
+      "in_numkit": false,
+      "section": "Audio Plugin Creation and Hosting",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "generateSimulinkAudioPlugin": {
+      "in_numkit": false,
+      "section": "Audio Plugin Creation and Hosting",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getANSICenterFrequencies": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getAudioDevices": {
+      "in_numkit": false,
+      "section": "Audio I/O and Waveform Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getBandedgeFrequencies": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getBandwidths": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getCenterFrequencies": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getFilter": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getFilters": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getGroupDelays": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getMIDIConnections": {
+      "in_numkit": false,
+      "section": "Simulation, Tuning, and Visualization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gpuArray": {
+      "in_numkit": false,
+      "section": "AI for Audio > Code Generation and GPU Support",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "graphicEQ": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gtcc": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "append",
+        "cubic-root",
+        "frequency",
+        "ignore",
+        "log",
+        "replace",
+        "time"
+      ],
+      "namevalues": [
+        "DeltaWindowLength",
+        "FFTLength",
+        "FilterDomain",
+        "FrequencyRange",
+        "LogEnergy",
+        "NumCoeffs",
+        "OverlapLength",
+        "Rectification",
+        "Window"
+      ],
+      "corpus_calls": 0
+    },
+    "harmonicRatio": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "OverlapLength",
+        "Window"
+      ],
+      "corpus_calls": 0
+    },
+    "hasdata": {
+      "in_numkit": false,
+      "section": "Musical Instrument Digital Interface (MIDI)",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hz2bark": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hz2erb": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hz2mel": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "oshaughnessy",
+        "slaney"
+      ],
+      "namevalues": [
+        "MelStyle"
+      ],
+      "corpus_calls": 0
+    },
+    "identifyLanguage": {
+      "in_numkit": false,
+      "section": "AI for Audio > Segmentation",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "ISO-639",
+        "english-name"
+      ],
+      "namevalues": [
+        "LanguageIDFormat"
+      ],
+      "corpus_calls": 0
+    },
+    "imdct": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "PadInput"
+      ],
+      "corpus_calls": 0
+    },
+    "impzest": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "WarmupRuns"
+      ],
+      "corpus_calls": 0
+    },
+    "info": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 90
+    },
+    "integratedLoudness": {
+      "in_numkit": false,
+      "section": "Psychoacoustics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "interpolateHRTF": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "bilinear",
+        "nearest",
+        "vbap"
+      ],
+      "namevalues": [
+        "Algorithm"
+      ],
+      "corpus_calls": 0
+    },
+    "isStandardCompliant": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ivectorSystem": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "audio",
+        "features"
+      ],
+      "namevalues": [
+        "DetectSpeech",
+        "InputType",
+        "SampleRate"
+      ],
+      "corpus_calls": 0
+    },
+    "kbdwin": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "limiter": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "loadAudioPlugin": {
+      "in_numkit": false,
+      "section": "Audio Plugin Creation and Hosting",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "loudnessMeter": {
+      "in_numkit": false,
+      "section": "Psychoacoustics",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mdct": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "PadInput"
+      ],
+      "corpus_calls": 0
+    },
+    "mel2hz": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "oshaughnessy",
+        "slaney"
+      ],
+      "namevalues": [
+        "MelStyle"
+      ],
+      "corpus_calls": 0
+    },
+    "melSpectrogram": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "area",
+        "bandwidth",
+        "linear",
+        "magnitude",
+        "none",
+        "oshaughnessy",
+        "power",
+        "slaney",
+        "warped"
+      ],
+      "namevalues": [
+        "ApplyLog",
+        "FFTLength",
+        "FilterBankDesignDomain",
+        "FilterBankNormalization",
+        "FrequencyRange",
+        "MelStyle",
+        "NumBands",
+        "OverlapLength",
+        "SpectrumType",
+        "Window",
+        "WindowNormalization"
+      ],
+      "corpus_calls": 0
+    },
+    "mfcc": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "append",
+        "cubic-root",
+        "ignore",
+        "log",
+        "replace"
+      ],
+      "namevalues": [
+        "BandEdges",
+        "DeltaWindowLength",
+        "FFTLength",
+        "LogEnergy",
+        "NumCoeffs",
+        "OverlapLength",
+        "Rectification",
+        "Window"
+      ],
+      "corpus_calls": 0
+    },
+    "midicallback": {
+      "in_numkit": false,
+      "section": "Musical Instrument Digital Interface (MIDI)",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "midicontrols": {
+      "in_numkit": false,
+      "section": "Musical Instrument Digital Interface (MIDI)",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mididevice": {
+      "in_numkit": false,
+      "section": "Musical Instrument Digital Interface (MIDI)",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mididevinfo": {
+      "in_numkit": false,
+      "section": "Musical Instrument Digital Interface (MIDI)",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "midiid": {
+      "in_numkit": false,
+      "section": "Musical Instrument Digital Interface (MIDI)",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "midimsg": {
+      "in_numkit": false,
+      "section": "Musical Instrument Digital Interface (MIDI)",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "midiread": {
+      "in_numkit": true,
+      "section": "Musical Instrument Digital Interface (MIDI)",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "midireceive": {
+      "in_numkit": false,
+      "section": "Musical Instrument Digital Interface (MIDI)",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "midisend": {
+      "in_numkit": false,
+      "section": "Musical Instrument Digital Interface (MIDI)",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "midisync": {
+      "in_numkit": false,
+      "section": "Musical Instrument Digital Interface (MIDI)",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mls": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "ExcitationLevel"
+      ],
+      "corpus_calls": 0
+    },
+    "multibandParametricEQ": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "multitone": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "noiseGate": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "octaveFilter": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "1 octave",
+        "1/12 octave",
+        "1/2 octave",
+        "1/24 octave",
+        "1/3 octave",
+        "1/48 octave",
+        "1/6 octave",
+        "2/3 octave"
+      ],
+      "namevalues": [
+        "FilterOrder",
+        "Oversample",
+        "SampleRate"
+      ],
+      "corpus_calls": 0
+    },
+    "octaveFilterBank": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "1 octave",
+        "1/12 octave",
+        "1/2 octave",
+        "1/24 octave",
+        "1/3 octave",
+        "1/48 octave",
+        "1/6 octave",
+        "2/3 octave"
+      ],
+      "namevalues": [
+        "FilterOrder",
+        "FrequencyRange",
+        "OctaveRatioBase",
+        "ReferenceFrequency",
+        "SampleRate"
+      ],
+      "corpus_calls": 0
+    },
+    "octaveSpectrumEstimator": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "1 octave",
+        "1/12 octave",
+        "1/2 octave",
+        "1/24 octave",
+        "1/3 octave",
+        "1/48 octave",
+        "1/6 octave",
+        "2/3 octave",
+        "A-weighting",
+        "C-weighting",
+        "Z-weighting",
+        "custom",
+        "fast",
+        "full band",
+        "slow"
+      ],
+      "namevalues": [
+        "ApplyLog",
+        "AttackTime",
+        "Bandwidth",
+        "FilterOrder",
+        "FrequencyRange",
+        "FrequencyWeighting",
+        "OctaveRatioBase",
+        "ReferenceFrequency",
+        "ReleaseTime",
+        "TimeWeighting"
+      ],
+      "corpus_calls": 0
+    },
+    "openl3": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "env",
+        "linear",
+        "mel128",
+        "mel256",
+        "music"
+      ],
+      "namevalues": [
+        "ContentType",
+        "EmbeddingLength",
+        "SpectrumType"
+      ],
+      "corpus_calls": 0
+    },
+    "openl3Embeddings": {
+      "in_numkit": false,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "env",
+        "linear",
+        "mel128",
+        "mel256",
+        "music"
+      ],
+      "namevalues": [
+        "ContentType",
+        "EmbeddingLength",
+        "OverlapPercentage",
+        "SpectrumType"
+      ],
+      "corpus_calls": 0
+    },
+    "openl3Features": {
+      "in_numkit": false,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "env",
+        "linear",
+        "mel128",
+        "mel256",
+        "music"
+      ],
+      "namevalues": [
+        "ContentType",
+        "EmbeddingLength",
+        "OverlapPercentage",
+        "SpectrumType"
+      ],
+      "corpus_calls": 0
+    },
+    "openl3Preprocess": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "linear",
+        "mel128",
+        "mel256"
+      ],
+      "namevalues": [
+        "OverlapPercentage",
+        "SpectrumType"
+      ],
+      "corpus_calls": 0
+    },
+    "parameterTuner": {
+      "in_numkit": false,
+      "section": "Simulation, Tuning, and Visualization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "permutationInvariantSISNR": {
+      "in_numkit": false,
+      "section": "AI for Audio > Applications > Source Separation",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "OR-PIT",
+        "uPIT"
+      ],
+      "namevalues": [
+        "PermutationType",
+        "SubtractMean"
+      ],
+      "corpus_calls": 0
+    },
+    "phon2sone": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "ISO 532-1",
+        "ISO 532-2"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pinknoise": {
+      "in_numkit": false,
+      "section": "Audio I/O and Waveform Generation",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pitch": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "CEP",
+        "LHS",
+        "NCF",
+        "PEF",
+        "SRH"
+      ],
+      "namevalues": [
+        "MedianFilterLength",
+        "Method",
+        "OverlapLength",
+        "Range",
+        "WindowLength"
+      ],
+      "corpus_calls": 4
+    },
+    "pitchnn": {
+      "in_numkit": false,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "full",
+        "large",
+        "medium",
+        "small",
+        "tiny"
+      ],
+      "namevalues": [
+        "ConfidenceThreshold",
+        "ModelCapacity",
+        "OverlapPercentage"
+      ],
+      "corpus_calls": 0
+    },
+    "reverberator": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rt60": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "1 octave",
+        "1/3 octave",
+        "backward",
+        "forward",
+        "subtract-truncate-correct",
+        "truncate-correct",
+        "zero"
+      ],
+      "namevalues": [
+        "Bandwidth",
+        "FilterDirection",
+        "FilterOrder",
+        "FrequencyRange",
+        "NoiseCompensation"
+      ],
+      "corpus_calls": 0
+    },
+    "separateSpeakers": {
+      "in_numkit": false,
+      "section": "AI for Audio > Applications > Source Separation",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "ConserveEnergy",
+        "NumSpeakers"
+      ],
+      "corpus_calls": 0
+    },
+    "shelvingFilter": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "shiftPitch": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "CepstralOrder",
+        "LockPhase",
+        "OverlapLength",
+        "PreserveFormants",
+        "Window"
+      ],
+      "corpus_calls": 0
+    },
+    "showaudioblockdatatypetable": {
+      "in_numkit": false,
+      "section": "Simulation, Tuning, and Visualization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sisnr": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "SubtractMean"
+      ],
+      "corpus_calls": 0
+    },
+    "sofaconvention": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "FreeFieldDirectivityTF",
+        "FreeFieldHRIR",
+        "FreeFieldHRTF",
+        "GeneralFIR",
+        "GeneralFIR-E",
+        "GeneralSOS",
+        "GeneralTF",
+        "GeneralTF-E",
+        "SimpleFreeFieldHRIR",
+        "SimpleFreeFieldHRSOS",
+        "SimpleFreeFieldHRTF",
+        "SimpleHeadphoneIR",
+        "SingleRoomMIMOSRIR",
+        "SingleRoomSRIR"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sofaread": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sofawrite": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sone2phon": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "ISO 532-1",
+        "ISO 532-2"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "speakerEmbeddings": {
+      "in_numkit": false,
+      "section": "AI for Audio > Applications > Speaker Recognition and Diarization",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "speakerRecognition": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "spectralCentroid": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "magnitude",
+        "power"
+      ],
+      "namevalues": [
+        "FFTLength",
+        "OverlapLength",
+        "Range",
+        "SpectrumType",
+        "Window"
+      ],
+      "corpus_calls": 0
+    },
+    "spectralCrest": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "spectralDecrease": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "magnitude",
+        "power"
+      ],
+      "namevalues": [
+        "FFTLength",
+        "OverlapLength",
+        "Range",
+        "SpectrumType",
+        "Window"
+      ],
+      "corpus_calls": 0
+    },
+    "spectralEntropy": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "spectralFlatness": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "spectralFlux": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "spectralKurtosis": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "spectralRolloffPoint": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "magnitude",
+        "power"
+      ],
+      "namevalues": [
+        "FFTLength",
+        "OverlapLength",
+        "Range",
+        "SpectrumType",
+        "Threshold",
+        "Window"
+      ],
+      "corpus_calls": 0
+    },
+    "spectralSkewness": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "spectralSlope": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "magnitude",
+        "power"
+      ],
+      "namevalues": [
+        "FFTLength",
+        "OverlapLength",
+        "Range",
+        "SpectrumType",
+        "Window"
+      ],
+      "corpus_calls": 0
+    },
+    "spectralSpread": {
+      "in_numkit": true,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "magnitude",
+        "power"
+      ],
+      "namevalues": [
+        "FFTLength",
+        "OverlapLength",
+        "Range",
+        "SpectrumType",
+        "Window"
+      ],
+      "corpus_calls": 0
+    },
+    "spectrumAnalyzer": {
+      "in_numkit": false,
+      "section": "Simulation, Tuning, and Visualization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "speech2text": {
+      "in_numkit": false,
+      "section": "AI for Audio > Dataset Management and Labeling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "speechClient": {
+      "in_numkit": false,
+      "section": "AI for Audio > Speech Transcription and Synthesis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 2,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "splMeter": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "staticCharacteristic": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "stoi": {
+      "in_numkit": false,
+      "section": "Psychoacoustics",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "stretchAudio": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "vocoder",
+        "wsola"
+      ],
+      "namevalues": [
+        "LockPhase",
+        "Method",
+        "OverlapLength",
+        "WSOLADelta",
+        "Window"
+      ],
+      "corpus_calls": 0
+    },
+    "sweeptone": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "ExcitationLevel",
+        "SweepFrequencyRange"
+      ],
+      "corpus_calls": 0
+    },
+    "text2speech": {
+      "in_numkit": false,
+      "section": "AI for Audio > Speech Transcription and Synthesis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "timescope": {
+      "in_numkit": false,
+      "section": "Simulation, Tuning, and Visualization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "uiaudiometer": {
+      "in_numkit": false,
+      "section": "Measurements and Spatial Audio",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "vadnet": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "vadnetPostprocess": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "ActivationThreshold",
+        "ApplyEnergyVAD",
+        "DeactivationThreshold",
+        "LengthThreshold",
+        "MergeThreshold"
+      ],
+      "corpus_calls": 0
+    },
+    "vadnetPreprocess": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "validateAudioPlugin": {
+      "in_numkit": false,
+      "section": "Audio Plugin Creation and Hosting",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "-keeptestbench",
+        "-nomex"
+      ],
+      "namevalues": [
+        "-audioconfig"
+      ],
+      "corpus_calls": 0
+    },
+    "vggish": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "vggishEmbeddings": {
+      "in_numkit": false,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "ApplyPCA",
+        "OverlapPercentage"
+      ],
+      "corpus_calls": 0
+    },
+    "vggishFeatures": {
+      "in_numkit": false,
+      "section": "AI for Audio > Feature Extraction",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "ApplyPCA",
+        "OverlapPercentage"
+      ],
+      "corpus_calls": 0
+    },
+    "vggishPreprocess": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "OverlapPercentage"
+      ],
+      "corpus_calls": 0
+    },
+    "visqol": {
+      "in_numkit": false,
+      "section": "Psychoacoustics",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "MOS",
+        "MOS and NSIM",
+        "NSIM",
+        "audio",
+        "speech"
+      ],
+      "namevalues": [
+        "Mode",
+        "OutputMetric",
+        "ScaleMOS",
+        "SearchWindowSize"
+      ],
+      "corpus_calls": 0
+    },
+    "visualize": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "wavetableSynthesizer": {
+      "in_numkit": false,
+      "section": "Audio I/O and Waveform Generation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "weightingFilter": {
+      "in_numkit": false,
+      "section": "Audio Processing Algorithm Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [
+        "A-weighting",
+        "C-weighting",
+        "K-weighting"
+      ],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "yamnet": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "yamnetGraph": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "yamnetPreprocess": {
+      "in_numkit": false,
+      "section": "AI for Audio > Pretrained Models",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [
+        "OverlapPercentage"
+      ],
+      "corpus_calls": 0
+    }
+  }
+}

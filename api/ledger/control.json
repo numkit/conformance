@@ -1,0 +1,4879 @@
+{
+  "schema_version": 1,
+  "domain": "control",
+  "reference": "MATLAB R2025b",
+  "summary": {
+    "total_cataloged": 325,
+    "in_scope": 323,
+    "out_of_scope": 2,
+    "registered_in_numkit": 54,
+    "in_scope_and_in_numkit": 52
+  },
+  "functions": {
+    "AnalysisPoint": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning MATLAB Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "RespConfig": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > LPV and LTV Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "abs": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Interconnection",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1770
+    },
+    "absorbDelay": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Models with Time Delays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "acker": {
+      "in_numkit": true,
+      "section": "Core / Builtin",
+      "arity": [
+        3,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "addBlock": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "addOpening": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "addPoint": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "addResponse": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "allmargin": {
+      "in_numkit": true,
+      "section": "Linear Analysis > Stability Analysis",
+      "arity": [
+        1,
+        6
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "append": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 13
+    },
+    "augoffset": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "augstate": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "balreal": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        4
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "balred": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3
+    },
+    "balredOptions": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bandwidth": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Time and Frequency Domain Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3
+    },
+    "bdqz": {
+      "in_numkit": false,
+      "section": "Matrix Computations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bdschur": {
+      "in_numkit": false,
+      "section": "Matrix Computations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "blkdiag": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Interconnection",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 14
+    },
+    "bode": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        1,
+        6
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 61
+    },
+    "bodemag": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Time and Frequency Domain Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bodeoptions": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "bodeplot": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 6
+    },
+    "c2d": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > LPV and LTV Models",
+      "arity": [
+        2,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 7
+    },
+    "c2dOptions": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Transformation > Continuous-Discrete Conversion",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "canon": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "care": {
+      "in_numkit": true,
+      "section": "Matrix Computations",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "chgFreqUnit": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "chgTimeUnit": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "clone": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State Estimation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "codegen": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Gain Scheduling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "compreal": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "conj": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Interconnection",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 149
+    },
+    "connect": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 4
+    },
+    "connectOptions": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Interconnection",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "correct": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State Estimation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "covar": {
+      "in_numkit": true,
+      "section": "Linear Analysis > Time and Frequency Domain Analysis",
+      "arity": [
+        2,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ctranspose": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Interconnection",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ctrb": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        1,
+        2
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 5
+    },
+    "ctrbf": {
+      "in_numkit": false,
+      "section": "Matrix Computations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ctrlpref": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "d2c": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > LPV and LTV Models",
+      "arity": [
+        1,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "d2cOptions": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Transformation > Continuous-Discrete Conversion",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "d2d": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > LPV and LTV Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "d2dOptions": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Transformation > Continuous-Discrete Conversion",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "damp": {
+      "in_numkit": true,
+      "section": "Linear Analysis > Stability Analysis",
+      "arity": [
+        1,
+        2
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "dare": {
+      "in_numkit": true,
+      "section": "Matrix Computations",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "db2mag": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Time and Frequency Domain Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "dcgain": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        1,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 10
+    },
+    "delay2z": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Models with Time Delays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "delayss": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Models with Time Delays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dlqr": {
+      "in_numkit": true,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State-Space Control Design",
+      "arity": [
+        4,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dlyap": {
+      "in_numkit": true,
+      "section": "Matrix Computations",
+      "arity": [
+        2,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dlyapchol": {
+      "in_numkit": false,
+      "section": "Matrix Computations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "drss": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Numeric Linear Time-Invariant Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "dsort": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Stability Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dss": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Numeric Linear Time-Invariant Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dss2ss": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "dssdata": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "esort": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Stability Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "estim": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State-Space Control Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "evalGoal": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Tuning, Analysis, and Validation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "evalSpec": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Tuning, Analysis, and Validation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "evalSurf": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Gain Scheduling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "evalfr": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        2,
+        2
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "exp": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Models with Time Delays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 961
+    },
+    "extendedKalmanFilter": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State Estimation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fcat": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Interconnection",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fdel": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Interconnection",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "feedback": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        2,
+        10
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 18
+    },
+    "filt": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Numeric Linear Time-Invariant Models",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 4
+    },
+    "findop": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fixInput": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fnorm": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Time and Frequency Domain Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fourierBasis": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Gain Scheduling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "frd": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Numeric Linear Time-Invariant Models",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 7
+    },
+    "frdata": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "frdfun": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "freqresp": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        2,
+        6
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 46
+    },
+    "freqsep": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "freqsepOptions": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Modal and Spectral Decompositions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "fselect": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Interconnection",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "full": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "gcare": {
+      "in_numkit": false,
+      "section": "Matrix Computations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gdare": {
+      "in_numkit": false,
+      "section": "Matrix Computations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "generateJacobianFcn": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State Estimation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gensig": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Time and Frequency Domain Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "get": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1463
+    },
+    "getBlockParam": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getBlockRateConversion": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getBlockValue": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getCompSensitivity": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getComponents": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Transformation > Model Type Conversion",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "getData": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Gain Scheduling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getDelayModel": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getGainCrossover": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Time and Frequency Domain Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getGoal": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Gain Scheduling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getIOTransfer": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getLFTModel": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getLoopTransfer": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getOpenings": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getPIDLoopResponse": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > PID Controller Tuning",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getPassiveIndex": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Passivity and Sector Bounds",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getPeakGain": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Time and Frequency Domain Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getPoints": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getSectorCrossover": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Passivity and Sector Bounds",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getSectorIndex": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Passivity and Sector Bounds",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getSensitivity": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getStateEstimate": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State Estimation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getTestValue": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > LPV and LTV Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getUR": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getValue": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getoptions": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "getx0": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "gram": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        2,
+        2
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 9
+    },
+    "gramOptions": {
+      "in_numkit": false,
+      "section": "Matrix Computations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hasInternalDelay": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Models with Time Delays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hasdelay": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Models with Time Delays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hinfnorm": {
+      "in_numkit": true,
+      "section": "Core / Builtin",
+      "arity": [
+        1,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hsvd": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "hsvdOptions": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hsvoptions": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "hsvplot": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "icare": {
+      "in_numkit": false,
+      "section": "Matrix Computations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "idare": {
+      "in_numkit": false,
+      "section": "Matrix Computations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "imp2exp": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "impulse": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        1,
+        6
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 29
+    },
+    "impulseplot": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "initial": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        2,
+        6
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "initialize": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State Estimation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "initialplot": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "interface": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "interp": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Interconnection",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "inv": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 134
+    },
+    "iopzmap": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Stability Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "iopzplot": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isParametric": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isPassive": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Passivity and Sector Bounds",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isct": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        1,
+        1
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isdt": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        1,
+        1
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "isempty": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1021
+    },
+    "isfinite": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 25
+    },
+    "isproper": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "isreal": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 46
+    },
+    "isstable": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        1,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        4
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 9
+    },
+    "kalman": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State Estimation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "kalmd": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State Estimation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lft": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "linearize": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "linearizeInput": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "linearizeOptions": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "linearizeOutput": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "linio": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "looptune": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Loop-Shaping Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "looptuneOptions": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Loop-Shaping Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "looptuneSetup": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Loop-Shaping Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "loopview": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Loop-Shaping Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lpvss": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > LPV and LTV Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lqg": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State-Space Control Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lqgreg": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State-Space Control Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lqgtrack": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State-Space Control Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lqi": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State-Space Control Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lqr": {
+      "in_numkit": true,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State-Space Control Design",
+      "arity": [
+        4,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 10
+    },
+    "lqrd": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State-Space Control Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lqry": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State-Space Control Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lsim": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        3,
+        7
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 48
+    },
+    "lsiminfo": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Time and Frequency Domain Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lsimplot": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ltvss": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > LPV and LTV Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lyap": {
+      "in_numkit": true,
+      "section": "Matrix Computations",
+      "arity": [
+        2,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "lyapchol": {
+      "in_numkit": false,
+      "section": "Matrix Computations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mag2db": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Time and Frequency Domain Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 5
+    },
+    "make1DOF": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Transformation > Model Type Conversion",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "make2DOF": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Transformation > Model Type Conversion",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "margin": {
+      "in_numkit": true,
+      "section": "Linear Analysis > Stability Analysis",
+      "arity": [
+        1,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        4
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 8
+    },
+    "mechss": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "mechssdata": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "merge": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "minreal": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        1,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "modalreal": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "modalsep": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "modalsum": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "modred": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "modsep": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Modal and Spectral Decompositions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "nblocks": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ndBasis": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Gain Scheduling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ndims": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 14
+    },
+    "ngrid": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "nichols": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 5
+    },
+    "nicholsoptions": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "nicholsplot": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "nmodels": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Arrays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "norm": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Time and Frequency Domain Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 529
+    },
+    "nyquist": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        1,
+        6
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 5
+    },
+    "nyquistoptions": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "nyquistplot": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "obsv": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        1,
+        2
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 7
+    },
+    "obsvf": {
+      "in_numkit": false,
+      "section": "Matrix Computations",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "openloopeditor": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "order": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        1,
+        1
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 25
+    },
+    "pade": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Models with Time Delays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "parallel": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "particleFilter": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State Estimation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "passiveplot": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "permute": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Arrays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 19
+    },
+    "pid": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Numeric Linear Time-Invariant Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pid2": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Numeric Linear Time-Invariant Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pidTuner": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > PID Controller Tuning",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "piddata": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "piddata2": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pidstd": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Numeric Linear Time-Invariant Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pidstd2": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Numeric Linear Time-Invariant Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pidstddata": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pidstddata2": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pidtune": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > PID Controller Tuning",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pidtuneOptions": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > PID Controller Tuning",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "place": {
+      "in_numkit": true,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State-Space Control Design",
+      "arity": [
+        3,
+        3
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "pole": {
+      "in_numkit": true,
+      "section": "Linear Analysis > Stability Analysis",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "polyBasis": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Gain Scheduling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "predict": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State Estimation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 9
+    },
+    "prescale": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "process": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "psample": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > LPV and LTV Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pzmap": {
+      "in_numkit": true,
+      "section": "Linear Analysis > Stability Analysis",
+      "arity": [
+        1,
+        4
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pzoptions": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "pzplot": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "realp": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning MATLAB Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "reducespec": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "refresh": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "reg": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State-Space Control Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "removeAllOpenings": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "removeAllPoints": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "removeBlock": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "removeOpening": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "removePoint": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "replaceBlock": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "repsys": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Arrays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "reshape": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Arrays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 413
+    },
+    "residual": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State Estimation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rlocus": {
+      "in_numkit": true,
+      "section": "Control System Design and Tuning > Classical Control Design",
+      "arity": [
+        1,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "rlocusplot": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rsampleBlock": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "rss": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Numeric Linear Time-Invariant Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sample": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > LPV and LTV Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 5
+    },
+    "sampleBlock": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sectorplot": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Passivity and Sector Bounds",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sectorplotoptions": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Passivity and Sector Bounds",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "series": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        2,
+        10
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 10
+    },
+    "set": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 3327
+    },
+    "setBlockParam": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "setBlockRateConversion": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "setBlockValue": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "setData": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Gain Scheduling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "setDelayModel": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Models with Time Delays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "setTestValue": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > LPV and LTV Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "setValue": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 5
+    },
+    "setoptions": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sgrid": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "showBlockValue": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "showStateInfo": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "showTunable": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Tunable Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sigma": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 38
+    },
+    "sigmaoptions": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sigmaplot": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sisoinit": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Classical Control Design",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "size": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2281
+    },
+    "slTuner": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "slTunerOptions": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sminDAE": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sminreal": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > LPV and LTV Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sparss": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sparssdata": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "spectralfact": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Modal and Spectral Decompositions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "spy": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 13
+    },
+    "ss": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Numeric Linear Time-Invariant Models",
+      "arity": [
+        4,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 46
+    },
+    "ss2ss": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        2,
+        5
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ssInterpolant": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > LPV and LTV Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ssdata": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "ssequiv": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "stabsep": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "stabsepOptions": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Modal and Spectral Decompositions",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "stack": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Arrays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    },
+    "step": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Sparse State-Space Models",
+      "arity": [
+        1,
+        6
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 61
+    },
+    "stepDataOptions": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Time and Frequency Domain Analysis",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "stepinfo": {
+      "in_numkit": true,
+      "section": "Linear Analysis > Time and Frequency Domain Analysis",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "stepplot": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "strseq": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Interconnection",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "sumblk": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Interconnection",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "svd": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 118
+    },
+    "systune": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Tuning, Analysis, and Validation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "systuneOptions": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Tuning, Analysis, and Validation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tf": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Numeric Linear Time-Invariant Models",
+      "arity": [
+        2,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 50
+    },
+    "tfdata": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        2,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 5
+    },
+    "thiran": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Models with Time Delays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "timeoptions": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "totaldelay": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Models with Time Delays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tunableGain": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning MATLAB Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tunablePID": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning MATLAB Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tunablePID2": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning MATLAB Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tunableSS": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning MATLAB Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tunableSurface": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Gain Scheduling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tunableTF": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning MATLAB Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "tzero": {
+      "in_numkit": true,
+      "section": "Linear Analysis > Stability Analysis",
+      "arity": [
+        1,
+        6
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "unscentedKalmanFilter": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > State-Space Control Design and Estimation > State Estimation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "update": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Order Reduction",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 19
+    },
+    "updateSystem": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "upsample": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Model Transformation > Continuous-Discrete Conversion",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "varyingGoal": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Gain Scheduling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "viewGoal": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Tuning, Analysis, and Validation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "viewSpec": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Tuning, Analysis, and Validation",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "viewSurf": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Gain Scheduling",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "voidModel": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > Model Arrays",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "writeBlockValue": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "writeLookupTableData": {
+      "in_numkit": false,
+      "section": "Control System Design and Tuning > Multiloop, Multiobjective Tuning > Programmatic Tuning > Setup for Tuning Simulink Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "xelim": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "xperm": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "xsort": {
+      "in_numkit": false,
+      "section": "Dynamic System Models > Linear System Representation > State-Space Models",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "zero": {
+      "in_numkit": true,
+      "section": "Linear Analysis > Stability Analysis",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 1
+    },
+    "zgrid": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "zoomcp": {
+      "in_numkit": false,
+      "section": "Linear Analysis > Plot Customization",
+      "arity": [
+        0,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 0
+    },
+    "zpk": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Numeric Linear Time-Invariant Models",
+      "arity": [
+        3,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 38
+    },
+    "zpkdata": {
+      "in_numkit": true,
+      "section": "Dynamic System Models > Linear System Representation > Model Attributes",
+      "arity": [
+        1,
+        null
+      ],
+      "syntax_count": 1,
+      "nargout_forms": [
+        1,
+        3
+      ],
+      "flags": [],
+      "namevalues": [],
+      "corpus_calls": 2
+    }
+  }
+}
