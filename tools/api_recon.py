@@ -9,7 +9,8 @@ Combines three local sources (read-only):
   2. Real-world `.m` corpus call-site scanner (`../qa/fieldtest/corpus/work`),
      extracting empirical call frequency, observed `nargout` forms, and string flags.
   3. NumKit core function inventory (`../qa/audits/baselines/arity_reference.json`
-     and `registerFunction(...)` in `../numkit/src/`).
+     and `manifest.json` / `registerFunction*` / `entry*` under `../bundle/modules/*`
+     or `NUMKIT_BUNDLE_DIR/modules/*`).
 
 Writes:
   - `.cache/api_recon_<domain>.json` (detailed local recon cache, gitignored)
@@ -40,7 +41,11 @@ CACHE_DIR = ROOT / ".cache"
 LEDGER_DIR = ROOT / "api" / "ledger"
 
 DOMAIN_MAP = {
-    "core": (["matlab"], ["matlab"], ["numkit", "ops", "linalg", "ode"]),
+    "core": (
+        ["matlab"],
+        ["matlab"],
+        ["numkit", "math", "linalg", "ode", "optim", "dsp", "io", "hdf5", "str", "time", "table"],
+    ),
     "signal": (["signal", "dsp"], ["signal", "dsp"], ["signal", "dsp"]),
     "stats": (["stats", "curvefit"], ["stats", "curvefit"], ["stats"]),
     "image": (["images"], ["images"], ["image"]),
@@ -51,6 +56,11 @@ DOMAIN_MAP = {
     "optim": (["optim"], ["optim"], ["optim"]),
     "cas": (["symbolic"], ["symbolic"], ["cas"]),
 }
+
+OPTIM_TOOLBOX_FNS = frozenset({
+    "fmincon", "fminunc", "linprog", "quadprog",
+    "lsqnonlin", "lsqcurvefit", "lsqlin", "fsolve", "optimoptions",
+})
 
 # Sections in `help/matlab/helpfuncbycat.xml` that belong to GUI / desktop / external
 # language bridges rather than the computational & language core.
@@ -274,31 +284,55 @@ def load_numkit_inventory(domain: str) -> dict[str, dict[str, Any]]:
             if IDENT_RE.match(fn):
                 inv[fn] = {"min": bounds.get("min"), "max": bounds.get("max")}
 
+    bundle_mods = Path(os.environ.get("NUMKIT_BUNDLE_DIR", ROOT.parent / "bundle")).resolve() / "modules"
     _, _, nk_mods = DOMAIN_MAP[domain]
     patterns = [
-        re.compile(r'registerFunction\(\s*"([a-zA-Z][a-zA-Z0-9_]*)"\s*,'),
-        re.compile(r'registerFunction\(\s*"[^"]*"\s*,\s*"([a-zA-Z][a-zA-Z0-9_]*)"'),
+        re.compile(r'registerFunction(?:IfAbsent)?\(\s*"([a-zA-Z][a-zA-Z0-9_]*)"\s*,'),
+        re.compile(r'registerFunction(?:IfAbsent)?\(\s*"[^"]*"\s*,\s*"([a-zA-Z][a-zA-Z0-9_]*)"'),
         re.compile(r'\breg\(\s*"[^"]*"\s*,\s*"([a-zA-Z][a-zA-Z0-9_]*)"'),
         re.compile(r'\bentry\w*\s*<\s*"([a-zA-Z][a-zA-Z0-9_]*)"'),
         re.compile(r'\{\s*"([a-zA-Z][a-zA-Z0-9_]*)"\s*,\s*&?[a-zA-Z0-9_:]+_reg\b'),
         re.compile(r'registerMethod\(\s*"[a-zA-Z0-9_]+"\s*,\s*"([a-zA-Z][a-zA-Z0-9_]*)"'),
     ]
+
+    def _accept_fn(mod_name: str, fn: str) -> bool:
+        if not IDENT_RE.match(fn) or fn in ("cas", "name"):
+            return False
+        if mod_name == "optim":
+            if domain == "core" and fn in OPTIM_TOOLBOX_FNS:
+                return False
+            if domain == "optim" and fn not in OPTIM_TOOLBOX_FNS:
+                return False
+        return True
+
     for mod_name in nk_mods:
-        mod_src = ROOT.parent / mod_name / "src"
+        cand_bundle = bundle_mods / mod_name
+        mod_dir = cand_bundle if cand_bundle.is_dir() else (ROOT.parent / mod_name)
+        manifest = mod_dir / "manifest.json"
+        if manifest.is_file():
+            try:
+                man_doc = json.loads(manifest.read_text(encoding="utf-8"))
+                for exp in (man_doc.get("exports") or man_doc.get("functions") or []):
+                    fn = str(exp).split(".")[-1]
+                    if _accept_fn(mod_name, fn):
+                        inv.setdefault(fn, {"min": None, "max": None})
+            except Exception:
+                pass
+        mod_src = mod_dir / "src"
         if mod_src.exists():
             for cpp in mod_src.rglob("*.*pp"):
                 txt = cpp.read_text(encoding="utf-8", errors="ignore")
                 for pat in patterns:
                     for m in pat.finditer(txt):
                         fn = m.group(1)
-                        if fn not in ("cas", "name"):
+                        if _accept_fn(mod_name, fn):
                             inv.setdefault(fn, {"min": None, "max": None})
 
     if domain == "cas":
         for extra_cas in ("sym", "syms", "symfun"):
             inv.setdefault(extra_cas, {"min": None, "max": None})
     elif domain == "optim":
-        for extra_opt in ("fmincon", "fminunc", "linprog", "quadprog", "lsqnonlin", "lsqcurvefit", "lsqlin", "fsolve", "optimoptions"):
+        for extra_opt in OPTIM_TOOLBOX_FNS:
             inv.setdefault(extra_opt, {"min": None, "max": None})
     return inv
 

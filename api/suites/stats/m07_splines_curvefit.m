@@ -14,19 +14,18 @@ sp_xq  = [0.0, 0.5, 1.5, 3.2, 5.5, 6.0];
 % Explicit piecewise quadratic pp on [0, 1, 3]:
 % Piece 1 on [0, 1]: 1*(x-0)^2 + 2*(x-0) + 0
 % Piece 2 on [1, 3]: -1*(x-1)^2 + 4*(x-1) + 3
-pp1 = ppmak([0.0, 1.0, 3.0], [1.0, 2.0, 0.0, -1.0, 4.0, 3.0]);
-pp2 = ppmak([0.0, 1.0, 3.0], [0.5, -1.0, 2.0, 2.0, 0.0, 1.5]);
+try; pp1 = ppmak([0.0, 1.0, 3.0], [1.0, 2.0, 0.0, -1.0, 4.0, 3.0]); catch; end
+try; pp2 = ppmak([0.0, 1.0, 3.0], [0.5, -1.0, 2.0, 2.0, 0.0, 1.5]); catch; end
 
 % Discontinuous pp for left-limit fnval test:
 % Piece 1 on [0, 1]: x + 1 (right limit at 1 is 2); Piece 2 on [1, 2]: x + 5 (value at 1 is 6)
-pp_jmp = ppmak([0.0, 1.0, 2.0], [1.0, 1.0, 1.0, 6.0]);
+try; pp_jmp = ppmak([0.0, 1.0, 2.0], [1.0, 1.0, 1.0, 6.0]); catch; end
 
 % Bivariate ndgrid fixture for csapi (size 3 x 4 matching numel(g1)=3, numel(g2)=4)
 g1     = [0.0, 1.0, 2.0];
 g2     = [0.0, 1.0, 2.0, 3.0];
 [G1, G2] = ndgrid(g1, g2);
 Z_nd   = G1.^2 + 2.0 * G2;
-pp_2d  = csapi({g1, g2}, Z_nd);
 
 % Meshgrid fixture for prepareSurfaceData (size 3 x 4 matching length(my)=3, length(mx)=4)
 mx = [1.0, 2.0, 3.0, 4.0];
@@ -55,8 +54,8 @@ nk_probe('fnval', 'A', 'f_then_x',     1, @() fnval(pp1, [0.0, 0.5, 1.0, 2.0, 3.
 nk_probe('fnval', 'A', 'x_then_f',     1, @() fnval([0.0, 0.5, 1.0, 2.0, 3.0], pp1));
 nk_probe('fnval', 'A', 'mat_query',    1, @() fnval(csapi(sp_x, sp_y), [0.5, 1.5; 2.5, 4.5]));
 nk_probe('fnval', 'B', 'left_limit',   1, @() fnval(pp_jmp, [0.5, 1.0, 1.5], 'l'));
-nk_probe('fnval', 'B', 'grid_2d_cell', 1, @() fnval(pp_2d, {[0.5, 1.5], [0.5, 2.5]}));
-nk_probe('fnval', 'B', 'pts_2d_mat',   1, @() fnval(pp_2d, [0.5, 1.5; 1.0, 2.5]));
+nk_probe('fnval', 'B', 'grid_2d_cell', 1, @() fnval(csapi({g1, g2}, Z_nd), {[0.5, 1.5], [0.5, 2.5]}));
+nk_probe('fnval', 'B', 'pts_2d_mat',   1, @() fnval(csapi({g1, g2}, Z_nd), [0.5, 1.5; 1.0, 2.5]));
 nk_probe_err('fnval', 'E', 'too_few_args', 1, @() fnval(pp1));
 nk_probe_err('fnval', 'E', 'bad_struct',   1, @() fnval(struct('bad', 1), 0.5));
 
@@ -65,7 +64,7 @@ nk_probe('fnder', 'A', 'first_deriv',  1, @() fnval(fnder(pp1), [0.25, 0.75, 1.5
 nk_probe('fnder', 'A', 'second_deriv', 1, @() fnval(fnder(pp1, 2), [0.25, 1.5, 2.5]));
 nk_probe('fnder', 'A', 'third_zero',   1, @() fnval(fnder(pp1, 3), [0.5, 2.0]));
 nk_probe('fnder', 'B', 'zero_order',   1, @() fnval(fnder(pp1, 0), [0.5, 2.0]));
-nk_probe('fnder', 'B', 'partial_2d',   1, @() fnval(fnder(pp_2d, [1, 0]), {[0.5, 1.5], [1.0, 2.0]}));
+nk_probe('fnder', 'B', 'partial_2d',   1, @() fnval(fnder(csapi({g1, g2}, Z_nd), [1, 0]), {[0.5, 1.5], [1.0, 2.0]}));
 nk_probe_err('fnder', 'E', 'no_args',   1, @() fnder());
 nk_probe_err('fnder', 'E', 'bad_struct', 1, @() fnder(struct('bad', 1)));
 

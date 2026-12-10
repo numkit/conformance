@@ -3050,11 +3050,11 @@
       "expect": "error",
       "vars": {}
     },
-    "regexp|E|nout7_too_many": {
+    "regexp|E|nout8_too_many": {
       "fn": "regexp",
       "axis": "E",
-      "probe_id": "nout7_too_many",
-      "nout": 7,
+      "probe_id": "nout8_too_many",
+      "nout": 8,
       "tol": 0.0,
       "expect": "error",
       "vars": {}
@@ -4693,11 +4693,11 @@
       "expect": "error",
       "vars": {}
     },
-    "regexpi|E|nout7_too_many": {
+    "regexpi|E|nout8_too_many": {
       "fn": "regexpi",
       "axis": "E",
-      "probe_id": "nout7_too_many",
-      "nout": 7,
+      "probe_id": "nout8_too_many",
+      "nout": 8,
       "tol": 0.0,
       "expect": "error",
       "vars": {}

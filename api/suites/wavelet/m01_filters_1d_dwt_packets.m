@@ -8,8 +8,8 @@ x32   = sin(2 * pi * t32 / 16) + 0.5 * cos(2 * pi * t32 / 6) + 0.1 * ((-1) .^ t3
 x32_r = x32';
 x15   = sin((1:15) * 0.7) + 0.25 * (1:15);
 M6x8  = reshape(sin((1:48) * 0.45) + 0.3 * cos((1:48) * 1.1), 6, 8);
-[LoD_db2, HiD_db2, LoR_db2, HiR_db2] = wfilters('db2');
-[c_w3, l_w3] = wavedec(x32, 3, 'db2');
+try; [LoD_db2, HiD_db2, LoR_db2, HiR_db2] = wfilters('db2'); catch; end
+try; [c_w3, l_w3] = wavedec(x32, 3, 'db2'); catch; end
 
 %% ========================================================================
 %% wfilters, dbwavf, coifwavf, symwavf, orthfilt, qmf, wrev
@@ -173,13 +173,12 @@ nk_probe('dwt', 'D', 'row_odd_len',      2, @() dwt(x15, 'haar'));
 nk_probe_err('dwt', 'E', 'bad_wname',    2, @() dwt(x32, '__bad__'));
 nk_probe_err('dwt', 'E', 'bad_mode',     2, @() dwt(x32, 'db2', 'mode', '__bad__'));
 
-[cA_s, cD_s] = dwt(x32, 'db2');
-[cA_p, cD_p] = dwt(x32, 'db2', 'mode', 'per');
-[cA_o, cD_o] = dwt(x15, 'db2');
+try; [cA_s, cD_s] = dwt(x32, 'db2'); catch; end
+try; [cA_o, cD_o] = dwt(x15, 'db2'); catch; end
 nk_probe('idwt', 'A', 'wname_roundtrip',   1, @() idwt(cA_s, cD_s, 'db2'));
 nk_probe('idwt', 'A', 'explicit_len_odd',  1, @() idwt(cA_o, cD_o, 'db2', numel(x15)));
 nk_probe('idwt', 'A', 'explicit_filters',  1, @() idwt(cA_s, cD_s, LoR_db2, HiR_db2, numel(x32)));
-nk_probe('idwt', 'B', 'mode_per_roundtrip', 1, @() idwt(cA_p, cD_p, 'db2', numel(x32), 'mode', 'per'));
+nk_probe('idwt', 'B', 'mode_per_roundtrip', 1, @() h_idwt_per_rt(x32));
 nk_probe('idwt', 'D', 'approx_only_empty_d', 1, @() idwt(cA_s, [], 'db2', numel(x32)));
 nk_probe('idwt', 'D', 'detail_only_empty_a', 1, @() idwt([], cD_s, 'db2', numel(x32)));
 nk_probe_err('idwt', 'E', 'len_mismatch_ad', 1, @() idwt(cA_s, cD_s(1:end-2), 'db2'));
@@ -234,9 +233,9 @@ nk_probe('haart', 'B', 'integer_flag',   2, @() haart(x_int32_dbl, 2, 'integer')
 nk_probe('haart', 'D', 'matrix_cols',    2, @() haart([x32(1:8), 2 * x32(9:16)], 2));
 nk_probe_err('haart', 'E', 'lev_too_high', 2, @() haart(x32(1:8), 6));
 
-[ha1, hd1] = haart(x32, 1);
-[ha_f, hd_f] = haart(x32(1:16));
-[ha_i, hd_i] = haart(x_int32_dbl, 2, 'integer');
+try; [ha1, hd1] = haart(x32, 1); catch; end
+try; [ha_f, hd_f] = haart(x32(1:16)); catch; end
+try; [ha_i, hd_i] = haart(x_int32_dbl, 2, 'integer'); catch; end
 nk_probe('ihaart', 'A', 'lev1_roundtrip', 1, @() ihaart(ha1, hd1));
 nk_probe('ihaart', 'A', 'full_roundtrip', 1, @() ihaart(ha_f, hd_f));
 nk_probe('ihaart', 'A', 'partial_level',  1, @() ihaart(ha_f, hd_f, 2));
@@ -253,7 +252,7 @@ nk_probe('wpdec', 'D', 'row_input_rec',   1, @() h_unbox_wpdec(x32_r, 2, 'sym2')
 nk_probe_err('wpdec', 'E', 'bad_wname',   1, @() wpdec(x32, 2, '__bad__'));
 nk_probe_err('wpdec', 'E', 'neg_lev_err', 1, @() wpdec(x32, -1, 'db2'));
 
-T_wp2 = wpdec(x32, 2, 'db2');
+try; T_wp2 = wpdec(x32, 2, 'db2'); catch; end
 nk_probe('wpcoef', 'A', 'root_def_node0', 1, @() wpcoef(T_wp2));
 nk_probe('wpcoef', 'A', 'linear_node_1',  1, @() wpcoef(T_wp2, 1));
 nk_probe('wpcoef', 'A', 'dep_pos_2_1',    1, @() wpcoef(T_wp2, [2, 1]));
@@ -332,4 +331,9 @@ function out = h_unbox_besttree_2(T, x)
     [B, E] = besttree(T);
     x_rec = wprec(B);
     out = {max(abs(x_rec(:) - x(:))) < 1e-11, ~isempty(E) && all(isfinite(E(:)))};
+end
+
+function y = h_idwt_per_rt(x)
+    [cA_p, cD_p] = dwt(x, 'db2', 'mode', 'per');
+    y = idwt(cA_p, cD_p, 'db2', numel(x), 'mode', 'per');
 end

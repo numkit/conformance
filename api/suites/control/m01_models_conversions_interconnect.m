@@ -7,23 +7,23 @@ A_c = [-2.0, 1.0; 0.0, -3.0];
 B_c = [1.0; 1.0];
 C_c = [1.0, 0.5];
 D_c = 0.0;
-sys_ss_c = ss(A_c, B_c, C_c, D_c);
+try; sys_ss_c = ss(A_c, B_c, C_c, D_c); catch; end
 
 A_d = [0.6, 0.2; 0.0, 0.4];
 B_d = [0.5; 1.0];
 C_d = [1.0, -0.5];
 D_d = 0.1;
-sys_ss_d = ss(A_d, B_d, C_d, D_d, 0.1);
+try; sys_ss_d = ss(A_d, B_d, C_d, D_d, 0.1); catch; end
 
-sys_tf_c  = tf([1.0, 2.0], [1.0, 5.0, 6.0]);
-sys_tf_c2 = tf([2.0], [1.0, 4.0]);
-sys_tf_d  = tf([0.5, 0.25], [1.0, -0.7, 0.1], 0.1);
+try; sys_tf_c  = tf([1.0, 2.0], [1.0, 5.0, 6.0]); catch; end
+try; sys_tf_c2 = tf([2.0], [1.0, 4.0]); catch; end
+try; sys_tf_d  = tf([0.5, 0.25], [1.0, -0.7, 0.1], 0.1); catch; end
 
 A_mimo = [-1.0, 0.2; 0.0, -2.0];
 B_mimo = [1.0, 0.0; 0.5, 1.0];
 C_mimo = [1.0, 0.0; 0.0, 1.0];
 D_mimo = [0.0, 0.1; 0.0, 0.0];
-sys_mimo = ss(A_mimo, B_mimo, C_mimo, D_mimo);
+try; sys_mimo = ss(A_mimo, B_mimo, C_mimo, D_mimo); catch; end
 
 w_grid = [0.2; 1.0; 4.0];
 
@@ -248,7 +248,8 @@ nk_probe_err('order', 'E', 'too_many_out', 2, @() order(sys_tf_c));
 %% Local Canonical Unboxing Helpers
 %% ========================================================================
 function out = h_unbox_tf(sys)
-    [numC, denC, ts] = tfdata(sys);
+    [numC, denC] = tfdata(sys);
+    ts = sys.Ts;
     for k = 1:numel(denC)
         d = denC{k};
         n = numC{k};
@@ -268,17 +269,20 @@ function out = h_unbox_tf(sys)
 end
 
 function out = h_unbox_filt(sys)
-    [num, den, ts] = tfdata(sys, 'v');
+    [num, den] = tfdata(sys, 'v');
+    ts = sys.Ts;
     out = {class(sys), size(sys), double(ts), isdt(sys), numel(num), numel(den)};
 end
 
 function out = h_unbox_ss_exact(sys)
-    [a, b, c, d, ts] = ssdata(sys);
+    [a, b, c, d] = ssdata(sys);
+    ts = sys.Ts;
     out = {class(sys), size(sys), double(ts), a, b, c, d};
 end
 
 function out = h_unbox_frd(sys)
-    [resp, freq, ts] = frdata(sys);
+    [resp, freq] = frdata(sys);
+    ts = sys.Ts;
     out = {class(sys), size(sys), double(ts), reshape(resp, 1, []), freq(:)};
 end
 

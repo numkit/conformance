@@ -70,7 +70,7 @@ nk_probe_err('regexp', 'E', 'unknown_option', 1, @() regexp('abc', 'a', 'not_a_v
 nk_probe_err('regexp', 'E', 'mismatched_cell_sizes', 1, @() regexp({'a', 'b'}, {'a', 'b', 'c'}));
 nk_probe_err('regexp', 'E', 'numeric_text_err', 1, @() regexp(123, 'a'));
 nk_probe_err('regexp', 'E', 'numeric_pat_err', 1, @() regexp('abc', 123));
-nk_probe_err('regexp', 'E', 'nout7_too_many', 7, @() regexp('abc', 'a'));
+nk_probe_err('regexp', 'E', 'nout8_too_many', 8, @() regexp('abc', 'a'));
 
 %% regexpi — Axis A: case-insensitive matching & backreferences
 nk_probe('regexpi', 'A', 'start_icase_basic', 1, @() regexpi('AbC abc aBc ABC', 'abc'));
@@ -118,7 +118,7 @@ nk_probe_err('regexpi', 'E', 'unknown_option', 1, @() regexpi('abc', 'a', 'bad_o
 nk_probe_err('regexpi', 'E', 'mismatched_cells', 1, @() regexpi({'a', 'b', 'c'}, {'a', 'b'}));
 nk_probe_err('regexpi', 'E', 'numeric_text_err', 1, @() regexpi(123, 'a'));
 nk_probe_err('regexpi', 'E', 'numeric_pat_err', 1, @() regexpi('abc', 123));
-nk_probe_err('regexpi', 'E', 'nout7_too_many', 7, @() regexpi('abc', 'a'));
+nk_probe_err('regexpi', 'E', 'nout8_too_many', 8, @() regexpi('abc', 'a'));
 
 %% regexprep — Axis A: replacements, positional/named backreferences, chained cells
 nk_probe('regexprep', 'A', 'global_basic_char', 1, @() regexprep('a1 b22 c333', '\d+', '#'));

@@ -14,8 +14,7 @@ G_std74    = [1, 1, 0, 1, 0, 0, 0; 0, 1, 1, 0, 1, 0, 0; 1, 1, 1, 0, 0, 1, 0; 1, 
 H_std74    = [1, 0, 0, 1, 0, 1, 1; 0, 1, 0, 1, 1, 1, 0; 0, 0, 1, 0, 1, 1, 1];
 
 % Convolutional coding & Viterbi fixtures
-trel_12 = poly2trellis(3, [7, 5]);
-trel_fb = poly2trellis(3, [7, 5], 7);
+try; trel_12 = poly2trellis(3, [7, 5]); catch; end
 conv_msg = [1; 0; 1; 1; 0; 1; 0; 0; 1; 1; 0; 0];
 conv_term = [1; 0; 1; 1; 0; 1; 0; 0; 0; 0];
 punc_34  = [1; 1; 0; 1];
@@ -126,7 +125,7 @@ nk_probe_err('poly2trellis', 'E', 'bad_octal', 1, @() poly2trellis(3, [9, 5]));
 nk_probe_err('poly2trellis', 'E', 'too_many_out', 2, @() poly2trellis(3, [7, 5]));
 
 nk_probe('istrellis', 'A', 'valid_trel_true',  1, @() istrellis(trel_12), 1e-11);
-nk_probe('istrellis', 'A', 'valid_rsc_true',   1, @() istrellis(trel_fb), 1e-11);
+nk_probe('istrellis', 'A', 'valid_rsc_true',   1, @() istrellis(poly2trellis(3, [7, 5], 7)), 1e-11);
 nk_probe('istrellis', 'C', 'two_out_valid',    2, @() istrellis(trel_12), 1e-11);
 nk_probe('istrellis', 'D', 'invalid_num_false', 1, @() istrellis(42), 1e-11);
 nk_probe('istrellis', 'D', 'bad_struct_false', 1, @() istrellis(struct('numInputSymbols', 2)), 1e-11);

@@ -6,8 +6,8 @@
 [rr, cc] = ndgrid(1:16, 1:16);
 X2d = sin(2 * pi * rr / 8) .* cos(2 * pi * cc / 12) + 0.2 * ((rr - cc) / 16);
 X2d_odd = X2d(1:13, 1:15);
-[LoD2, HiD2, LoR2, HiR2] = wfilters('db2');
-[C2, S2] = wavedec2(X2d, 2, 'db2');
+try; [LoD2, HiD2, LoR2, HiR2] = wfilters('db2'); catch; end
+try; [C2, S2] = wavedec2(X2d, 2, 'db2'); catch; end
 
 t64  = (0:63)';
 x64  = sin(2 * pi * t64 / 16) + 0.4 * cos(2 * pi * t64 / 5);
@@ -25,13 +25,12 @@ nk_probe('dwt2', 'D', 'odd_rect_sym2',    4, @() dwt2(X2d_odd, 'sym2'));
 nk_probe_err('dwt2', 'E', 'bad_wname',    4, @() dwt2(X2d, '__bad__'));
 nk_probe_err('dwt2', 'E', 'bad_mode',     4, @() dwt2(X2d, 'db2', 'mode', '__bad__'));
 
-[cA2, cH2, cV2, cD2] = dwt2(X2d, 'db2');
-[cAo, cHo, cVo, cDo] = dwt2(X2d_odd, 'db2');
-[cAp, cHp, cVp, cDp] = dwt2(X2d, 'haar', 'mode', 'per');
+try; [cA2, cH2, cV2, cD2] = dwt2(X2d, 'db2'); catch; end
+try; [cAo, cHo, cVo, cDo] = dwt2(X2d_odd, 'db2'); catch; end
 nk_probe('idwt2', 'A', 'wname_roundtrip',  1, @() idwt2(cA2, cH2, cV2, cD2, 'db2'));
 nk_probe('idwt2', 'A', 'explicit_sz_odd',  1, @() idwt2(cAo, cHo, cVo, cDo, 'db2', size(X2d_odd)));
 nk_probe('idwt2', 'A', 'explicit_filters', 1, @() idwt2(cA2, cH2, cV2, cD2, LoR2, HiR2, size(X2d)));
-nk_probe('idwt2', 'B', 'mode_per_rec',     1, @() idwt2(cAp, cHp, cVp, cDp, 'haar', size(X2d), 'mode', 'per'));
+nk_probe('idwt2', 'B', 'mode_per_rec',     1, @() h_idwt2_per_rec(X2d));
 nk_probe('idwt2', 'D', 'approx_only_empty', 1, @() idwt2(cA2, [], [], [], 'db2', size(X2d)));
 nk_probe_err('idwt2', 'E', 'sz_mismatch',  1, @() idwt2(cA2, cH2(1:end-1, :), cV2, cD2, 'db2'));
 
@@ -70,8 +69,8 @@ nk_probe('swt', 'D', 'row_vec_in',       1, @() swt(x64', 2, 'haar'));
 nk_probe_err('swt', 'E', 'non_pow2_div', 1, @() swt(x64(1:30), 3, 'db2'));
 nk_probe_err('swt', 'E', 'bad_wname',    1, @() swt(x64, 2, '__bad__'));
 
-swc_db2 = swt(x64, 3, 'db2');
-[swa_s2, swd_s2] = swt(x64, 3, 'sym2');
+try; swc_db2 = swt(x64, 3, 'db2'); catch; end
+try; [swa_s2, swd_s2] = swt(x64, 3, 'sym2'); catch; end
 nk_probe('iswt', 'A', 'from_swc_1arg',   1, @() iswt(swc_db2, 'db2'));
 nk_probe('iswt', 'A', 'from_swa_swd',    1, @() iswt(swa_s2, swd_s2, 'sym2'));
 nk_probe('iswt', 'A', 'explicit_filters', 1, @() iswt(swc_db2, LoR2, HiR2));
@@ -84,9 +83,9 @@ nk_probe('modwt', 'B', 'reflection_bnd', 1, @() modwt(x64, 'sym4', 2, 'reflectio
 nk_probe('modwt', 'D', 'prime_len_sig',  1, @() modwt(x64(1:37), 'haar', 3));
 nk_probe_err('modwt', 'E', 'lev_too_big', 1, @() modwt(x64(1:16), 'db2', 10));
 
-w_mod_def = modwt(x64);
-w_mod_db2 = modwt(x64, 'db2', 3);
-w_mod_ref = modwt(x64, 'sym4', 2, 'reflection');
+try; w_mod_def = modwt(x64); catch; end
+try; w_mod_db2 = modwt(x64, 'db2', 3); catch; end
+try; w_mod_ref = modwt(x64, 'sym4', 2, 'reflection'); catch; end
 nk_probe('imodwt', 'A', 'default_rec',    1, @() imodwt(w_mod_def));
 nk_probe('imodwt', 'A', 'wname_db2_rec',  1, @() imodwt(w_mod_db2, 'db2'));
 nk_probe('imodwt', 'B', 'reflection_rec', 1, @() imodwt(w_mod_ref, 'sym4', 'reflection'));
@@ -124,7 +123,7 @@ nk_probe('wentropy', 'B', 'legacy_threshold', 1, @() wentropy([0.5, -1.2, 2.0, 0
 nk_probe('wentropy', 'B', 'legacy_norm_p',    1, @() wentropy([0.5, -1.2, 2.0, 0.1], 'norm', 1.5));
 nk_probe_err('wentropy', 'E', 'bad_nv_ent',   1, @() wentropy(x64, 'Entropy', '__BadEntropy__'));
 
-[c_n, l_n] = wavedec(x128_noisy, 3, 'db2');
+try; [c_n, l_n] = wavedec(x128_noisy, 3, 'db2'); catch; end
 nk_probe('wnoisest', 'A', 'cl_all_levs',  1, @() wnoisest(c_n, l_n, [1, 2, 3]));
 nk_probe('wnoisest', 'A', 'cl_single_l1', 1, @() wnoisest(c_n, l_n, 1));
 nk_probe('wnoisest', 'D', 'cell_coeffs',  1, @() wnoisest(detcoef(c_n, l_n, [1, 2], 'cells')));
@@ -152,4 +151,9 @@ nk_probe_err('wdenoise', 'E', 'bad_method',   1, @() wdenoise(x128_noisy, 2, 'De
 function Y = h_wavedec2_roundtrip(X, lev, wname)
     [c, s] = wavedec2(X, lev, wname);
     Y = waverec2(c, s, wname);
+end
+
+function Y = h_idwt2_per_rec(X)
+    [cAp, cHp, cVp, cDp] = dwt2(X, 'haar', 'mode', 'per');
+    Y = idwt2(cAp, cHp, cVp, cDp, 'haar', size(X), 'mode', 'per');
 end

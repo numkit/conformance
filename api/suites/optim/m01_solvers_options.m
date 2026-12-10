@@ -3,34 +3,64 @@
 % Optim 01 — Optimization Options & Constrained/Unconstrained Nonlinear/Linear/QP/LSQ Solvers (9 fns).
 
 % Quiet display options for every solver (NEVER spam stdout!)
-opt_unc_qn  = optimoptions('fminunc', 'Display', 'off', 'OptimalityTolerance', 1e-10, 'StepTolerance', 1e-10);
-opt_unc_tr  = optimoptions('fminunc', 'Display', 'off', 'Algorithm', 'trust-region', ...
-                           'SpecifyObjectiveGradient', true, 'OptimalityTolerance', 1e-10);
-opt_con_ip  = optimoptions('fmincon', 'Display', 'off', 'Algorithm', 'interior-point', ...
-                           'OptimalityTolerance', 1e-9, 'StepTolerance', 1e-10);
-opt_con_sqp = optimoptions('fmincon', 'Display', 'off', 'Algorithm', 'sqp', ...
-                           'OptimalityTolerance', 1e-9, 'StepTolerance', 1e-10);
-opt_fsl_dl  = optimoptions('fsolve', 'Display', 'off', 'Algorithm', 'trust-region-dogleg', ...
-                           'FunctionTolerance', 1e-11, 'StepTolerance', 1e-11);
-opt_fsl_lm  = optimoptions('fsolve', 'Display', 'off', 'Algorithm', 'levenberg-marquardt', ...
-                           'FunctionTolerance', 1e-11, 'StepTolerance', 1e-11);
-opt_fsl_jac = optimoptions('fsolve', 'Display', 'off', 'SpecifyObjectiveGradient', true, ...
-                           'FunctionTolerance', 1e-11);
-opt_lp_def  = optimoptions('linprog', 'Display', 'off');
-opt_lp_ip   = optimoptions('linprog', 'Display', 'off', 'Algorithm', 'interior-point');
-opt_qp_ip   = optimoptions('quadprog', 'Display', 'off', 'Algorithm', 'interior-point-convex');
-opt_qp_as   = optimoptions('quadprog', 'Display', 'off', 'Algorithm', 'active-set');
-opt_qp_tr   = optimoptions('quadprog', 'Display', 'off', 'Algorithm', 'trust-region-reflective');
-opt_ll_def  = optimoptions('lsqlin', 'Display', 'off');
-opt_ll_tr   = optimoptions('lsqlin', 'Display', 'off', 'Algorithm', 'trust-region-reflective');
-opt_nl_tr   = optimoptions('lsqnonlin', 'Display', 'off', 'Algorithm', 'trust-region-reflective', ...
-                           'FunctionTolerance', 1e-11, 'StepTolerance', 1e-11);
-opt_nl_lm   = optimoptions('lsqnonlin', 'Display', 'off', 'Algorithm', 'levenberg-marquardt', ...
-                           'FunctionTolerance', 1e-11, 'StepTolerance', 1e-11);
-opt_cf_tr   = optimoptions('lsqcurvefit', 'Display', 'off', 'Algorithm', 'trust-region-reflective', ...
-                           'FunctionTolerance', 1e-11, 'StepTolerance', 1e-11);
-opt_cf_lm   = optimoptions('lsqcurvefit', 'Display', 'off', 'Algorithm', 'levenberg-marquardt', ...
-                           'FunctionTolerance', 1e-11, 'StepTolerance', 1e-11);
+try; opt_unc_qn  = optimoptions('fminunc', 'Display', 'off', 'OptimalityTolerance', 1e-10, 'StepTolerance', 1e-10); catch; end
+try
+    opt_unc_tr  = optimoptions('fminunc', 'Display', 'off', 'Algorithm', 'trust-region', ...
+                               'SpecifyObjectiveGradient', true, 'OptimalityTolerance', 1e-10);
+catch
+end
+try
+    opt_con_ip  = optimoptions('fmincon', 'Display', 'off', 'Algorithm', 'interior-point', ...
+                               'OptimalityTolerance', 1e-9, 'StepTolerance', 1e-10);
+catch
+end
+try
+    opt_con_sqp = optimoptions('fmincon', 'Display', 'off', 'Algorithm', 'sqp', ...
+                               'OptimalityTolerance', 1e-9, 'StepTolerance', 1e-10);
+catch
+end
+try
+    opt_fsl_dl  = optimoptions('fsolve', 'Display', 'off', 'Algorithm', 'trust-region-dogleg', ...
+                               'FunctionTolerance', 1e-11, 'StepTolerance', 1e-11);
+catch
+end
+try
+    opt_fsl_lm  = optimoptions('fsolve', 'Display', 'off', 'Algorithm', 'levenberg-marquardt', ...
+                               'FunctionTolerance', 1e-11, 'StepTolerance', 1e-11);
+catch
+end
+try
+    opt_fsl_jac = optimoptions('fsolve', 'Display', 'off', 'SpecifyObjectiveGradient', true, ...
+                               'FunctionTolerance', 1e-11);
+catch
+end
+try; opt_lp_def  = optimoptions('linprog', 'Display', 'off'); catch; end
+try; opt_lp_ip   = optimoptions('linprog', 'Display', 'off', 'Algorithm', 'interior-point'); catch; end
+try; opt_qp_ip   = optimoptions('quadprog', 'Display', 'off', 'Algorithm', 'interior-point-convex'); catch; end
+try; opt_qp_as   = optimoptions('quadprog', 'Display', 'off', 'Algorithm', 'active-set'); catch; end
+try; opt_qp_tr   = optimoptions('quadprog', 'Display', 'off', 'Algorithm', 'trust-region-reflective'); catch; end
+try; opt_ll_def  = optimoptions('lsqlin', 'Display', 'off'); catch; end
+try; opt_ll_tr   = optimoptions('lsqlin', 'Display', 'off', 'Algorithm', 'trust-region-reflective'); catch; end
+try
+    opt_nl_tr   = optimoptions('lsqnonlin', 'Display', 'off', 'Algorithm', 'trust-region-reflective', ...
+                               'FunctionTolerance', 1e-11, 'StepTolerance', 1e-11);
+catch
+end
+try
+    opt_nl_lm   = optimoptions('lsqnonlin', 'Display', 'off', 'Algorithm', 'levenberg-marquardt', ...
+                               'FunctionTolerance', 1e-11, 'StepTolerance', 1e-11);
+catch
+end
+try
+    opt_cf_tr   = optimoptions('lsqcurvefit', 'Display', 'off', 'Algorithm', 'trust-region-reflective', ...
+                               'FunctionTolerance', 1e-11, 'StepTolerance', 1e-11);
+catch
+end
+try
+    opt_cf_lm   = optimoptions('lsqcurvefit', 'Display', 'off', 'Algorithm', 'levenberg-marquardt', ...
+                               'FunctionTolerance', 1e-11, 'StepTolerance', 1e-11);
+catch
+end
 
 % Strictly convex / unique-optimum test problems
 rosen_fn = @(x) (1.0 - x(1))^2 + 100.0 * (x(2) - x(1)^2)^2;

@@ -6,12 +6,15 @@ function nk_probe(fn_name, axis_id, probe_id, nout, thunk, tol)
 %   axis_id  : 'A' (overloads/dims), 'B' (flags/string/NV), 'C' (multi-nargout),
 %              'D' (shape/type polymorphism)
 %   probe_id : short unique identifier within fn_name
-%   nout     : number of LHS output arguments (0..6)
+%   nout     : number of LHS output arguments (0..8)
 %   thunk    : zero-arg function handle `@() fn(...)`
 %   tol      : optional float tolerance override (default: 1e-11)
 
     if nargin < 6
         tol = 1e-11;
+    end
+    if nout < 0 || nout > 8
+        error('nk_probe: unsupported nout=%d (expected 0..8)', nout);
     end
     fprintf('__NKA_BEGIN__ %s|%s|%s %d %.3e\n', fn_name, axis_id, probe_id, nout, tol);
     try
@@ -51,8 +54,25 @@ function nk_probe(fn_name, axis_id, probe_id, nout, thunk, tol)
                 nk_conf_dump_var('y4', y4, 0);
                 nk_conf_dump_var('y5', y5, 0);
                 nk_conf_dump_var('y6', y6, 0);
-            otherwise
-                error('nk_probe: unsupported nout=%d (expected 0..6)', nout);
+            case 7
+                [y1, y2, y3, y4, y5, y6, y7] = thunk();
+                nk_conf_dump_var('y1', y1, 0);
+                nk_conf_dump_var('y2', y2, 0);
+                nk_conf_dump_var('y3', y3, 0);
+                nk_conf_dump_var('y4', y4, 0);
+                nk_conf_dump_var('y5', y5, 0);
+                nk_conf_dump_var('y6', y6, 0);
+                nk_conf_dump_var('y7', y7, 0);
+            case 8
+                [y1, y2, y3, y4, y5, y6, y7, y8] = thunk();
+                nk_conf_dump_var('y1', y1, 0);
+                nk_conf_dump_var('y2', y2, 0);
+                nk_conf_dump_var('y3', y3, 0);
+                nk_conf_dump_var('y4', y4, 0);
+                nk_conf_dump_var('y5', y5, 0);
+                nk_conf_dump_var('y6', y6, 0);
+                nk_conf_dump_var('y7', y7, 0);
+                nk_conf_dump_var('y8', y8, 0);
         end
         fprintf('__NKA_OK__\n');
     catch ME

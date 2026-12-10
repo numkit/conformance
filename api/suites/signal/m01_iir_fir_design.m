@@ -5,11 +5,9 @@
 F = nk_api_fixtures();
 
 % Deterministic analog prototype and TF/ZPK/SS fixtures for transformations
-[ba, aa]             = butter(2, 10, 's');
-[za, pa, ka]         = buttap(2);
-[Aa, Ba, Ca, Da]     = butter(2, 10, 's');
-[ba1, aa1]           = butter(2, 1, 's');
-[Aa1, Ba1, Ca1, Da1] = butter(2, 1, 's');
+try; [ba, aa]     = butter(2, 10, 's'); catch; end
+try; [za, pa, ka] = buttap(2);          catch; end
+try; [ba1, aa1]   = butter(2, 1, 's');  catch; end
 
 %% ========================================================================
 %% butter
@@ -235,7 +233,7 @@ nk_probe_err('sgolay', 'E', 'ord_ge_len', 1, @() sgolay(7, 7));
 nk_probe('bilinear', 'A', 'tf_basic',     2, @() bilinear(ba, aa, 100), 1e-8);
 nk_probe('bilinear', 'A', 'tf_prewarp',   2, @() bilinear(ba, aa, 100, 2.0), 1e-8);
 nk_probe('bilinear', 'C', 'zpk_out3',     3, @() bilinear(za, pa, ka, 10), 1e-8);
-nk_probe('bilinear', 'C', 'ss_out4',      4, @() bilinear(Aa, Ba, Ca, Da, 100), 1e-8);
+nk_probe('bilinear', 'C', 'ss_out4',      4, @() h_bilinear_ss4(), 1e-8);
 nk_probe_err('bilinear', 'E', 'arg2_err', 2, @() bilinear(ba, aa));
 
 %% ========================================================================
@@ -250,7 +248,7 @@ nk_probe_err('impinvar', 'E', 'arg1_err', 2, @() impinvar(ba));
 %% lp2lp
 %% ========================================================================
 nk_probe('lp2lp', 'A', 'tf_out2',         2, @() lp2lp(ba1, aa1, 50), 1e-8);
-nk_probe('lp2lp', 'C', 'ss_out4',         4, @() lp2lp(Aa1, Ba1, Ca1, Da1, 50), 1e-8);
+nk_probe('lp2lp', 'C', 'ss_out4',         4, @() h_lp2x_ss4(@lp2lp, 50), 1e-8);
 nk_probe('lp2lp', 'D', 'ord1_tf',         2, @() lp2lp(1, [1, 1], 25), 1e-8);
 nk_probe_err('lp2lp', 'E', 'arg2_err',    2, @() lp2lp(ba1, aa1));
 
@@ -258,7 +256,7 @@ nk_probe_err('lp2lp', 'E', 'arg2_err',    2, @() lp2lp(ba1, aa1));
 %% lp2hp
 %% ========================================================================
 nk_probe('lp2hp', 'A', 'tf_out2',         2, @() lp2hp(ba1, aa1, 50), 1e-8);
-nk_probe('lp2hp', 'C', 'ss_out4',         4, @() lp2hp(Aa1, Ba1, Ca1, Da1, 50), 1e-8);
+nk_probe('lp2hp', 'C', 'ss_out4',         4, @() h_lp2x_ss4(@lp2hp, 50), 1e-8);
 nk_probe('lp2hp', 'D', 'ord1_tf',         2, @() lp2hp(1, [1, 1], 25), 1e-8);
 nk_probe_err('lp2hp', 'E', 'arg2_err',    2, @() lp2hp(ba1, aa1));
 
@@ -266,7 +264,7 @@ nk_probe_err('lp2hp', 'E', 'arg2_err',    2, @() lp2hp(ba1, aa1));
 %% lp2bp
 %% ========================================================================
 nk_probe('lp2bp', 'A', 'tf_out2',         2, @() lp2bp(ba1, aa1, 100, 30), 1e-8);
-nk_probe('lp2bp', 'C', 'ss_out4',         4, @() lp2bp(Aa1, Ba1, Ca1, Da1, 100, 30), 1e-8);
+nk_probe('lp2bp', 'C', 'ss_out4',         4, @() h_lp2x_ss4(@lp2bp, 100, 30), 1e-8);
 nk_probe('lp2bp', 'D', 'ord1_tf',         2, @() lp2bp(1, [1, 1], 50, 20), 1e-8);
 nk_probe_err('lp2bp', 'E', 'arg3_err',    2, @() lp2bp(ba1, aa1, 100));
 
@@ -274,6 +272,16 @@ nk_probe_err('lp2bp', 'E', 'arg3_err',    2, @() lp2bp(ba1, aa1, 100));
 %% lp2bs
 %% ========================================================================
 nk_probe('lp2bs', 'A', 'tf_out2',         2, @() lp2bs(ba1, aa1, 100, 30), 1e-8);
-nk_probe('lp2bs', 'C', 'ss_out4',         4, @() lp2bs(Aa1, Ba1, Ca1, Da1, 100, 30), 1e-8);
+nk_probe('lp2bs', 'C', 'ss_out4',         4, @() h_lp2x_ss4(@lp2bs, 100, 30), 1e-8);
 nk_probe('lp2bs', 'D', 'ord1_tf',         2, @() lp2bs(1, [1, 1], 50, 20), 1e-8);
 nk_probe_err('lp2bs', 'E', 'arg3_err',    2, @() lp2bs(ba1, aa1, 100));
+
+function [Ad, Bd, Cd, Dd] = h_bilinear_ss4()
+    [Aa, Ba, Ca, Da] = butter(2, 10, 's');
+    [Ad, Bd, Cd, Dd] = bilinear(Aa, Ba, Ca, Da, 100);
+end
+
+function [At, Bt, Ct, Dt] = h_lp2x_ss4(xfn, varargin)
+    [Aa1, Ba1, Ca1, Da1] = butter(2, 1, 's');
+    [At, Bt, Ct, Dt] = xfn(Aa1, Ba1, Ca1, Da1, varargin{:});
+end
