@@ -1,6 +1,9 @@
 % SPDX-License-Identifier: 0BSD
 % @bench: true
-% @tol: 1e-5
+% @tol: 1e-4
+% Note: lsqlin has unique strictly convex KKT optimum x* = [2, 0, -0.5] with weakly active
+% upper bound x1 = 2 (lam_ub(1) = 0); MATLAB R2025b interior-point stops at 1.85e-5 primal
+% error while NumKit KKT polish achieves ~4e-12.
 % @tags: workflow, optim, quadprog, linprog, lsqlin, lsqcurvefit, lsqnonlin, fsolve
 % Optimization Toolbox mathematical programming suite: strictly convex portfolio
 % QP with KKT multiplier verification, primal-dual LP, box-constrained linear

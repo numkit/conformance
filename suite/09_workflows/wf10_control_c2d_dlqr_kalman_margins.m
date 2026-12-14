@@ -1,6 +1,8 @@
 % SPDX-License-Identifier: 0BSD
 % @bench: true
-% @tol: 1e-6
+% @tol: 1e-5
+% Note: allmargin phase margin on L_min has exact analytical PM(1) = -175.88098097361467 deg
+% (NumKit bisection err 1.3e-13); MATLAB R2025b Bode-grid interpolation differs by 4.16e-6 rel.
 % @tags: workflow, control, tf, zpk, minreal, c2d, d2c, dlqr, dare, lsim, allmargin
 % Digital control discretization & sampled-data tracking workflow: pole-zero
 % minimal realization, stability margins, ZOH & Tustin c2d/d2c conversions,
