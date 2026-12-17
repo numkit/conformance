@@ -13,7 +13,7 @@ conformance/
 ├── LICENSE                 # BSD Zero Clause (0BSD)
 ├── README.md               # Test contract & runner CLI guide
 ├── MATRIX.md               # Full Core + 9-Toolbox coverage matrix & design pillars
-├── run.py                  # Batch language/VM & workflow conformance runner (168 cases)
+├── run.py                  # Batch language/VM & workflow conformance runner (174 cases)
 ├── api.py                  # Multi-domain 5-Axis API Conformance runner & Ledger scorecard (10,404 probes)
 ├── bench.py                # Multi-size (S / M / L) Core + Toolbox performance benchmark (207 size points)
 ├── tools/                  # Multi-source R2025b docs/schema + corpus API reconnaissance (`api_recon.py`)
@@ -26,7 +26,7 @@ conformance/
 ├── benchmarks/             # Reference MATLAB R2025b multi-size baselines (`matlab_r2025b*.json`)
 ├── harness/                # Engine-neutral .m serialization helpers
 ├── snapshots/              # Committed MATLAB R2025b ground-truth JSON snapshots (`01_syntax` .. `09_workflows`)
-└── suite/                  # Clean-room .m conformance & engineering workflow cases (168 cases)
+└── suite/                  # Clean-room .m conformance & engineering workflow cases (174 cases)
     ├── 01_syntax/          # Lexer, parser, grammar ambiguities & negative syntax tests
     ├── 02_types/           # Fundamental data types, promotions, saturation & empty shapes
     ├── 03_indexing/        # Indexing, slicing, deletion & CoW compound-lvalue mutation
@@ -35,7 +35,8 @@ conformance/
     ├── 06_linalg_num/      # Ill-conditioned matrix invariants, ODE/optim solvers & numerical identities
     ├── 07_kernels/         # Self-contained algorithmic kernels (correctness + VM benchmarks)
     ├── 08_io_text_data/    # sprintf/sscanf/textscan, regex, binary/text/MAT I/O, sets, sorting & grouping
-    └── 09_workflows/       # 18 end-to-end multi-step engineering workflows across all 9 toolboxes
+    ├── 09_workflows/       # 18 end-to-end multi-step engineering workflows across all 9 toolboxes
+    └── 10_core_workflows/  # 6 pure Core MATLAB R2025b engineering workflows (zero toolboxes)
 ```
 
 ## Test Case Contract (`run.py`)
@@ -56,7 +57,7 @@ Every test is pure standard MATLAB code with **zero custom assertion framework d
 
 ## Usage
 
-### 1. Language, VM, Numerical & Engineering Workflow Conformance (`run.py` — 168 cases)
+### 1. Language, VM, Numerical & Engineering Workflow Conformance (`run.py` — 174 cases)
 
 ```bash
 # Record / refresh ground-truth snapshots using MATLAB R2025b

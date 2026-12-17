@@ -1,0 +1,56 @@
+% @bench: true
+% @tol: 1e-11
+% @tags: core-workflow, regexp, regexprep, table, accumarray, histcounts, sprintf
+% Pure Core MATLAB workflow: semi-structured telemetry log cleaning, table aggregation,
+% grouped statistics via accumarray, empirical CDF via histcounts, and formatted summary.
+
+logs = { ...
+    '2026-12-17   [eu-west]   sensor=S02   lat_ms=14.5   status=OK'; ...
+    '2026-12-17 [us-east] sensor=S01 lat_ms=8.0 status=OK'; ...
+    '2026-12-17 [eu-west]   sensor=S02 lat_ms=26.5 status=OK'; ...
+    '2026-12-17 [ap-south] sensor=S03 lat_ms=92.0 status=WARN'; ...
+    '2026-12-17 [us-east] sensor=S01 lat_ms=12.0 status=OK'; ...
+    '2026-12-17 [eu-west] sensor=S03 lat_ms=34.0 status=OK'; ...
+    '2026-12-17 [us-east] sensor=S02 lat_ms=18.5 status=OK'; ...
+    '2026-12-17 [ap-south] sensor=S01 lat_ms=75.0 status=WARN'; ...
+    '2026-12-17 [ap-south] sensor=S03 lat_ms=42.0 status=OK'; ...
+    '2026-12-17 [eu-west] sensor=S01 lat_ms=6.5 status=OK'; ...
+    '2026-12-17 [us-east] sensor=S02 lat_ms=22.0 status=OK'; ...
+    '2026-12-17 [ap-south] sensor=S03 lat_ms=19.0 status=OK'; ...
+    '2026-12-17 [eu-west] sensor=S01 lat_ms=9.5 status=OK'; ...
+    '2026-12-17 [us-east] sensor=S03 lat_ms=55.0 status=WARN'; ...
+    '2026-12-17 [eu-west] sensor=S02 lat_ms=11.0 status=OK'; ...
+    '2026-12-17 [us-east] sensor=S03 lat_ms=28.0 status=OK' ...
+};
+
+n = numel(logs);
+SensorId = zeros(n, 1);
+Region = strings(n, 1);
+LatencyMs = zeros(n, 1);
+IsOk = false(n, 1);
+
+for i = 1:n
+    clean_ln = regexprep(logs{i}, '\s+', ' ');
+    tok = regexp(clean_ln, '\[([a-z-]+)\]\s+sensor=S(\d+)\s+lat_ms=([0-9.]+)\s+status=([A-Z]+)', 'tokens', 'once');
+    Region(i) = string(tok{1});
+    SensorId(i) = str2double(tok{2});
+    LatencyMs(i) = str2double(tok{3});
+    IsOk(i) = strcmp(tok{4}, 'OK');
+end
+
+T = table(SensorId, Region, LatencyMs, IsOk);
+T_ok = T(T.IsOk, :);
+M = T_ok{:, {'SensorId', 'LatencyMs'}};
+
+[uniq_ids, ~, grp] = unique(T_ok.SensorId, 'stable');
+sensor_counts = accumarray(grp, 1);
+sensor_means = accumarray(grp, T_ok.LatencyMs, [], @mean);
+
+out_total_rows = height(T);
+out_valid_rows = height(T_ok);
+out_mat_sum = sum(M, 1);
+out_uniq_ids = uniq_ids(:)';
+out_sensor_counts = sensor_counts(:)';
+out_sensor_means = sensor_means(:)';
+out_cdf = histcounts(T_ok.LatencyMs, [0, 10, 20, 50, 100], 'Normalization', 'cdf');
+out_report_line = sprintf('valid=%d/%d max_mean=%.2f', height(T_ok), height(T), max(sensor_means));

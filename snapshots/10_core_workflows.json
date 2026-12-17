@@ -1,0 +1,557 @@
+{
+  "reference_engine": "MATLAB R2025b",
+  "suite": "10_core_workflows",
+  "cases": {
+    "10_core_workflows/cwf01_ode45_bouncing_ball_events": {
+      "expect": "ok",
+      "tol": 1e-05,
+      "matlab_ms": 156.371,
+      "vars": {
+        "out_apex_heights": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            10.0,
+            4.428311090791742,
+            2.119786232398275
+          ]
+        },
+        "out_bounce_times": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.4806835040289912,
+            3.3820896315287694,
+            4.697235999937301
+          ]
+        },
+        "out_energy_monotone": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_height_integral": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            17.251751425298806
+          ]
+        }
+      }
+    },
+    "10_core_workflows/cwf02_sparse_heat_crank_nicolson": {
+      "expect": "ok",
+      "tol": 1e-08,
+      "matlab_ms": 34.621,
+      "vars": {
+        "out_cg_converged": {
+          "class": "logical",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true
+          ]
+        },
+        "out_cg_max_diff": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.199040866595169e-14
+          ]
+        },
+        "out_nnz_lap": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2784.0
+          ]
+        },
+        "out_ss_rel_res": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.1865313701520831e-14
+          ]
+        },
+        "out_trace_max": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.08470373928547575,
+            0.14467797253025627,
+            0.18742085807531797,
+            0.21814131021311023
+          ]
+        }
+      }
+    },
+    "10_core_workflows/cwf03_gauss_newton_exp_decay_fit": {
+      "expect": "ok",
+      "tol": 1e-07,
+      "matlab_ms": 45.715,
+      "vars": {
+        "out_cov_diag": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.856923228603011e-05,
+            1.4005431172270328e-05,
+            6.751880986160424e-05,
+            4.430059736875411e-06
+          ]
+        },
+        "out_fminbnd_diff": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.3597577012424154e-06
+          ]
+        },
+        "out_grad_inf": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.681272300881666e-12
+          ]
+        },
+        "out_params": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.2016304972432477,
+            1.4012288392532464,
+            1.1002223926254904,
+            0.24982911499939814
+          ]
+        },
+        "out_rmse": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.0024760452536086884
+          ]
+        }
+      }
+    },
+    "10_core_workflows/cwf04_tabular_log_etl_analytics": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 181.566,
+      "vars": {
+        "out_cdf": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.23076923076923078,
+            0.6153846153846154,
+            1.0,
+            1.0
+          ]
+        },
+        "out_mat_sum": {
+          "class": "double",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            26.0,
+            251.5
+          ]
+        },
+        "out_report_line": {
+          "class": "char",
+          "size": [
+            1,
+            26
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "valid=13/16 max_mean=30.75"
+        },
+        "out_sensor_counts": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0,
+            4.0,
+            4.0
+          ]
+        },
+        "out_sensor_means": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            18.5,
+            9.0,
+            30.75
+          ]
+        },
+        "out_total_rows": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            16.0
+          ]
+        },
+        "out_uniq_ids": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            2.0,
+            1.0,
+            3.0
+          ]
+        },
+        "out_valid_rows": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            13.0
+          ]
+        }
+      }
+    },
+    "10_core_workflows/cwf05_pagerank_and_spectral_graph": {
+      "expect": "ok",
+      "tol": 1e-09,
+      "matlab_ms": 20.238,
+      "vars": {
+        "out_fiedler_eig": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.07060253581315684
+          ]
+        },
+        "out_pr_iters": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            104.0
+          ]
+        },
+        "out_pr_sum": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "out_top5_idx": {
+          "class": "double",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            5.0,
+            3.0,
+            2.0,
+            4.0,
+            6.0
+          ]
+        },
+        "out_top5_scores": {
+          "class": "double",
+          "size": [
+            1,
+            5
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            0.03152927848427862,
+            0.03141127632730822,
+            0.02984597610936599,
+            0.029404289066442785,
+            0.027959483202298345
+          ]
+        },
+        "out_zero_eig": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.4848227979548054e-15
+          ]
+        }
+      }
+    },
+    "10_core_workflows/cwf06_oop_event_sim_raii_pipeline": {
+      "expect": "ok",
+      "tol": 1e-11,
+      "matlab_ms": 22.553,
+      "vars": {
+        "out_caught_id": {
+          "class": "char",
+          "size": [
+            1,
+            17
+          ],
+          "sparse": false,
+          "kind": "char",
+          "text": "Sim:LimitExceeded"
+        },
+        "out_ch1_buf": {
+          "class": "double",
+          "size": [
+            1,
+            3
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            11.0,
+            22.0,
+            33.0
+          ]
+        },
+        "out_ch1_closed": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "out_ch2_buf": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            44.0
+          ]
+        },
+        "out_ch2_closed": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            1.0
+          ]
+        },
+        "out_has_prop": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            true,
+            false
+          ]
+        },
+        "out_proto_vers": {
+          "class": "double",
+          "size": [
+            1,
+            4
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            3.0,
+            3.0,
+            301.0,
+            302.0
+          ]
+        },
+        "out_seq_first": {
+          "class": "double",
+          "size": [
+            1,
+            1
+          ],
+          "sparse": false,
+          "kind": "float",
+          "complex": false,
+          "data": [
+            4.0
+          ]
+        },
+        "out_valid_mask": {
+          "class": "logical",
+          "size": [
+            1,
+            2
+          ],
+          "sparse": false,
+          "kind": "logical",
+          "data": [
+            false,
+            true
+          ]
+        }
+      }
+    }
+  }
+}

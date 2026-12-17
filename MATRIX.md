@@ -3,7 +3,7 @@
 Clean-room (`0BSD`) coverage blueprint for `numkit/conformance`, spanning both the **MATLAB Core Language / VM** and **all 9 Computational Toolboxes** (`signal`, `stats`, `image`, `comm`, `control`, `wavelet`, `audio`, `optim`, `cas`).
 Every test in `suite/`, `api/suites/`, and `bench/` is written from scratch and verified against **MATLAB R2025b** ground-truth snapshots and checksum baselines.
 
-## 1. End-to-End Language, VM & Workflow Corpus (`suite/` — 168 Cases)
+## 1. End-to-End Language, VM & Workflow Corpus (`suite/` — 174 Cases)
 
 | Suite | Cases | Focus |
 |---|---:|---|
@@ -16,7 +16,8 @@ Every test in `suite/`, `api/suites/`, and `bench/` is written from scratch and 
 | `07_kernels` | 12 | Self-contained pure-`.m` algorithmic VM kernels (`@bench: true`) |
 | `08_io_text_data` | 15 | `sprintf`/`sscanf`/`textscan`, `regexp`/`regexprep`, binary/text/MAT I/O, sets, sorting & `accumarray` |
 | `09_workflows` | 18 | End-to-end multi-step engineering & cross-toolbox pipelines across all 9 computational toolboxes (`@bench: true`) |
-| **Total** | **168** | **Complete Core Language, VM, OOP, Solvers, Kernels & 9-Toolbox Engineering Workflows (1,667 `out_*` variables)** |
+| `10_core_workflows` | 6 | End-to-end engineering pipelines strictly in Core MATLAB R2025b with zero domain toolboxes (`@bench: true`) |
+| **Total** | **174** | **Complete Core Language (156 cases), VM, OOP, Solvers, Kernels & 9-Toolbox Workflows (18 cases)** |
 
 ## 2. Multi-Domain 5-Axis API Conformance Matrix (`api/` — 50 Modules, 10,404 Probes)
 
@@ -113,3 +114,11 @@ Every test in `suite/`, `api/suites/`, and `bench/` is written from scratch and 
 - [x] **Audio (`audio`):** `wf13_audio_mfcc_mel_pitch_pipeline.m` (`hz2mel`/`hz2bark`/`hz2erb`/`phon2sone`, `melSpectrogram`, `mfcc`/`gtcc`/`audioDelta`, spectral descriptors, `pitch` & `harmonicRatio`, 16-bit WAV roundtrip)
 - [x] **Optimization (`optim`):** `wf14_optim_constrained_qp_lp_nlsq.m` (convex portfolio `quadprog` + KKT check, primal-dual `linprog`, `lsqlin`, `lsqcurvefit`/`lsqnonlin`, `fsolve`), `wf15_optim_fmincon_rosenbrock_kkt.m` (gradient `fminunc` + nonlinearly constrained SQP/IP `fmincon` KKT stationarity)
 - [x] **Symbolic Math & Cross-Toolbox (`cas` + `optim` + `signal` + `comm` + `wavelet` + `stats`):** `wf16_cas_calculus_transforms_ode.m` (`partfrac`, improper `int`, `limit`, `taylor` vs `pade`, `laplace`/`ztrans`, 2nd-order `dsolve`), `wf17_cas_vector_calc_codegen_optim.m` (3D vector-calculus identities, symbolic `gradient`/`hessian` -> `matlabFunction` -> `fminunc` + energy-conserving `ode45`), `wf18_cross_toolbox_radar_sonar_chain.m` (Barker-13 LFM radar pulse compression, `modwt` clutter suppression, Rayleigh CFAR `raylfit`/`raylinv`, `findpeaks`)
+
+### `10_core_workflows` — Pure Core MATLAB R2025b Engineering Workflows (`@bench: true`, 6 cases, zero toolboxes)
+- [x] **Hybrid ODE Events & Resampling:** `cwf01_ode45_bouncing_ball_events.m` (`ode45` terminal zero-crossing `Events`, restitution restarts, `interp1('spline'/'pchip')`, `trapz`)
+- [x] **2D Parabolic/Elliptic Sparse PDE:** `cwf02_sparse_heat_crank_nicolson.m` (`spdiags`, `kron`, Crank–Nicolson sparse `\`, steady-state sparse `\` vs pure-MATLAB CG cross-check)
+- [x] **Nonlinear Least Squares & Covariance:** `cwf03_gauss_newton_exp_decay_fit.m` (damped Gauss–Newton / LM bi-exponential fit, `qr` covariance diagonal, `fminbnd` check)
+- [x] **Tabular Log ETL & Analytics:** `cwf04_tabular_log_etl_analytics.m` (`regexprep`, `regexp`, `table` brace/filter, `unique('stable')`, `accumarray`, `histcounts(..., 'cdf')`, `sprintf`)
+- [x] **Graph Centrality & Spectral Gap:** `cwf05_pagerank_and_spectral_graph.m` (`sparse`/`spones`, PageRank power iteration, `sort`, normalized Laplacian Fiedler eigenvalue `eig`)
+- [x] **Stateful Handle OOP & RAII:** `cwf06_oop_event_sim_raii_pipeline/` (`classdef < handle`, `Constant`, `Static`, `persistent`, `onCleanup` unwind on normal/error paths, `delete`/`isvalid`, `isprop`)
